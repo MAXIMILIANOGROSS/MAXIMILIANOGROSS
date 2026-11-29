@@ -5,6 +5,7 @@ import json, math, pathlib, textwrap, datetime, random
 from xml.sax.saxutils import escape as esc
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 import sys; sys.path.insert(0, str(ROOT / "scripts")); import anim, i18n, i18n_art
+from i18n_extra import E as _EX
 P = json.loads((ROOT / "data/projects.json").read_text())
 try: R = json.loads((ROOT / "data/repos.json").read_text())
 except FileNotFoundError: R = {"generated": "", "public_repos": [], "languages": {}}
@@ -278,7 +279,7 @@ def career(lg):
     cards = [("SR TECHNICS · ZÜRICH", ["PT", "MT", "VT"], C["cyan"], thumb("sr-1-t.jpg"), "YMid"),
              ("PLD SPACE", ["RT", "NDT"], "#a78bfa", thumb("pld-1-t.jpg"), "YMid"),
              ("BUREAU VERITAS", ["ISO 9001", "QA"], C["green"], None, ""),
-             ({"en": "NOW", "es": "AHORA", "de": "HEUTE", "it": "OGGI", "fr": "AUJOURD'HUI", "zh": "现在", "ar": "الآن"}[lg], ["iOS", "macOS", "AI"], C["amber"], None, "")]
+             ({"en": "NOW", "es": "AHORA", "de": "HEUTE", "it": "OGGI", "fr": "AUJOURD'HUI", "zh": "现在", "ar": "الآن", **{_k: _v["B_NOW"] for _k, _v in _EX.items()}}[lg], ["iOS", "macOS", "AI"], C["amber"], None, "")]
     o = [f'<defs><clipPath id="pc"><rect width="{W}" height="{H}" rx="14"/></clipPath><filter id="cg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
          f'<linearGradient id="ov" x1="0" y1="0" x2="0" y2="1"><stop offset=".35" stop-color="#0b1220" stop-opacity="0"/><stop offset="1" stop-color="#0b1220" stop-opacity=".95"/></linearGradient>'
          f'<linearGradient id="scn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#7cecff" stop-opacity=".35"/></linearGradient></defs><g clip-path="url(#pc)">',
@@ -420,7 +421,7 @@ def cstats(lg):
     return svg(W, H, "".join(o), "career stats")
 def standards(lg):
     W, H = 1200, 150
-    QL = {"en": "QUALIFICATIONS", "es": "CUALIFICACIONES", "de": "QUALIFIKATIONEN", "it": "QUALIFICHE", "fr": "QUALIFICATIONS", "zh": "资质", "ar": "المؤهلات"}
+    QL = {"en": "QUALIFICATIONS", "es": "CUALIFICACIONES", "de": "QUALIFIKATIONEN", "it": "QUALIFICHE", "fr": "QUALIFICATIONS", "zh": "资质", "ar": "المؤهلات", **{_k: _v["B_QL"] for _k, _v in _EX.items()}}
     rows = [(i18n.T[lg]["std_h"].upper(), ["EASA", "EN 4179", "EN 9100", "ISO 9001", "ASME", "VCA"], C["mute"]),
             (QL[lg], ["PT · LEVEL 2", "MT · LEVEL 1+2", "CSN · RADIATION OPERATOR · 2023–2028"], C["cyan"])]
     o = [f'<rect width="{W}" height="{H}" rx="12" fill="{C["panel"]}" stroke="{C["line"]}" stroke-width="2"/><rect width="{W}" height="{H}" rx="12" fill="url(#grid)" opacity=".5"/>']
@@ -545,7 +546,7 @@ def mapping_n(lg):
                  f'<text x="38" y="{y+53}" font-family="{SANS}" font-weight="800" font-size="19" fill="{col}">→ {esc(Rr[i])}</text>')
     return svg(W, H, "".join(o), title)
 def standards_n(lg):
-    W = 600; QL = {"en": "QUALIFICATIONS", "es": "CUALIFICACIONES", "de": "QUALIFIKATIONEN", "it": "QUALIFICHE", "fr": "QUALIFICATIONS", "zh": "资质", "ar": "المؤهلات"}
+    W = 600; QL = {"en": "QUALIFICATIONS", "es": "CUALIFICACIONES", "de": "QUALIFIKATIONEN", "it": "QUALIFICHE", "fr": "QUALIFICATIONS", "zh": "资质", "ar": "المؤهلات", **{_k: _v["B_QL"] for _k, _v in _EX.items()}}
     rows = [(i18n.T[lg]["std_h"].upper(), ["EASA", "EN 4179", "EN 9100", "ISO 9001", "ASME", "VCA"], C["mute"]), (QL[lg], ["PT L2", "MT L1+2", "CSN RADIATION OPERATOR 2023–2028"], C["cyan"])]
     o = []; y = 34
     for lab, chips, col in rows:
@@ -664,13 +665,25 @@ def prune_assets():
             if _re.search(r"-[0-9a-f]{8}\.svg$", f.name) and f.name not in refs: f.unlink()
     for f in (ROOT / "assets/generated").rglob("career-*.svg"): f.unlink()
 
+for _k, _v in _EX.items():
+    GT[_k] = _v["B_GT"]; GL[_k] = _v["B_GL"]; DL[_k] = _v["B_DL"]; WH[_k] = _v["B_WH"]; TL[_k] = _v["B_TL"]
+
+REPO_STUDIO = [("islandcreativestudio", True), ("island-crew-ai-office", False), ("virtual-office", True), ("cabrasbeat", False),
+               ("island-crew-downloads", True), ("MyBrain", True), ("meeting-booker-repo", True), ("island-crew-web", False)]
+def studio_grid(T):
+    cells = []
+    for name, public in REPO_STUDIO:
+        link = f'<a href="https://github.com/{P["owner"]}/{name}"><b>{name} →</b></a>' if public else f'<b>{name}</b> · <sub>{T["private"]}</sub>'
+        cells.append(f'<td width="50%" valign="top"><img src="assets/repos/{name.lower()}.svg" alt="{name}" width="100%"><br>{link}</td>')
+    return "<table>\n" + "".join("<tr>" + "".join(cells[i:i+2]) + "</tr>\n" for i in range(0, len(cells), 2)) + "</table>"
+
 def main():
     global LG
     from urllib.parse import quote
     write("assets/branding/logo.svg", logo(False)); write("assets/branding/logo-animated.svg", logo(True))
     write("assets/branding/footer.svg", footer())
     for _lg, _, _ in i18n.LANGS: write(f"assets/branding/{_lg}/footer.svg", footer(_lg))
-    order = [("01", "about"), ("02", "products"), ("03", "radar"), ("04", "building"), ("05", "pipeline"), ("06", "stack"), ("07", "metrics"), ("08", "lab"), ("09", "connect")]
+    order = [("01", "about"), ("02", "products"), ("03", "radar"), ("04", "building"), ("05", "pipeline"), ("06", "stack"), ("07", "metrics"), ("08", "studio"), ("09", "lab"), ("10", "connect")]
     for lg, _, _ in i18n.LANGS:
         for n, k in order:
             t, r = i18n.SEC[k][lg]
@@ -725,7 +738,7 @@ def main():
         rtl = lg == "ar"
         out = tpl0
         for k, v in {"{{LANGBAR}}": " ".join(bar), "{{NAV}}": nav, "{{DIR_OPEN}}": '<div dir="rtl">' if rtl else "", "{{DIR_CLOSE}}": "</div>" if rtl else "", "{{SD}}": "" if lg == "en" else lg + "/", "{{HERO}}": HERO[lg], "{{CAREER}}": CAR[lg], "{{RADAR}}": RAD[lg], "{{TELE}}": TEL[lg], "{{GRAV}}": GRV[lg], **{"{{" + k + "}}": v for k, v in NAR[lg].items()}, "{{WORLDS}}": "<p align=\"center\"><sub><b>" + WH[lg] + "</b></sub></p>\n<table><tr><td width=\"50%\">" + WORLD_ROWS[0] + "</td><td width=\"50%\">" + WORLD_ROWS[1] + "</td></tr><tr><td>" + WORLD_ROWS[2] + "</td><td>" + WORLD_ROWS[3] + "</td></tr></table>", "{{DEVLOG}}": DLG[lg], "{{STANDARDS}}": STD[lg], "{{MAPPING}}": MAP[lg], "{{CSTATS}}": CST[lg], "{{ORBIT}}": ORB[lg], "{{BD}}": "assets/branding/" + ("" if lg == "en" else lg + "/"), "{{GD}}": "assets/generated/" + ("" if lg == "en" else lg + "/"),
-                     "{{GRID}}": grid, "{{LAB}}": lab, "{{REPOS}}": repo_table(), "{{SNAKE}}": snake, "{{UPDATED}}": R.get("generated", "pending first workflow run"), "{{OWNER}}": P["owner"],
+                     "{{GRID}}": grid, "{{STUDIO}}": studio_grid(T), "{{LAB}}": lab, "{{REPOS}}": repo_table(), "{{SNAKE}}": snake, "{{UPDATED}}": R.get("generated", "pending first workflow run"), "{{OWNER}}": P["owner"],
                      "{{LINKEDIN}}": P["contact"]["linkedin"], "{{SITE}}": P["contact"]["site"]}.items(): out = out.replace(k, v)
         out = re.sub(r"\{\{t\.(\w+)\}\}", lambda m: T[m.group(1)], out)
         write(fname, out)

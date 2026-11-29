@@ -1,7 +1,7 @@
 <!-- GENERATED FILE: edit templates/README.tpl.md, scripts/i18n.py and data/*.json, then run `python3 scripts/build.py`. -->
 <div align="center">
 
-<p>🌐 <a href="README.md"><img src="https://img.shields.io/badge/English-00D4FF?style=flat-square&labelColor=0D1117&logoColor=black" alt="English"></a> <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Español"></a> <a href="README.de.md"><img src="https://img.shields.io/badge/Deutsch-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Deutsch"></a> <a href="README.it.md"><img src="https://img.shields.io/badge/Italiano-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Italiano"></a> <a href="README.fr.md"><img src="https://img.shields.io/badge/Fran%C3%A7ais-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Français"></a> <a href="README.zh.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="中文"></a> <a href="README.ar.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="العربية"></a> </p>
+<p>🌐 <a href="README.md"><img src="https://img.shields.io/badge/English-00D4FF?style=flat-square&labelColor=0D1117&logoColor=black" alt="English"></a> <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Español"></a> <a href="README.de.md"><img src="https://img.shields.io/badge/Deutsch-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Deutsch"></a> <a href="README.it.md"><img src="https://img.shields.io/badge/Italiano-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Italiano"></a> <a href="README.fr.md"><img src="https://img.shields.io/badge/Fran%C3%A7ais-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Français"></a> <a href="README.zh.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="中文"></a> <a href="README.ar.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="العربية"></a> <a href="README.pt.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Português"></a> <a href="README.pl.md"><img src="https://img.shields.io/badge/Polski-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Polski"></a> <a href="README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Русский"></a> </p>
 
 <img src="assets/branding/hero-e21427ce.svg" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
 
@@ -318,17 +318,36 @@ NDT has been my craft since 2007: welds, aircraft engines and rocket structures,
 
 <br>
 
-- [`island-crew-downloads`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads) <sub>HTML · [`island-crew-suite-v1.0.0-macos`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-23</sub>
+- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>JavaScript · 2026-11-29</sub>
+- [`MyBrain`](https://github.com/MAXIMILIANOGROSS/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
+- [`island-crew-downloads`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
+- [`virtual-office`](https://github.com/MAXIMILIANOGROSS/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
+- [`islandcreativestudio`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
 - [`islandcrewsuite`](https://github.com/MAXIMILIANOGROSS/islandcrewsuite) — suite marketing <sub>Python · 2026-11-15</sub>
-- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>JavaScript · 2026-11-01</sub>
-- [`MyBrain`](https://github.com/MAXIMILIANOGROSS/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>TypeScript · 2026-10-28</sub>
-- [`virtual-office`](https://github.com/MAXIMILIANOGROSS/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-10-23</sub>
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Last refreshed by GitHub Actions: 2026-11-28 13:39 UTC</sub>
+<sub>Last refreshed by GitHub Actions: 2026-11-29 03:07 UTC</sub>
 
 </details>
+
+<a id="studio"></a>
+<img src="assets/sections/studio.svg" alt="08 Repo Studio" width="100%">
+
+<div align="center">
+
+<sub>Every repository has an animated banner, a tech README and pages in 7 languages.</sub>
+
+<table>
+<tr><td width="50%" valign="top"><img src="assets/repos/islandcreativestudio.svg" alt="islandcreativestudio" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio"><b>islandcreativestudio →</b></a></td><td width="50%" valign="top"><img src="assets/repos/island-crew-ai-office.svg" alt="island-crew-ai-office" width="100%"><br><b>island-crew-ai-office</b> · <sub>private source</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/repos/virtual-office.svg" alt="virtual-office" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/virtual-office"><b>virtual-office →</b></a></td><td width="50%" valign="top"><img src="assets/repos/cabrasbeat.svg" alt="cabrasbeat" width="100%"><br><b>cabrasbeat</b> · <sub>private source</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/repos/island-crew-downloads.svg" alt="island-crew-downloads" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads"><b>island-crew-downloads →</b></a></td><td width="50%" valign="top"><img src="assets/repos/mybrain.svg" alt="MyBrain" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/MyBrain"><b>MyBrain →</b></a></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/repos/meeting-booker-repo.svg" alt="meeting-booker-repo" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/meeting-booker-repo"><b>meeting-booker-repo →</b></a></td><td width="50%" valign="top"><img src="assets/repos/island-crew-web.svg" alt="island-crew-web" width="100%"><br><b>island-crew-web</b> · <sub>private source</sub></td></tr>
+</table>
+
+</div>
+
+<img src="assets/generated/pulse.svg" alt="" width="100%">
 
 <a id="lab"></a>
 <img src="assets/sections/lab.svg" alt="08 Open source and labs" width="100%">
@@ -339,11 +358,11 @@ NDT has been my craft since 2007: welds, aircraft engines and rocket structures,
 - **Virtual Office** `OPEN SOURCE` — 3D virtual office with 43 AI agents. Blank template on Next.js + Supabase. · [repo](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `RELEASE` — Self-installing Mac / Windows marketing suite for restaurants. Downloads published as releases. · [repo](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/gravity-n-5c6c1969.svg"><img src="assets/generated/gravity-2d6a5fee.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="assets/generated/gravity-n-1bf48aec.svg"><img src="assets/generated/gravity-dac9ad8c.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/devlog-n-763b0ed3.svg"><img src="assets/generated/devlog-2505ef65.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="assets/generated/devlog-n-3795333a.svg"><img src="assets/generated/devlog-7d29efa2.svg" alt="Development log" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/telemetry-n-6914da48.svg"><img src="assets/generated/telemetry-90763910.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="assets/generated/telemetry-n-dae9561b.svg"><img src="assets/generated/telemetry-67da318b.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 Beyond software</b></summary>

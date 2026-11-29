@@ -3,7 +3,7 @@
 import json, pathlib, re, sys, xml.etree.ElementTree as ET
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 errs = []
-FILES = ["README.md"] + [f"README.{c}.md" for c in ("es","de","it","fr","zh","ar")]
+FILES = ["README.md"] + [f"README.{c}.md" for c in ("es","de","it","fr","zh","ar","pt","pl","ru")]
 readme = "\n".join((ROOT / f).read_text(encoding="utf-8") for f in FILES)
 for ref in re.findall(r'(?:src|srcset)="(assets/[^"]+)"', readme):
     if not (ROOT / ref).exists(): errs.append(f"missing asset: {ref}")

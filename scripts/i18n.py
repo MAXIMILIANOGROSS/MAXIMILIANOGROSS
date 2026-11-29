@@ -246,3 +246,17 @@ FT={'en': ('THINK · BUILD · SHIP · EVOLVE', 'INDEPENDENT SOFTWARE DEVELOPER')
 
 NCAREER={'en': 'CAREER', 'es': 'CARRERA', 'de': 'KARRIERE', 'it': 'CARRIERA', 'fr': 'PARCOURS', 'zh': '履历', 'ar': 'المسار'}
 for _l,_v in NCAREER.items(): T[_l]['n_career']=_v
+
+# ---- Idiomas añadidos (pt · pl · ru) y sección «Repo Studio» ----
+from i18n_extra import E as _E, STUDIO as _STUDIO
+for _lg, _d in _E.items():
+    if any(l == _lg for l, _, _ in LANGS): continue
+    LANGS.append((_lg, _lg.upper(), f"README.{_lg}.md")); NAMES[_lg] = _d["NAMES"]
+    for _k in ("ABOUT2", "CAREER", "FT", "HEAD", "IND", "J", "M", "NCAREER", "PLD", "S", "VO"):
+        globals()[_k][_lg] = _d[_k]
+    T[_lg] = dict(T["en"]); T[_lg].update(_d["T"])
+    _tx = list(_d["TX"]); _tx[1] = _d["T"]["pld_p"]; _tx[2] = _d["T"]["pld_li"]; TX[_lg] = tuple(_tx)
+    for _k in ("CAT", "LABT", "PROJ", "SEC", "ST"):
+        for _key, _val in _d[_k].items(): globals()[_k].setdefault(_key, {})[_lg] = _val
+for _lg in T: T[_lg]["studio_note"] = _STUDIO[_lg][2]
+SEC["studio"] = {_lg: (_STUDIO[_lg][0], _STUDIO[_lg][1]) for _lg in _STUDIO}

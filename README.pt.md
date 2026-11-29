@@ -1,0 +1,420 @@
+<!-- GENERATED FILE: edit templates/README.tpl.md, scripts/i18n.py and data/*.json, then run `python3 scripts/build.py`. -->
+<div align="center">
+
+<p>🌐 <a href="README.md"><img src="https://img.shields.io/badge/English-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="English"></a> <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Español"></a> <a href="README.de.md"><img src="https://img.shields.io/badge/Deutsch-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Deutsch"></a> <a href="README.it.md"><img src="https://img.shields.io/badge/Italiano-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Italiano"></a> <a href="README.fr.md"><img src="https://img.shields.io/badge/Fran%C3%A7ais-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Français"></a> <a href="README.zh.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="中文"></a> <a href="README.ar.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="العربية"></a> <a href="README.pt.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-00D4FF?style=flat-square&labelColor=0D1117&logoColor=black" alt="Português"></a> <a href="README.pl.md"><img src="https://img.shields.io/badge/Polski-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Polski"></a> <a href="README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Русский"></a> </p>
+
+<img src="assets/branding/pt/hero-c19b33be.svg" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
+
+<a href="#about"><img src="assets/generated/pt/nav-about-53720d19.svg" alt="SOBRE MIM" height="44"></a>&nbsp;<a href="#products"><img src="assets/generated/pt/nav-products-f34dd58d.svg" alt="PRODUTOS" height="44"></a>&nbsp;<a href="#radar"><img src="assets/generated/pt/nav-radar-f5d9c80f.svg" alt="RADAR" height="44"></a>&nbsp;<a href="#building"><img src="assets/generated/pt/nav-building-cb04df32.svg" alt="EM CONSTRUÇÃO" height="44"></a>&nbsp;<a href="#career"><img src="assets/generated/pt/nav-career-bfaed2f9.svg" alt="CARREIRA" height="44"></a>&nbsp;<a href="#metrics"><img src="assets/generated/pt/nav-metrics-9f9cf724.svg" alt="MÉTRICAS" height="44"></a>&nbsp;<a href="#connect"><img src="assets/generated/pt/nav-connect-c4c9ab0c.svg" alt="CONTACTO" height="44"></a>
+
+**Transformo ideias em software.**<br>
+Aplicações · software de desktop · plataformas web · IA e automação — do conceito à entrega.
+
+<sub><i>Inspecionei soldaduras, motores de aviões e foguetes. Agora inspeciono código.</i></sub>
+
+<br><br>
+<img src="assets/generated/pt/ticker.svg" alt="Live status ticker" width="100%">
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
+</div>
+
+
+
+<a id="about"></a>
+<img src="assets/sections/pt/about.svg" alt="01 About" width="100%">
+
+<div align="center">
+
+<img src="assets/branding/photo-about.jpg" alt="Maximiliano Olmos Sánchez" width="200">
+
+</div>
+
+Sou desenvolvedor de software independente e criador de produtos. Não entrego funcionalidades soltas — entrego **produtos completos**: ideia, interface, aplicação, backend, integrações, testes, documentação e lançamento.
+
+Venho da qualidade de nível aeroespacial: END desde 2007, **PLD Space** (Miura 1), auditorias da **Bureau Veritas** e **SR Technics** — por isso construo com mentalidade de *tolerância zero*: rastreabilidade, verificação e resultados reproduzíveis.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**O QUE CONSTRUO**
+
+- Apps móveis (iOS · Android)
+- Software de desktop (macOS · Windows)
+- Plataformas web
+- Ferramentas de IA e agentes de voz
+- Automação e ecossistemas de software
+
+</td>
+<td width="50%" valign="top">
+
+**COMO TRABALHO**
+
+`Pensar → Desenhar → Construir → Testar → Entregar → Melhorar`
+
+Independente, documentado, entregue. Aprendo criando produtos reais.
+
+</td>
+</tr>
+</table>
+
+<details open>
+<summary><b>🌐 O ecossistema Island Crew — talento, escritório IA, restaurantes, academia, media</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
+
+<sub>Um ecossistema para pessoas, negócios e inovação nas Canárias — o Maxi OS coordena um Escritório IA de 60 agentes em 16 departamentos.</sub>
+
+</div>
+
+</details>
+
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
+<a id="products"></a>
+<img src="assets/sections/pt/products.svg" alt="02 Product lab" width="100%">
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/projects/pt/enodeus.svg" alt="ENODEUS — PUBLISHED" width="100%"><br><a href="https://enodeus.ch"><b>Abrir Enodeus →</b></a></td>
+<td width="50%" valign="top"><img src="assets/projects/pt/island-crew.svg" alt="ISLAND CREW — PUBLISHED" width="100%"><br><a href="https://islandcrew.es"><b>Abrir Island Crew →</b></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/projects/pt/lebenslaufy.svg" alt="LEBENSLAUFY — PUBLISHED" width="100%"><br><a href="https://lebenslaufy.com"><b>Abrir Lebenslaufy →</b></a></td>
+<td width="50%" valign="top"><img src="assets/projects/pt/tomagua.svg" alt="TOMAGUA — PUBLISHED" width="100%"><br><sub>código privado</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/projects/pt/carbonuxis.svg" alt="CARBONUXIS — PUBLISHED" width="100%"><br><sub>código privado</sub></td>
+<td width="50%" valign="top"><img src="assets/projects/pt/carta-viva.svg" alt="CARTA VIVA — FINISHED" width="100%"><br><sub>código privado</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/projects/pt/ai-office.svg" alt="ISLAND CREW IA · CALL CENTER — BUILDING" width="100%"><br><sub>código privado</sub></td>
+</tr>
+</table>
+
+<p align="center"><sub><b>MUNDOS DE PRODUTO · CAPTURAS REAIS DE SITES ATIVOS</b></sub></p>
+<table><tr><td width="50%"><a href="https://enodeus.ch"><img src="assets/products/world-enodeus-c86d3a4f.svg" alt="ENODEUS" width="100%"></a></td><td width="50%"><a href="https://islandcrew.es"><img src="assets/products/world-islandcrew-b9e3cdad.svg" alt="ISLAND CREW" width="100%"></a></td></tr><tr><td><a href="https://enodeus.ch"><img src="assets/products/world-carbonuxis-2dbc994f.svg" alt="CARBONUXIS" width="100%"></a></td><td><a href="https://lebenslaufy.com"><img src="assets/products/world-lebenslaufy-4c142fe9.svg" alt="LEBENSLAUFY" width="100%"></a></td></tr></table>
+
+<details open>
+<summary><b>📱 Na App Store — as minhas apps publicadas para iPhone e iPad</b></summary>
+
+<br>
+
+<img src="assets/screenshots/appstore.png" alt="App Store developer page: Island Crew, TOMAGUA, CARBONUXIS, Lebenslaufy, ENODEUS" width="720">
+
+</details>
+
+<sub>As etiquetas de estado são honestas: vêm de <code>data/projects.json</code>. «Código privado» significa que o produto existe, mas o código não é público.</sub>
+
+</div>
+
+<a id="radar"></a>
+<img src="assets/sections/pt/radar.svg" alt="03 Project radar" width="100%">
+
+<div align="center">
+
+<img src="assets/generated/pt/radar-12195b23.svg" alt="Project radar" width="100%">
+
+</div>
+
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
+<a id="building"></a>
+<img src="assets/sections/pt/building.svg" alt="04 Currently building" width="100%">
+
+<div align="center">
+
+<img src="assets/generated/pt/terminal.svg" alt="System status terminal (visual only)" width="100%">
+
+</div>
+
+**Island Crew IA — Call Center Software & Hardware.** Uma central telefónica com rececionista de voz com IA: atende chamadas, marca consultas, redige e-mails para clientes que o dono aprova e informa através de painéis. Instaladores para macOS e Windows.
+
+<details>
+<summary><b>📸 Galeria do call center — interface, conceito de hardware e marketing</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="assets/screenshots/centralita-ui.jpg" alt="Island Crew AI Office: switchboard interface" width="100%">
+<img src="assets/screenshots/centralita-ui-alt.jpg" alt="Island Crew AI Office: alternative layout" width="100%">
+
+<table>
+<tr>
+<td width="50%"><img src="assets/screenshots/call-center-hardware.jpg" alt="Island Crew AI Call Center hardware concept" width="100%"></td>
+<td width="50%"><img src="assets/screenshots/centralita-promo-en.jpg" alt="Island Crew Centralita promo (English)" width="100%"></td>
+</tr>
+<tr>
+<td colspan="2"><img src="assets/screenshots/centralita-promo-es.jpg" alt="Island Crew Centralita promo (Spanish)" width="100%"></td>
+</tr>
+</table>
+
+<sub>As imagens de hardware e marketing são conceitos de design; a interface é o software real.</sub>
+
+</div>
+
+</details>
+
+<details>
+<summary><b>⚡ Áreas de exploração e roteiro</b></summary>
+
+<br>
+
+| Área | Direção |
+|---|---|
+| Móvel | Evoluir as apps publicadas; Carbonuxis Android em testes QA |
+| Desktop | Software multiplataforma descarregável com instaladores de um clique |
+| IA | Integrações úteis e reais: agentes de voz, resumos, agendamento |
+| Automação | Eliminar trabalho repetitivo, com uma pessoa a aprovar o que importa |
+| Infraestrutura | Fiabilidade, arquitetura, automação de lançamentos |
+
+</details>
+
+<a id="pipeline"></a>
+<img src="assets/sections/pt/pipeline.svg" alt="05 Engineering pipeline" width="100%">
+
+<div align="center">
+
+<img src="assets/generated/pt/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
+
+</div>
+
+<details>
+<summary><b>▸ O fluxo como diagrama (Mermaid)</b></summary>
+
+```mermaid
+flowchart LR
+    A([IDEA]) --> B[RESEARCH] --> C[DESIGN] --> D[ARCHITECTURE] --> E[DEVELOP] --> F[TEST / QA] --> G[DEPLOY] --> H([ITERATE])
+    H -. feedback .-> A
+```
+
+</details>
+
+<details>
+<summary><b>▸ Princípios de engenharia</b></summary>
+
+<br>
+
+- **Verificar, não supor.** Cada afirmação é testada antes de a dar como feita.
+- **Rastreabilidade.** Do mundo END: cada resultado pode ser rastreado até à origem.
+- **Uma pessoa no comando.** A automação propõe; o dono aprova o que sai.
+- **Entregar pequeno, entregar real.** Uma versão que funciona vale mais do que um plano perfeito.
+
+</details>
+
+<a id="stack"></a>
+<img src="assets/sections/pt/stack.svg" alt="06 Tech stack" width="100%">
+
+<div align="center">
+
+<img src="assets/generated/pt/orbit-cf73a4e5.svg" alt="Technology orbit" width="100%">
+
+</div>
+
+<details>
+<summary><b>▸ Stack em ícones</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=swift,kotlin,python,ts,js,html&theme=dark" alt="Languages"><br>
+<img src="https://skillicons.dev/icons?i=fastapi,nextjs,firebase,supabase,sqlite,vercel&theme=dark" alt="Frameworks and services"><br>
+<img src="https://skillicons.dev/icons?i=git,github,xcode,androidstudio,vscode&theme=dark" alt="Tools">
+
+</div>
+
+</details>
+
+<div align="center">
+
+<sub>Apenas tecnologias que aparecem nos meus repositórios reais.</sub>
+
+</div>
+
+<a id="career"></a>
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>🧬 De inspetor END a criador de software — o meu percurso</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="assets/generated/pt/journey-a7b31a3a.svg" alt="Career journey from NDT inspector to software builder" width="100%">
+
+<br>
+
+<img src="assets/generated/pt/cstats-36274147.svg" alt="Career numbers: 19+ years in NDT, 300+ aircraft inspections, Miura 1, iOS app live" width="100%">
+
+</div>
+
+O END é o meu ofício desde 2007: soldaduras, motores de aviões e estruturas de foguetes, na Argentina, Espanha e Suíça. Na **PLD Space** trabalhei no **Miura 1** — o primeiro foguete construído em Espanha — e fui o primeiro radiógrafo argentino a realizar ensaios radiográficos nele. Na **SR Technics** realizei **mais de 300 inspeções em componentes críticos de aviões**. Há cerca de um ano comecei a transição para o software: aprendi Swift e SwiftUI sozinho e lancei o **ENODEUS**, uma app iOS nativa que automatiza o trabalho de inspeção que eu fazia à mão. Mesma disciplina, novo material.
+
+- VT, PT, MT, RT e UT na prática em aeroespacial, energia e indústria
+- Trabalho sob requisitos EASA, EN 4179, ISO 9001 e ASME: relatórios, não conformidades, análise de causa raiz, auditorias
+- Agora: Swift, SwiftUI, Firebase e conformidade com a App Store — os hábitos de lançar um produto real
+
+<div align="center">
+
+<picture><source media="(max-width: 700px)" srcset="assets/generated/pt/standards-n-5df0cc8e.svg"><img src="assets/generated/pt/standards-59e1de35.svg" alt="Normas e credenciais" width="100%"></picture>
+
+<br><br>
+
+<picture><source media="(max-width: 700px)" srcset="assets/generated/pt/mapping-n-f1a45a86.svg"><img src="assets/generated/pt/mapping-89bd2750.svg" alt="What NDT methods taught me about code" width="100%"></picture>
+
+</div>
+
+<sub>PT = líquidos penetrantes · MT = partículas magnéticas · VT = visual · RT = radiografia</sub>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="33%"><img src="assets/screenshots/sr-1.jpg" alt="Fluorescent penetrant inspection of an engine component at SR Technics" width="100%"></td>
+<td width="33%"><img src="assets/screenshots/sr-2.jpg" alt="At SR Technics Zürich with a jet engine" width="100%"></td>
+<td width="33%"><img src="assets/screenshots/sr-3.jpg" alt="SR Technics FPI inspection line" width="100%"></td>
+</tr>
+</table>
+
+<sub>SR Technics, Zurique: inspeção por penetrantes fluorescentes de um componente de motor, o hangar de motores e a linha FPI.</sub>
+
+<table>
+<tr>
+<td width="25%"><img src="assets/screenshots/pld-1.jpg" alt="Inspecting a rocket tank section at PLD Space" width="100%"></td>
+<td width="25%"><img src="assets/screenshots/pld-2.jpg" alt="At the PLD Space workshop" width="100%"></td>
+<td width="25%"><img src="assets/screenshots/pld-3.jpg" alt="Rocket launch" width="100%"></td>
+<td width="25%"><img src="assets/screenshots/pld-4.jpg" alt="Rocket lifting off the launch rail" width="100%"></td>
+</tr>
+</table>
+
+<sub>Fotos do meu tempo na PLD Space: inspeção de uma secção de tanque, a oficina e um lançamento de foguete.</sub>
+
+</div>
+
+</details>
+
+<a id="metrics"></a>
+<img src="assets/sections/pt/metrics.svg" alt="07 Verified metrics" width="100%">
+
+<div align="center">
+
+<img src="assets/generated/pt/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg"><img alt="Contribution snake" src="assets/generated/snake.svg" width="100%"></picture>
+
+</div>
+
+<details>
+<summary><b>📦 Repositórios públicos (gerados automaticamente)</b></summary>
+
+<br>
+
+- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>JavaScript · 2026-11-29</sub>
+- [`MyBrain`](https://github.com/MAXIMILIANOGROSS/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
+- [`island-crew-downloads`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
+- [`virtual-office`](https://github.com/MAXIMILIANOGROSS/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
+- [`islandcreativestudio`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
+- [`islandcrewsuite`](https://github.com/MAXIMILIANOGROSS/islandcrewsuite) — suite marketing <sub>Python · 2026-11-15</sub>
+- [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
+- [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
+
+<sub>Atualizado pela última vez pelo GitHub Actions: 2026-11-29 03:07 UTC</sub>
+
+</details>
+
+<a id="studio"></a>
+<img src="assets/sections/pt/studio.svg" alt="08 Repo Studio" width="100%">
+
+<div align="center">
+
+<sub>Cada repositório tem banner animado, README tecnológico e páginas em 7 idiomas.</sub>
+
+<table>
+<tr><td width="50%" valign="top"><img src="assets/repos/islandcreativestudio.svg" alt="islandcreativestudio" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio"><b>islandcreativestudio →</b></a></td><td width="50%" valign="top"><img src="assets/repos/island-crew-ai-office.svg" alt="island-crew-ai-office" width="100%"><br><b>island-crew-ai-office</b> · <sub>código privado</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/repos/virtual-office.svg" alt="virtual-office" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/virtual-office"><b>virtual-office →</b></a></td><td width="50%" valign="top"><img src="assets/repos/cabrasbeat.svg" alt="cabrasbeat" width="100%"><br><b>cabrasbeat</b> · <sub>código privado</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/repos/island-crew-downloads.svg" alt="island-crew-downloads" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads"><b>island-crew-downloads →</b></a></td><td width="50%" valign="top"><img src="assets/repos/mybrain.svg" alt="MyBrain" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/MyBrain"><b>MyBrain →</b></a></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/repos/meeting-booker-repo.svg" alt="meeting-booker-repo" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/meeting-booker-repo"><b>meeting-booker-repo →</b></a></td><td width="50%" valign="top"><img src="assets/repos/island-crew-web.svg" alt="island-crew-web" width="100%"><br><b>island-crew-web</b> · <sub>código privado</sub></td></tr>
+</table>
+
+</div>
+
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
+<a id="lab"></a>
+<img src="assets/sections/pt/lab.svg" alt="08 Open source and labs" width="100%">
+
+
+- **ENODEUS** `SUITE SaaS` — Suite SaaS para empresas: digitaliza processos e inspeções de qualidade em 15 setores industriais. · [site](https://enodeus.ch)
+- **MyBrain** `CÓDIGO ABERTO · MIT` — Um segundo eu: observa dados reais, propõe uma ação por dia, espera aprovação e aprende. · [repo](https://github.com/MAXIMILIANOGROSS/MyBrain)
+- **Virtual Office** `CÓDIGO ABERTO` — Escritório virtual 3D com 43 agentes de IA. Modelo em branco com Next.js + Supabase. · [repo](https://github.com/MAXIMILIANOGROSS/virtual-office)
+- **Island Crew Suite** `RELEASE` — Suite de marketing para restaurantes que se instala sozinha em Mac / Windows. Downloads publicados como releases. · [repo](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
+
+<picture><source media="(max-width: 700px)" srcset="assets/generated/pt/gravity-n-58c4ea9f.svg"><img src="assets/generated/pt/gravity-c31efe35.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+
+<picture><source media="(max-width: 700px)" srcset="assets/generated/pt/devlog-n-4584831f.svg"><img src="assets/generated/pt/devlog-83b447f0.svg" alt="Development log" width="100%"></picture>
+
+<picture><source media="(max-width: 700px)" srcset="assets/generated/pt/telemetry-n-a1ff40e5.svg"><img src="assets/generated/pt/telemetry-ed733e74.svg" alt="Development telemetry" width="100%"></picture>
+
+<details>
+<summary><b>🎧 Além do software</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="assets/screenshots/cabra-beats.jpg" alt="Cabra Beats DJ goat in the studio" width="48%"> <img src="assets/screenshots/dj-goat.png" alt="DJ goat" width="22%"> <img src="assets/screenshots/mascot.png" alt="Island Crew call-center goat" width="22%">
+
+</div>
+
+Produção musical, design de som, conceitos visuais e branding — incluindo o **Cabra Beats**, uma ferramenta de criação musical com IA para jingles e canções de negócios. Pensamento técnico com criatividade.
+
+<a href="https://www.youtube.com/@IslandCrewYT"><img src="https://img.shields.io/badge/CABRA_BEATS_·_YOUTUBE-@IslandCrewYT-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a> <sub>Canal automático — canções e jingles publicados pelo Cabra Beats.</sub>
+
+</details>
+
+<details>
+<summary><code>sudo reveal_more</code></summary>
+
+<br>
+
+```text
+[sudo] password for maximiliano: ********
+Access granted.
+
+> This profile is generated by its own scripts (scripts/build.py).
+> Every number above is pulled from the GitHub API — or it isn't shown.
+> Fun fact: the radar sweeps once every 12 seconds. Nobody asked, it just felt right.
+> The next build is already running. Check back soon.
+```
+
+</details>
+
+<a id="connect"></a>
+<img src="assets/sections/pt/connect.svg" alt="09 Connect" width="100%">
+
+<div align="center">
+
+**Queres construir algo com significado em conjunto?**<br>
+Aberto a oportunidades remotas, colaborações de software e projetos interessantes — Grécia / UE.
+
+<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://github.com/MAXIMILIANOGROSS"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://enodeus.ch"><img src="https://img.shields.io/badge/ENODEUS-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=black"></a>
+<a href="https://islandcrew.es"><img src="https://img.shields.io/badge/ISLANDCREW.ES-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00D4FF"></a>
+<a href="https://www.youtube.com/@IslandCrewYT"><img src="https://img.shields.io/badge/YOUTUBE-@IslandCrewYT-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+<a href="https://lebenslaufy.com"><img src="https://img.shields.io/badge/LEBENSLAUFY.COM-D32F2F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+
+<img src="assets/branding/pt/footer.svg" alt="Think. Build. Ship. Evolve." width="100%">
+
+</div>
+
+

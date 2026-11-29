@@ -292,6 +292,19 @@ flowchart LR
 
 </details>
 
+<a id="studio"></a>
+<img src="assets/sections/{{SD}}studio.svg" alt="08 Repo Studio" width="100%">
+
+<div align="center">
+
+<sub>{{t.studio_note}}</sub>
+
+{{STUDIO}}
+
+</div>
+
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
 <a id="lab"></a>
 <img src="assets/sections/{{SD}}lab.svg" alt="08 Open source and labs" width="100%">
 

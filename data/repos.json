@@ -1,10 +1,104 @@
 {
- "generated": "2026-11-28 13:39 UTC",
+ "generated": "2026-11-29 03:07 UTC",
  "public_repos": [
+  {
+   "name": "meeting-booker-repo",
+   "description": "",
+   "language": "JavaScript",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    8,
+    0,
+    0,
+    0,
+    2
+   ],
+   "recent": [
+    {
+     "msg": "README: textos de proveedores de IA",
+     "date": "2026-11-29T03:02:19Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/6b1237e44a7d919551670a451686b9be23681b4b"
+    },
+    {
+     "msg": "README: banner animado en 7 idiomas (EN · ES · DE · PT · ZH · PL · RU) y páginas por idiom",
+     "date": "2026-11-29T02:04:47Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/b817f5896b83e39d2cd8a1c4da8c4599bc427f12"
+    },
+    {
+     "msg": "Arregla los desplegables que se cerraban al abrirlos",
+     "date": "2026-11-01T15:45:58Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/7e1520fe080d909c31386dbb3a0e75b825552904"
+    }
+   ],
+   "langs": {
+    "JavaScript": 89412,
+    "Python": 65970,
+    "HTML": 54585
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-29T03:02:21Z",
+   "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo",
+   "license": "",
+   "release": null
+  },
+  {
+   "name": "MyBrain",
+   "description": "Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT",
+   "language": "Python",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    1,
+    0,
+    0,
+    0,
+    2
+   ],
+   "recent": [
+    {
+     "msg": "README: banner animado en 7 idiomas (EN · ES · DE · PT · ZH · PL · RU) y páginas por idiom",
+     "date": "2026-11-29T02:05:09Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/MyBrain/commit/811c3da49f0e68f078d59ebd36c51dcbbb7d0bdc"
+    },
+    {
+     "msg": "README: diseño tecnológico EN/ES con portada animada, ciclo y tarjetas",
+     "date": "2026-11-29T01:50:45Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/MyBrain/commit/c2f98b3774b8787348223c6cce00fccb5b5a550c"
+    },
+    {
+     "msg": "Port statistics, autonomy policy and hive core; add capabilities doc and CI",
+     "date": "2026-10-28T13:53:56Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/MyBrain/commit/05d108839f18336ae5371dcf22d9f3f84a0a3cdd"
+    }
+   ],
+   "langs": {
+    "Python": 76214,
+    "TypeScript": 23432,
+    "JavaScript": 6829
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-29T02:05:12Z",
+   "url": "https://github.com/MAXIMILIANOGROSS/MyBrain",
+   "license": "MIT",
+   "release": null
+  },
   {
    "name": "island-crew-downloads",
    "description": "island-crew-downloads",
-   "language": "HTML",
+   "language": "Python",
    "weekly": [
     0,
     0,
@@ -17,15 +111,27 @@
     0,
     0,
     0,
-    0
+    2
    ],
-   "recent": [],
+   "recent": [
+    {
+     "msg": "README: banner animado en 7 idiomas (EN · ES · DE · PT · ZH · PL · RU) y páginas por idiom",
+     "date": "2026-11-29T02:04:43Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/commit/a8a24acb57931692f5e87aadef7e83bcccac7b0b"
+    },
+    {
+     "msg": "README: diseño tecnológico ES/EN y sección de Cabra Beats con su imagen",
+     "date": "2026-11-29T01:48:22Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/commit/3e2bac2459f462c390840b273194dfb5c23f96b0"
+    }
+   ],
    "langs": {
+    "Python": 69155,
     "HTML": 9394
    },
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-11-23T11:50:06Z",
+   "pushed_at": "2026-11-29T02:04:46Z",
    "url": "https://github.com/MAXIMILIANOGROSS/island-crew-downloads",
    "license": "NOASSERTION",
    "release": {
@@ -33,6 +139,105 @@
     "name": "Island Crew Suite 1.0.0 para Mac (Apple Silicon)",
     "url": "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64",
     "date": "2026-11-23T01:06:21Z"
+   }
+  },
+  {
+   "name": "virtual-office",
+   "description": "Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase.",
+   "language": "TypeScript",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "recent": [
+    {
+     "msg": "README: banner animado en 7 idiomas (EN · ES · DE · PT · ZH · PL · RU) y páginas por idiom",
+     "date": "2026-11-29T02:04:40Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/virtual-office/commit/3d51a7d9b14740a48bd7b97a89c42f4e6c45f366"
+    },
+    {
+     "msg": "README: diseño tecnológico ES/EN, imágenes de la oficina y licencia coherente",
+     "date": "2026-11-29T01:45:53Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/virtual-office/commit/9f2787384060af3e87cef5cfcc745251c5e976d3"
+    },
+    {
+     "msg": "Author: Maximiliano Olmos Sanchez (Developer)",
+     "date": "2026-10-23T16:31:14Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/virtual-office/commit/4b08c268c354a7b8df90ffc851bb1ef616cce9fa"
+    }
+   ],
+   "langs": {
+    "TypeScript": 666050,
+    "Python": 76984,
+    "PLpgSQL": 64688,
+    "JavaScript": 3804,
+    "CSS": 262
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-29T02:04:42Z",
+   "url": "https://github.com/MAXIMILIANOGROSS/virtual-office",
+   "license": "NOASSERTION",
+   "release": null
+  },
+  {
+   "name": "islandcreativestudio",
+   "description": "Conector to After Effects 2025",
+   "language": "JavaScript",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "recent": [
+    {
+     "msg": "README: banner animado en 7 idiomas (EN · ES · DE · PT · ZH · PL · RU) y páginas por idiom",
+     "date": "2026-11-29T02:04:37Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio/commit/3bb6fc1f3e29242f1df0654525abc7ba97ed0398"
+    },
+    {
+     "msg": "README: galería de capturas de la app (español e inglés) y generadores del README",
+     "date": "2026-11-29T01:53:44Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio/commit/cdb32931f44b7fb3fce2051111bbf1fbc81ce117"
+    }
+   ],
+   "langs": {
+    "JavaScript": 131351,
+    "Python": 89912,
+    "CSS": 9403,
+    "HTML": 8437,
+    "PowerShell": 753,
+    "Shell": 567
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-29T02:04:39Z",
+   "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio",
+   "license": "NOASSERTION",
+   "release": {
+    "tag": "v0.1.0",
+    "name": "Island Creative Studio 0.1.0",
+    "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0",
+    "date": "2026-11-29T00:42:05Z"
    }
   },
   {
@@ -86,146 +291,6 @@
    "pushed_at": "2026-11-15T20:16:36Z",
    "url": "https://github.com/MAXIMILIANOGROSS/islandcrewsuite",
    "license": "",
-   "release": null
-  },
-  {
-   "name": "meeting-booker-repo",
-   "description": "",
-   "language": "JavaScript",
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    6,
-    8,
-    0,
-    0,
-    0,
-    0
-   ],
-   "recent": [
-    {
-     "msg": "Arregla los desplegables que se cerraban al abrirlos",
-     "date": "2026-11-01T15:45:58Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/7e1520fe080d909c31386dbb3a0e75b825552904"
-    },
-    {
-     "msg": "Booker Brody v1.1.0: lectura de CV, oferta por enlace, ATS, asistente guiado, Brody y test",
-     "date": "2026-10-31T14:54:50Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/d44c3f406a79650b2803f394b0d9e3f149cbcfec"
-    },
-    {
-     "msg": "Merge pull request #1 from MAXIMILIANOGROSS/integracion",
-     "date": "2026-10-31T12:17:32Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/992c289fabd45ef59bdbaa396e0c6123d85e52ad"
-    }
-   ],
-   "langs": {
-    "JavaScript": 89412,
-    "HTML": 54585
-   },
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-11-01T15:46:00Z",
-   "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo",
-   "license": "",
-   "release": null
-  },
-  {
-   "name": "MyBrain",
-   "description": "Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT",
-   "language": "TypeScript",
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    5,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "recent": [
-    {
-     "msg": "Author: Maximiliano Olmos Sanchez (Developer)",
-     "date": "2026-10-23T16:31:16Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/MyBrain/commit/f92e0938e664487af2d509c0828fd5a78d3e1ba6"
-    },
-    {
-     "msg": "Add MIT license and credits",
-     "date": "2026-10-23T16:30:17Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/MyBrain/commit/e74767f64f73652b832f561f244bcfd4c32d0c85"
-    },
-    {
-     "msg": "Add author",
-     "date": "2026-10-23T16:24:58Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/MyBrain/commit/3a867fbbbf39a50cf4bc9cef87a725ad9d822f26"
-    }
-   ],
-   "langs": {
-    "TypeScript": 23432,
-    "JavaScript": 6829
-   },
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-10-28T14:02:02Z",
-   "url": "https://github.com/MAXIMILIANOGROSS/MyBrain",
-   "license": "MIT",
-   "release": null
-  },
-  {
-   "name": "virtual-office",
-   "description": "Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase.",
-   "language": "TypeScript",
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    5,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "recent": [
-    {
-     "msg": "Author: Maximiliano Olmos Sanchez (Developer)",
-     "date": "2026-10-23T16:31:14Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/virtual-office/commit/4b08c268c354a7b8df90ffc851bb1ef616cce9fa"
-    },
-    {
-     "msg": "Credits and copyright: Maximiliano Olmos",
-     "date": "2026-10-23T16:30:11Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/virtual-office/commit/eb12bc1a3004ceb2c10a60909bad506d90e68720"
-    },
-    {
-     "msg": "Copyright: Maximiliano Olmos",
-     "date": "2026-10-23T16:24:55Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/virtual-office/commit/d8e82cbe9562f2b96876f49d34c8c03247633191"
-    }
-   ],
-   "langs": {
-    "TypeScript": 666050,
-    "PLpgSQL": 64688,
-    "JavaScript": 3804,
-    "CSS": 262
-   },
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-10-23T16:31:16Z",
-   "url": "https://github.com/MAXIMILIANOGROSS/virtual-office",
-   "license": "NOASSERTION",
    "release": null
   },
   {
@@ -300,15 +365,15 @@
   }
  ],
  "languages": {
-  "Python": 1044990,
+  "Python": 1423225,
   "TypeScript": 690888,
-  "JavaScript": 325876,
-  "HTML": 267463,
+  "JavaScript": 457227,
+  "HTML": 275900,
   "PLpgSQL": 81614,
-  "Shell": 36552,
+  "Shell": 37119,
   "Swift": 18953,
-  "PowerShell": 4537,
-  "Batchfile": 363,
-  "CSS": 262
+  "CSS": 9665,
+  "PowerShell": 5290,
+  "Batchfile": 363
  }
 }
