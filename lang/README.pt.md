@@ -137,7 +137,7 @@ Independente, documentado, entregue. Aprendo criando produtos reais.
 
 <img src="../assets/generated/pt/radar-12195b23.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/gravity-n-e1458435.svg"><img src="../assets/generated/pt/gravity-c509f9fb.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/gravity-n-66d63be9.svg"><img src="../assets/generated/pt/gravity-1c41b44a.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@ Independente, documentado, entregue. Aprendo criando produtos reais.
 
 <img src="../assets/generated/pt/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/devlog-n-52f7438e.svg"><img src="../assets/generated/pt/devlog-c8fd6b18.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/devlog-n-c1b07c4e.svg"><img src="../assets/generated/pt/devlog-ab1aeeb3.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 
 <img src="../assets/generated/pt/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-75042966.svg"><img src="../assets/generated/pt/telemetry-38e2e8d3.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-cbbe393b.svg"><img src="../assets/generated/pt/telemetry-4a555893.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -500,6 +500,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 
 <br>
 
+- [`swift-inspection-kit`](https://github.com/maximiliano-olmos-developer/swift-inspection-kit) — Quality-inspection core from ENODEUS as a tested Swift package: weighted assessments, verifiable document IDs, audited work orders and EN 16931 e-invoices. <sub>Swift · 2026-11-29</sub>
 - [`island-crew-ai-office`](https://github.com/maximiliano-olmos-developer/island-crew-ai-office) <sub>Python · [`v1.3.0`](https://github.com/maximiliano-olmos-developer/island-crew-ai-office/releases/tag/v1.3.0) · 2026-11-29</sub>
 - [`islandcreativestudio`](https://github.com/maximiliano-olmos-developer/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
 - [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — suite marketing <sub>Python · 2026-11-29</sub>
@@ -512,7 +513,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 - [`carbon-is-android`](https://github.com/maximiliano-olmos-developer/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Atualizado pela última vez pelo GitHub Actions: 2026-11-29 21:22 UTC</sub>
+<sub>Atualizado pela última vez pelo GitHub Actions: 2026-11-29 21:33 UTC</sub>
 
 </details>
 

@@ -1,6 +1,41 @@
 {
- "generated": "2026-11-29 21:22 UTC",
+ "generated": "2026-11-29 21:33 UTC",
  "public_repos": [
+  {
+   "name": "swift-inspection-kit",
+   "description": "Quality-inspection core from ENODEUS as a tested Swift package: weighted assessments, verifiable document IDs, audited work orders and EN 16931 e-invoices.",
+   "language": "Swift",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "recent": [
+    {
+     "msg": "InspectionKit: puntuación de inspecciones, IDs verificables, órdenes de trabajo y factura ",
+     "date": "2026-11-29T21:32:35Z",
+     "url": "https://github.com/maximiliano-olmos-developer/swift-inspection-kit/commit/24cb1be6b0b959b4062969e55128be6d3b85f366"
+    }
+   ],
+   "langs": {
+    "Swift": 25575
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-29T21:32:42Z",
+   "url": "https://github.com/maximiliano-olmos-developer/swift-inspection-kit",
+   "license": "MIT",
+   "release": null
+  },
   {
    "name": "island-crew-ai-office",
    "description": "",
@@ -536,7 +571,7 @@
   "TypeScript": 690888,
   "JavaScript": 507391,
   "HTML": 394683,
-  "Swift": 243506,
+  "Swift": 269081,
   "Shell": 88031,
   "PLpgSQL": 81614,
   "CSS": 37901,
