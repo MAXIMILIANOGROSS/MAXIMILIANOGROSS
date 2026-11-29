@@ -5,7 +5,7 @@
 
 <p>🌐 <a href="../README.md"><img src="https://img.shields.io/badge/English-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="English"></a> <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-00D4FF?style=flat-square&labelColor=0D1117&logoColor=black" alt="Español"></a> <a href="README.de.md"><img src="https://img.shields.io/badge/Deutsch-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Deutsch"></a> <a href="README.it.md"><img src="https://img.shields.io/badge/Italiano-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Italiano"></a> <a href="README.fr.md"><img src="https://img.shields.io/badge/Fran%C3%A7ais-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Français"></a> <a href="README.zh.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="中文"></a> <a href="README.ar.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="العربية"></a> <a href="README.pt.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Português"></a> <a href="README.pl.md"><img src="https://img.shields.io/badge/Polski-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Polski"></a> <a href="README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Русский"></a> </p>
 
-<img src="../assets/branding/es/hero-706d4b97.svg" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
+<img src="../assets/branding/es/hero-3f6ca347.svg" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
 
 <a href="https://github.com/maximiliano-olmos-developer"><img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=%F0%9F%91%81%20PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views" height="42"></a>
 
@@ -137,7 +137,7 @@ Independiente, documentado, entregado. Aprendo creando productos reales.
 
 <img src="../assets/generated/es/radar-a9ed9563.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/es/gravity-n-b29fa4a4.svg"><img src="../assets/generated/es/gravity-b847ac9f.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/es/gravity-n-cfa1bfc3.svg"><img src="../assets/generated/es/gravity-89900639.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@ Independiente, documentado, entregado. Aprendo creando productos reales.
 
 <img src="../assets/generated/es/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/es/devlog-n-a9ebf34b.svg"><img src="../assets/generated/es/devlog-dfb383f7.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/es/devlog-n-74e7b237.svg"><img src="../assets/generated/es/devlog-ab6eefe4.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Antes y a la vez que el código está la música: mis canciones, discos y vídeo
 
 <img src="../assets/generated/es/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/es/telemetry-n-3efe8a2e.svg"><img src="../assets/generated/es/telemetry-88aa583c.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/es/telemetry-n-c6f64411.svg"><img src="../assets/generated/es/telemetry-b0175615.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -500,17 +500,19 @@ Antes y a la vez que el código está la música: mis canciones, discos y vídeo
 
 <br>
 
-- [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
-- [`virtual-office`](https://github.com/maximiliano-olmos-developer/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
-- [`MyBrain`](https://github.com/maximiliano-olmos-developer/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
-- [`meeting-booker-repo`](https://github.com/maximiliano-olmos-developer/meeting-booker-repo) <sub>Python · [`v1.2.2`](https://github.com/maximiliano-olmos-developer/meeting-booker-repo/releases/tag/v1.2.2) · 2026-11-29</sub>
-- [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — suite marketing <sub>Python · 2026-11-29</sub>
 - [`islandcreativestudio`](https://github.com/maximiliano-olmos-developer/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
+- [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — suite marketing <sub>Python · 2026-11-29</sub>
+- [`meeting-booker-repo`](https://github.com/maximiliano-olmos-developer/meeting-booker-repo) <sub>Python · [`v1.2.2`](https://github.com/maximiliano-olmos-developer/meeting-booker-repo/releases/tag/v1.2.2) · 2026-11-29</sub>
+- [`MyBrain`](https://github.com/maximiliano-olmos-developer/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
+- [`virtual-office`](https://github.com/maximiliano-olmos-developer/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
 - [`cabrasbeat`](https://github.com/maximiliano-olmos-developer/cabrasbeat) — creador de musica <sub>Python · 2026-11-29</sub>
+- [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
+- [`island-crew-ai-office`](https://github.com/maximiliano-olmos-developer/island-crew-ai-office) <sub>Python · [`v1.3.0`](https://github.com/maximiliano-olmos-developer/island-crew-ai-office/releases/tag/v1.3.0) · 2026-11-29</sub>
+- [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — carbonuxis-ios app <sub>Swift · 2026-11-29</sub>
 - [`carbon-is-android`](https://github.com/maximiliano-olmos-developer/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Última actualización por GitHub Actions: 2026-11-29 16:41 UTC</sub>
+<sub>Última actualización por GitHub Actions: 2026-11-29 21:10 UTC</sub>
 
 </details>
 
