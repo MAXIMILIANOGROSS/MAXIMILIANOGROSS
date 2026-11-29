@@ -7,6 +7,8 @@
 
 <img src="../assets/branding/it/hero-dba4ca4a.svg" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
 
+<a href="https://github.com/MAXIMILIANOGROSS"><img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=%F0%9F%91%81%20PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views" height="42"></a>
+
 <a href="#about"><img src="../assets/generated/it/nav-about-220c6679.svg" alt="CHI SONO" height="44"></a>&nbsp;<a href="#products"><img src="../assets/generated/it/nav-products-7b66631e.svg" alt="PRODOTTI" height="44"></a>&nbsp;<a href="#radar"><img src="../assets/generated/it/nav-radar-f5d9c80f.svg" alt="RADAR" height="44"></a>&nbsp;<a href="#building"><img src="../assets/generated/it/nav-building-9268759f.svg" alt="IN COSTRUZIONE" height="44"></a>&nbsp;<a href="#career"><img src="../assets/generated/it/nav-career-02f93ff8.svg" alt="CARRIERA" height="44"></a>&nbsp;<a href="#metrics"><img src="../assets/generated/it/nav-metrics-e4c7ef94.svg" alt="METRICHE" height="44"></a>&nbsp;<a href="#connect"><img src="../assets/generated/it/nav-connect-8228dfe0.svg" alt="CONTATTI" height="44"></a>
 
 **Trasformo le idee in software.**<br>
@@ -38,7 +40,6 @@ App · software desktop · piattaforme web · IA e automazione — dal concept a
 <a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/16-LinkedIn%20recommendations-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn recommendations"></a>
 <a href="https://apps.apple.com/de/developer/maximiliano-olmos-sanchez/id6777932448"><img src="https://img.shields.io/badge/5-apps%20on%20the%20App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117" alt="App Store"></a>
 <a href="#podcast"><img src="https://img.shields.io/badge/2-podcasts-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="Podcasts"></a>
-<img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views">
 <a href="https://github.com/MAXIMILIANOGROSS?tab=followers"><img src="https://img.shields.io/github/followers/MAXIMILIANOGROSS?label=FOLLOW&style=for-the-badge&logo=github&color=a855f7&labelColor=0D1117" alt="Followers"></a>
 
 </div>
