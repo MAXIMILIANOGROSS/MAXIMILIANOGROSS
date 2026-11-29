@@ -340,7 +340,7 @@ NDT has been my craft since 2007: welds, aircraft engines and rocket structures,
 <a id="recommendations"></a>
 <img src="assets/generated/snake-05.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>⭐ Recommendations · what former colleagues say</b></summary>
 
 <br>
@@ -384,7 +384,7 @@ Sixteen recommendations on LinkedIn from supervisors, teammates, clients and rec
 <a id="podcast"></a>
 <img src="assets/generated/snake-06.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
 
 <br>
@@ -454,7 +454,7 @@ My second podcast (in Spanish), with no filters: how the modern job market reall
 <a id="art"></a>
 <img src="assets/generated/snake-07.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎸 Artistic side · music</b></summary>
 
 <br>
@@ -539,6 +539,7 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 
 
 - **ENODEUS** `SaaS SUITE` — SaaS suite for companies: digitalizes processes and quality inspections for 15 industry fields. · [site](https://enodeus.ch)
+- **InspectionKit** `OPEN SOURCE · SWIFT` — The quality-inspection core of ENODEUS as a tested Swift package: weighted assessments, verifiable document IDs, audited work orders and EN 16931 e-invoices. · [repo](https://github.com/maximiliano-olmos-developer/swift-inspection-kit)
 - **MyBrain** `OPEN SOURCE · MIT` — A second self: observes real data, proposes one action a day, waits for approval, learns. · [repo](https://github.com/maximiliano-olmos-developer/MyBrain)
 - **Virtual Office** `OPEN SOURCE` — 3D virtual office with 43 AI agents. Blank template on Next.js + Supabase. · [repo](https://github.com/maximiliano-olmos-developer/virtual-office)
 - **Island Crew Suite** `RELEASE` — Self-installing Mac / Windows marketing suite for restaurants. Downloads published as releases. · [repo](https://github.com/maximiliano-olmos-developer/island-crew-downloads)

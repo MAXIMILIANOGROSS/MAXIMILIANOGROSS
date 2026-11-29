@@ -340,7 +340,7 @@ flowchart LR
 <a id="recommendations"></a>
 <img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>⭐ Рекомендации · что говорят бывшие коллеги</b></summary>
 
 <br>
@@ -384,7 +384,7 @@ flowchart LR
 <a id="podcast"></a>
 <img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎙️ Подкасты · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
 
 <br>
@@ -454,7 +454,7 @@ flowchart LR
 <a id="art"></a>
 <img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎸 Творческая сторона · музыка</b></summary>
 
 <br>
@@ -539,6 +539,7 @@ flowchart LR
 
 
 - **ENODEUS** `SaaS-ПАКЕТ` — SaaS-пакет для компаний: оцифровывает процессы и контроль качества в 15 отраслях. · [сайт](https://enodeus.ch)
+- **InspectionKit** `OPEN SOURCE · SWIFT` — Ядро контроля качества ENODEUS в виде протестированного Swift-пакета: взвешенные оценки, проверяемые ID документов, аудируемые наряды и электронные счета EN 16931. · [репо](https://github.com/maximiliano-olmos-developer/swift-inspection-kit)
 - **MyBrain** `OPEN SOURCE · MIT` — Второе я: наблюдает реальные данные, предлагает одно действие в день, ждёт одобрения и учится. · [репо](https://github.com/maximiliano-olmos-developer/MyBrain)
 - **Virtual Office** `OPEN SOURCE` — 3D-офис с 43 ИИ-агентами. Пустой шаблон на Next.js + Supabase. · [репо](https://github.com/maximiliano-olmos-developer/virtual-office)
 - **Island Crew Suite** `РЕЛИЗ` — Самоустанавливающийся маркетинговый пакет для ресторанов на Mac / Windows. Загрузки в releases. · [репо](https://github.com/maximiliano-olmos-developer/island-crew-downloads)

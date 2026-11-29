@@ -340,7 +340,7 @@ Die ZfP ist seit 2007 mein Handwerk: Schweißnähte, Flugzeugtriebwerke und Rake
 <a id="recommendations"></a>
 <img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>⭐ Empfehlungen · was ehemalige Kollegen sagen</b></summary>
 
 <br>
@@ -384,7 +384,7 @@ Sechzehn LinkedIn-Empfehlungen von Vorgesetzten, Teamkollegen, Kunden und Recrui
 <a id="podcast"></a>
 <img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
 
 <br>
@@ -454,7 +454,7 @@ Mein zweiter Podcast (auf Spanisch), ungeschminkt: wie der moderne Arbeitsmarkt 
 <a id="art"></a>
 <img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎸 Künstlerische Seite · Musik</b></summary>
 
 <br>
@@ -539,6 +539,7 @@ Vor und neben dem Code gibt es Musik: meine Songs, Alben und Videos, von 2006 bi
 
 
 - **ENODEUS** `SaaS-SUITE` — SaaS-Suite für Unternehmen: digitalisiert Prozesse und Qualitätsprüfungen für 15 Industriefelder. · [Website](https://enodeus.ch)
+- **InspectionKit** `OPEN SOURCE · SWIFT` — Der Qualitätsprüfungs-Kern von ENODEUS als getestetes Swift-Paket: gewichtete Bewertungen, prüfbare Dokument-IDs, auditierte Arbeitsaufträge und E-Rechnungen nach EN 16931. · [Repo](https://github.com/maximiliano-olmos-developer/swift-inspection-kit)
 - **MyBrain** `OPEN SOURCE · MIT` — Ein zweites Ich: beobachtet echte Daten, schlägt täglich eine Aktion vor, wartet auf Freigabe, lernt. · [Repo](https://github.com/maximiliano-olmos-developer/MyBrain)
 - **Virtual Office** `OPEN SOURCE` — 3D-Virtualbüro mit 43 KI-Agenten. Leere Vorlage auf Next.js + Supabase. · [Repo](https://github.com/maximiliano-olmos-developer/virtual-office)
 - **Island Crew Suite** `RELEASE` — Selbstinstallierende Marketing-Suite für Mac / Windows für Restaurants. Downloads als Releases. · [Repo](https://github.com/maximiliano-olmos-developer/island-crew-downloads)

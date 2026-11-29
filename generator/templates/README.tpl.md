@@ -308,7 +308,7 @@ flowchart LR
 <a id="recommendations"></a>
 <img src="assets/generated/pulse.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>{{t.recs_sum}}</b></summary>
 
 <br>
@@ -335,7 +335,7 @@ flowchart LR
 <a id="podcast"></a>
 <img src="assets/generated/pulse.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>{{t.pod_sum}}</b></summary>
 
 <br>
@@ -351,7 +351,7 @@ flowchart LR
 <a id="art"></a>
 <img src="assets/generated/pulse.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>{{t.art_sum}}</b></summary>
 
 <br>

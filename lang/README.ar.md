@@ -340,7 +340,7 @@ flowchart LR
 <a id="recommendations"></a>
 <img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>⭐ التوصيات · ماذا يقول زملائي السابقون</b></summary>
 
 <br>
@@ -384,7 +384,7 @@ flowchart LR
 <a id="podcast"></a>
 <img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎙️ بودكاست · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
 
 <br>
@@ -454,7 +454,7 @@ flowchart LR
 <a id="art"></a>
 <img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎸 الجانب الفني · الموسيقى</b></summary>
 
 <br>
@@ -539,6 +539,7 @@ flowchart LR
 
 
 - **ENODEUS** `منصة SaaS` — حزمة SaaS للشركات: ترقمن العمليات وفحوص الجودة في 15 مجالًا صناعيًا. · [الموقع](https://enodeus.ch)
+- **InspectionKit** `OPEN SOURCE · SWIFT` — نواة فحص الجودة في ENODEUS كحزمة Swift مختبرة: تقييمات موزونة ومعرّفات مستندات قابلة للتحقق وأوامر عمل مدققة وفواتير إلكترونية EN 16931. · [المستودع](https://github.com/maximiliano-olmos-developer/swift-inspection-kit)
 - **MyBrain** `مفتوح المصدر · MIT` — ذات ثانية: تراقب البيانات الحقيقية وتقترح إجراءً واحدًا يوميًا وتنتظر الموافقة وتتعلم. · [المستودع](https://github.com/maximiliano-olmos-developer/MyBrain)
 - **Virtual Office** `مفتوح المصدر` — مكتب افتراضي ثلاثي الأبعاد بـ 43 وكيل ذكاء اصطناعي. قالب فارغ على Next.js + Supabase. · [المستودع](https://github.com/maximiliano-olmos-developer/virtual-office)
 - **Island Crew Suite** `إصدار` — حزمة تسويق ذاتية التثبيت لنظامي Mac وWindows للمطاعم. التنزيلات منشورة كإصدارات. · [المستودع](https://github.com/maximiliano-olmos-developer/island-crew-downloads)

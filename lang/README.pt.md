@@ -340,7 +340,7 @@ O END é o meu ofício desde 2007: soldaduras, motores de aviões e estruturas d
 <a id="recommendations"></a>
 <img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>⭐ Recomendações · o que dizem os meus antigos colegas</b></summary>
 
 <br>
@@ -384,7 +384,7 @@ Dezasseis recomendações no LinkedIn de supervisores, colegas de equipa, client
 <a id="podcast"></a>
 <img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
 
 <br>
@@ -454,7 +454,7 @@ O meu segundo podcast (em espanhol), sem filtros: como funciona realmente o merc
 <a id="art"></a>
 <img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎸 Faceta artística · música</b></summary>
 
 <br>
@@ -539,6 +539,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 
 
 - **ENODEUS** `SUITE SaaS` — Suite SaaS para empresas: digitaliza processos e inspeções de qualidade em 15 setores industriais. · [site](https://enodeus.ch)
+- **InspectionKit** `OPEN SOURCE · SWIFT` — O núcleo de inspeção de qualidade do ENODEUS como pacote Swift testado: avaliações ponderadas, IDs de documento verificáveis, ordens de trabalho auditadas e faturas eletrónicas EN 16931. · [repo](https://github.com/maximiliano-olmos-developer/swift-inspection-kit)
 - **MyBrain** `CÓDIGO ABERTO · MIT` — Um segundo eu: observa dados reais, propõe uma ação por dia, espera aprovação e aprende. · [repo](https://github.com/maximiliano-olmos-developer/MyBrain)
 - **Virtual Office** `CÓDIGO ABERTO` — Escritório virtual 3D com 43 agentes de IA. Modelo em branco com Next.js + Supabase. · [repo](https://github.com/maximiliano-olmos-developer/virtual-office)
 - **Island Crew Suite** `RELEASE` — Suite de marketing para restaurantes que se instala sozinha em Mac / Windows. Downloads publicados como releases. · [repo](https://github.com/maximiliano-olmos-developer/island-crew-downloads)

@@ -340,7 +340,7 @@ Le CND est mon métier depuis 2007 : soudures, moteurs d'avions et structures de
 <a id="recommendations"></a>
 <img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>⭐ Recommandations · ce que disent mes anciens collègues</b></summary>
 
 <br>
@@ -384,7 +384,7 @@ Seize recommandations LinkedIn de superviseurs, coéquipiers, clients et recrute
 <a id="podcast"></a>
 <img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
 
 <br>
@@ -454,7 +454,7 @@ Mon deuxième podcast (en espagnol), sans filtre : comment fonctionne vraiment l
 <a id="art"></a>
 <img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎸 Côté artistique · musique</b></summary>
 
 <br>
@@ -539,6 +539,7 @@ Avant et à côté du code, il y a la musique : mes chansons, albums et clips, d
 
 
 - **ENODEUS** `SUITE SaaS` — Suite SaaS pour entreprises : numérise processus et inspections qualité pour 15 domaines industriels. · [site](https://enodeus.ch)
+- **InspectionKit** `OPEN SOURCE · SWIFT` — Le cœur d'inspection qualité d'ENODEUS en paquet Swift testé : évaluations pondérées, identifiants de document vérifiables, ordres de travail audités et factures électroniques EN 16931. · [dépôt](https://github.com/maximiliano-olmos-developer/swift-inspection-kit)
 - **MyBrain** `OPEN SOURCE · MIT` — Un second soi : observe des données réelles, propose une action par jour, attend la validation et apprend. · [dépôt](https://github.com/maximiliano-olmos-developer/MyBrain)
 - **Virtual Office** `OPEN SOURCE` — Bureau virtuel 3D avec 43 agents IA. Modèle vierge sur Next.js + Supabase. · [dépôt](https://github.com/maximiliano-olmos-developer/virtual-office)
 - **Island Crew Suite** `VERSION` — Suite marketing auto-installable Mac / Windows pour restaurants. Téléchargements publiés en releases. · [dépôt](https://github.com/maximiliano-olmos-developer/island-crew-downloads)

@@ -340,7 +340,7 @@ El END es mi oficio desde 2007: soldaduras, motores de aeronaves y estructuras d
 <a id="recommendations"></a>
 <img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>⭐ Recomendaciones · lo que dicen mis antiguos compañeros</b></summary>
 
 <br>
@@ -384,7 +384,7 @@ Dieciséis recomendaciones en LinkedIn de supervisores, compañeros de equipo, c
 <a id="podcast"></a>
 <img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
 
 <br>
@@ -454,7 +454,7 @@ Mi segundo podcast, sin maquillaje: cómo funciona de verdad el mercado laboral 
 <a id="art"></a>
 <img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎸 Faceta artística · música</b></summary>
 
 <br>
@@ -539,6 +539,7 @@ Antes y a la vez que el código está la música: mis canciones, discos y vídeo
 
 
 - **ENODEUS** `SUITE SaaS` — Suite SaaS para empresas: digitaliza procesos e inspecciones de calidad para 15 campos de la industria. · [web](https://enodeus.ch)
+- **InspectionKit** `OPEN SOURCE · SWIFT` — El núcleo de inspección de calidad de ENODEUS como paquete Swift con pruebas: evaluaciones ponderadas, IDs de documento verificables, órdenes de trabajo auditadas y factura electrónica EN 16931. · [repo](https://github.com/maximiliano-olmos-developer/swift-inspection-kit)
 - **MyBrain** `CÓDIGO ABIERTO · MIT` — Un segundo yo: observa datos reales, propone una acción al día, espera aprobación y aprende. · [repo](https://github.com/maximiliano-olmos-developer/MyBrain)
 - **Virtual Office** `CÓDIGO ABIERTO` — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco sobre Next.js + Supabase. · [repo](https://github.com/maximiliano-olmos-developer/virtual-office)
 - **Island Crew Suite** `VERSIÓN` — Suite de marketing autoinstalable para Mac / Windows para restaurantes. Descargas publicadas como releases. · [repo](https://github.com/maximiliano-olmos-developer/island-crew-downloads)

@@ -340,7 +340,7 @@ NDT to mój zawód od 2007 roku: spoiny, silniki lotnicze i konstrukcje rakiet w
 <a id="recommendations"></a>
 <img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>⭐ Rekomendacje · co mówią moi byli współpracownicy</b></summary>
 
 <br>
@@ -384,7 +384,7 @@ Szesnaście rekomendacji na LinkedIn od przełożonych, członków zespołu, kli
 <a id="podcast"></a>
 <img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎙️ Podcasty · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
 
 <br>
@@ -454,7 +454,7 @@ Mój drugi podcast (po hiszpańsku), bez upiększeń: jak naprawdę działa nowo
 <a id="art"></a>
 <img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎸 Strona artystyczna · muzyka</b></summary>
 
 <br>
@@ -539,6 +539,7 @@ Przed kodem i obok niego jest muzyka: moje piosenki, albumy i teledyski, od 2006
 
 
 - **ENODEUS** `PAKIET SaaS` — Pakiet SaaS dla firm: cyfryzuje procesy i kontrole jakości w 15 branżach. · [strona](https://enodeus.ch)
+- **InspectionKit** `OPEN SOURCE · SWIFT` — Rdzeń kontroli jakości ENODEUS jako przetestowany pakiet Swift: ważone oceny, weryfikowalne identyfikatory dokumentów, audytowane zlecenia pracy i e-faktury EN 16931. · [repo](https://github.com/maximiliano-olmos-developer/swift-inspection-kit)
 - **MyBrain** `OPEN SOURCE · MIT` — Drugie ja: obserwuje prawdziwe dane, proponuje jedno działanie dziennie, czeka na zgodę i się uczy. · [repo](https://github.com/maximiliano-olmos-developer/MyBrain)
 - **Virtual Office** `OPEN SOURCE` — Wirtualne biuro 3D z 43 agentami AI. Pusty szablon na Next.js + Supabase. · [repo](https://github.com/maximiliano-olmos-developer/virtual-office)
 - **Island Crew Suite** `RELEASE` — Samoinstalujący się pakiet marketingowy dla restauracji na Mac / Windows. Pliki do pobrania jako releases. · [repo](https://github.com/maximiliano-olmos-developer/island-crew-downloads)

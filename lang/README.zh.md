@@ -340,7 +340,7 @@ flowchart LR
 <a id="recommendations"></a>
 <img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>⭐ 推荐 · 前同事怎么说</b></summary>
 
 <br>
@@ -384,7 +384,7 @@ flowchart LR
 <a id="podcast"></a>
 <img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎙️ 播客 · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
 
 <br>
@@ -454,7 +454,7 @@ flowchart LR
 <a id="art"></a>
 <img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎸 艺术的一面 · 音乐</b></summary>
 
 <br>
@@ -539,6 +539,7 @@ flowchart LR
 
 
 - **ENODEUS** `SaaS 套件` — 面向企业的 SaaS 套件：为 15 个工业领域的流程与质量检测实现数字化。 · [网站](https://enodeus.ch)
+- **InspectionKit** `OPEN SOURCE · SWIFT` — ENODEUS 的质量检验核心，作为经过测试的 Swift 包：加权评估、可验证的文档编号、可审计的工单以及 EN 16931 电子发票。 · [仓库](https://github.com/maximiliano-olmos-developer/swift-inspection-kit)
 - **MyBrain** `开源 · MIT` — 第二个自己：观察真实数据，每天提出一项行动，等待批准并持续学习。 · [仓库](https://github.com/maximiliano-olmos-developer/MyBrain)
 - **Virtual Office** `开源` — 拥有 43 个 AI 智能体的 3D 虚拟办公室。基于 Next.js + Supabase 的空白模板。 · [仓库](https://github.com/maximiliano-olmos-developer/virtual-office)
 - **Island Crew Suite** `发行版` — 面向餐厅的 Mac / Windows 自安装营销套件。下载以 release 形式发布。 · [仓库](https://github.com/maximiliano-olmos-developer/island-crew-downloads)

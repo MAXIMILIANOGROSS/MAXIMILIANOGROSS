@@ -340,7 +340,7 @@ I CND sono il mio mestiere dal 2007: saldature, motori di aeromobili e strutture
 <a id="recommendations"></a>
 <img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>⭐ Raccomandazioni · cosa dicono i miei ex colleghi</b></summary>
 
 <br>
@@ -384,7 +384,7 @@ Sedici raccomandazioni su LinkedIn da supervisori, colleghi, clienti e recruiter
 <a id="podcast"></a>
 <img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎙️ Podcast · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
 
 <br>
@@ -454,7 +454,7 @@ Il mio secondo podcast (in spagnolo), senza filtri: come funziona davvero il mer
 <a id="art"></a>
 <img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
-<details open>
+<details>
 <summary><b>🎸 Lato artistico · musica</b></summary>
 
 <br>
@@ -539,6 +539,7 @@ Prima e accanto al codice c'è la musica: le mie canzoni, i miei album e i miei 
 
 
 - **ENODEUS** `SUITE SaaS` — Suite SaaS per aziende: digitalizza processi e ispezioni di qualità per 15 settori industriali. · [sito](https://enodeus.ch)
+- **InspectionKit** `OPEN SOURCE · SWIFT` — Il nucleo di ispezione qualità di ENODEUS come pacchetto Swift testato: valutazioni ponderate, ID documento verificabili, ordini di lavoro tracciati e fatture elettroniche EN 16931. · [repo](https://github.com/maximiliano-olmos-developer/swift-inspection-kit)
 - **MyBrain** `OPEN SOURCE · MIT` — Un secondo io: osserva dati reali, propone un'azione al giorno, attende l'approvazione, impara. · [repo](https://github.com/maximiliano-olmos-developer/MyBrain)
 - **Virtual Office** `OPEN SOURCE` — Ufficio virtuale 3D con 43 agenti IA. Modello vuoto su Next.js + Supabase. · [repo](https://github.com/maximiliano-olmos-developer/virtual-office)
 - **Island Crew Suite** `RELEASE` — Suite di marketing autoinstallante per Mac / Windows per ristoranti. Download pubblicati come release. · [repo](https://github.com/maximiliano-olmos-developer/island-crew-downloads)
