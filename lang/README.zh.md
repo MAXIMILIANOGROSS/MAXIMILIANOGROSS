@@ -582,8 +582,11 @@ Access granted.
 
 <div align="center">
 
-**想一起做点有意义的事吗？**<br>
-欢迎远程工作机会、软件合作和有趣的项目 —— 希腊 / 欧盟。
+### 一起打造你的下一个产品。
+
+🌍 可在 **欧洲、亚洲、美洲和大洋洲** 工作 —— 远程、混合或搬迁均可。全职岗位、自由职业项目与软件合作。给我发消息，我会在 24 小时内回复。
+
+<a href="https://wa.me/34613191271"><img src="https://img.shields.io/badge/WhatsApp-%2B34%20613%2019%2012%2071-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp +34 613 19 12 71" height="40"></a>&nbsp;&nbsp;<a href="mailto:maximilianolmos89@gmail.com"><img src="https://img.shields.io/badge/Email-maximilianolmos89%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="maximilianolmos89@gmail.com" height="40"></a>
 
 <a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://github.com/maximiliano-olmos-developer"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -593,6 +596,8 @@ Access granted.
 <a href="https://lebenslaufy.com"><img src="https://img.shields.io/badge/LEBENSLAUFY.COM-D32F2F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 
 <img src="../assets/branding/zh/footer.svg" alt="Think. Build. Ship. Evolve." width="100%">
+
+<a href="https://wa.me/34613191271"><img src="https://img.shields.io/badge/WhatsApp-%2B34%20613%2019%2012%2071-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>&nbsp;<a href="mailto:maximilianolmos89@gmail.com"><img src="https://img.shields.io/badge/Email-maximilianolmos89%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 <img src="../assets/generated/frame-bottom.svg" alt="" width="100%">
 

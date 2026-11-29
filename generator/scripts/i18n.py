@@ -21,7 +21,7 @@ T["en"] = dict(
  repos_sum="📦 Public repositories (auto-generated)", refreshed="Last refreshed by GitHub Actions:",
  lab_hdr="",
  beyond_sum="🎧 Beyond software", beyond_p="Music production, sound design, visual concepts and branding — including **Cabra Beats**, an AI-assisted music creation tool for business jingles and songs. Technical thinking combined with creativity.",
- yt_note="Automated channel — songs and jingles published by Cabra Beats.", c_q="Interested in building something meaningful together?", c_p="Open to remote opportunities, software collaborations and interesting projects — Greece / EU.",
+ yt_note="Automated channel — songs and jingles published by Cabra Beats.", c_q="Let's build your next product together.", c_p="🌍 Open to work in **Europe, Asia, the Americas and Oceania** — remote, hybrid or relocation. Full-time roles, freelance projects and software collaborations. Write to me and I'll reply within 24 h.",
  open="Open {} →", private="private source", site="site", repo="repo", lang_label="Language")
 T["es"] = dict(
  n_about="SOBRE MÍ", n_products="PRODUCTOS", n_radar="RADAR", n_building="EN CONSTRUCCIÓN", n_metrics="MÉTRICAS", n_connect="CONTACTO",
@@ -42,7 +42,7 @@ T["es"] = dict(
  repos_sum="📦 Repositorios públicos (generado automáticamente)", refreshed="Última actualización por GitHub Actions:",
  lab_hdr="",
  beyond_sum="🎧 Más allá del software", beyond_p="Producción musical, diseño sonoro, conceptos visuales y marca — incluido **Cabra Beats**, una herramienta de creación musical con IA para jingles y canciones de negocios. Pensamiento técnico unido a creatividad.",
- yt_note="Canal automatizado — canciones y jingles publicados por Cabra Beats.", c_q="¿Quieres que construyamos algo importante juntos?", c_p="Abierto a oportunidades en remoto, colaboraciones de software y proyectos interesantes — Grecia / UE.",
+ yt_note="Canal automatizado — canciones y jingles publicados por Cabra Beats.", c_q="Construyamos juntos tu próximo producto.", c_p="🌍 Disponible para trabajar en **Europa, Asia, América y Oceanía** — en remoto, híbrido o con traslado. Puestos a tiempo completo, proyectos freelance y colaboraciones de software. Escríbeme y te respondo en menos de 24 h.",
  open="Abrir {} →", private="código privado", site="web", repo="repo", lang_label="Idioma")
 T["de"] = dict(
  n_about="ÜBER MICH", n_products="PRODUKTE", n_radar="RADAR", n_building="IN ARBEIT", n_metrics="METRIKEN", n_connect="KONTAKT",
@@ -63,7 +63,7 @@ T["de"] = dict(
  repos_sum="📦 Öffentliche Repositories (automatisch erzeugt)", refreshed="Zuletzt aktualisiert durch GitHub Actions:",
  lab_hdr="",
  beyond_sum="🎧 Jenseits der Software", beyond_p="Musikproduktion, Sounddesign, visuelle Konzepte und Branding — darunter **Cabra Beats**, ein KI-gestütztes Musikwerkzeug für Jingles und Songs von Unternehmen. Technisches Denken trifft Kreativität.",
- yt_note="Automatisierter Kanal — von Cabra Beats veröffentlichte Songs und Jingles.", c_q="Lust, gemeinsam etwas Bedeutendes zu bauen?", c_p="Offen für Remote-Stellen, Software-Kooperationen und spannende Projekte — Griechenland / EU.",
+ yt_note="Automatisierter Kanal — von Cabra Beats veröffentlichte Songs und Jingles.", c_q="Lass uns dein nächstes Produkt gemeinsam bauen.", c_p="🌍 Verfügbar für Arbeit in **Europa, Asien, Amerika und Ozeanien** — remote, hybrid oder mit Umzug. Festanstellungen, Freelance-Projekte und Software-Kooperationen. Schreib mir, ich antworte innerhalb von 24 Std.",
  open="{} öffnen →", private="privater Code", site="Website", repo="Repo", lang_label="Sprache")
 T["it"] = dict(
  n_about="CHI SONO", n_products="PRODOTTI", n_radar="RADAR", n_building="IN COSTRUZIONE", n_metrics="METRICHE", n_connect="CONTATTI",
@@ -84,7 +84,7 @@ T["it"] = dict(
  repos_sum="📦 Repository pubblici (generato automaticamente)", refreshed="Ultimo aggiornamento da GitHub Actions:",
  lab_hdr="",
  beyond_sum="🎧 Oltre il software", beyond_p="Produzione musicale, sound design, concept visivi e branding — incluso **Cabra Beats**, uno strumento di creazione musicale assistito da IA per jingle e canzoni aziendali. Pensiero tecnico unito alla creatività.",
- yt_note="Canale automatizzato — canzoni e jingle pubblicati da Cabra Beats.", c_q="Ti va di costruire qualcosa di importante insieme?", c_p="Aperto a opportunità da remoto, collaborazioni software e progetti interessanti — Grecia / UE.",
+ yt_note="Canale automatizzato — canzoni e jingle pubblicati da Cabra Beats.", c_q="Costruiamo insieme il tuo prossimo prodotto.", c_p="🌍 Disponibile a lavorare in **Europa, Asia, America e Oceania** — da remoto, in ibrido o con trasferimento. Posizioni a tempo pieno, progetti freelance e collaborazioni software. Scrivimi e ti rispondo entro 24 ore.",
  open="Apri {} →", private="codice privato", site="sito", repo="repo", lang_label="Lingua")
 T["fr"] = dict(
  n_about="À PROPOS", n_products="PRODUITS", n_radar="RADAR", n_building="EN COURS", n_metrics="MÉTRIQUES", n_connect="CONTACT",
@@ -105,7 +105,7 @@ T["fr"] = dict(
  repos_sum="📦 Dépôts publics (généré automatiquement)", refreshed="Dernière mise à jour par GitHub Actions :",
  lab_hdr="",
  beyond_sum="🎧 Au-delà du logiciel", beyond_p="Production musicale, design sonore, concepts visuels et branding — dont **Cabra Beats**, un outil de création musicale assisté par IA pour jingles et chansons d'entreprise. La pensée technique alliée à la créativité.",
- yt_note="Chaîne automatisée — chansons et jingles publiés par Cabra Beats.", c_q="Envie de construire quelque chose d'important ensemble ?", c_p="Ouvert aux opportunités à distance, aux collaborations logicielles et aux projets intéressants — Grèce / UE.",
+ yt_note="Chaîne automatisée — chansons et jingles publiés par Cabra Beats.", c_q="Construisons ensemble ton prochain produit.", c_p="🌍 Disponible pour travailler en **Europe, Asie, Amériques et Océanie** — à distance, en hybride ou avec relocalisation. Postes à temps plein, missions freelance et collaborations logicielles. Écris-moi, je réponds sous 24 h.",
  open="Ouvrir {} →", private="code privé", site="site", repo="dépôt", lang_label="Langue")
 T["zh"] = dict(
  n_about="关于我", n_products="产品", n_radar="雷达", n_building="在建项目", n_metrics="指标", n_connect="联系",
@@ -126,7 +126,7 @@ T["zh"] = dict(
  repos_sum="📦 公开仓库（自动生成）", refreshed="GitHub Actions 最近更新：",
  lab_hdr="",
  beyond_sum="🎧 软件之外", beyond_p="音乐制作、声音设计、视觉概念与品牌 —— 包括 **Cabra Beats**，一款面向企业广告歌和歌曲的 AI 辅助音乐创作工具。技术思维与创造力结合。",
- yt_note="自动化频道 —— 由 Cabra Beats 发布的歌曲和广告歌。", c_q="想一起做点有意义的事吗？", c_p="欢迎远程工作机会、软件合作和有趣的项目 —— 希腊 / 欧盟。",
+ yt_note="自动化频道 —— 由 Cabra Beats 发布的歌曲和广告歌。", c_q="一起打造你的下一个产品。", c_p="🌍 可在 **欧洲、亚洲、美洲和大洋洲** 工作 —— 远程、混合或搬迁均可。全职岗位、自由职业项目与软件合作。给我发消息，我会在 24 小时内回复。",
  open="打开 {} →", private="私有代码", site="网站", repo="仓库", lang_label="语言")
 T["ar"] = dict(
  n_about="نبذة", n_products="المنتجات", n_radar="الرادار", n_building="قيد البناء", n_metrics="المقاييس", n_connect="تواصل",
@@ -147,7 +147,7 @@ T["ar"] = dict(
  repos_sum="📦 المستودعات العامة (تُولَّد تلقائيًا)", refreshed="آخر تحديث بواسطة GitHub Actions:",
  lab_hdr="",
  beyond_sum="🎧 ما وراء البرمجيات", beyond_p="إنتاج موسيقي وتصميم صوتي ومفاهيم بصرية وهوية — ومنها **Cabra Beats**، أداة لإنشاء الموسيقى بمساعدة الذكاء الاصطناعي لأغاني وجينغلات الأعمال. تفكير تقني مقرون بالإبداع.",
- yt_note="قناة آلية — أغانٍ وجينغلات تنشرها Cabra Beats.", c_q="هل تود أن نبني شيئًا ذا قيمة معًا؟", c_p="منفتح على فرص العمل عن بُعد والتعاون البرمجي والمشاريع المثيرة — اليونان / الاتحاد الأوروبي.",
+ yt_note="قناة آلية — أغانٍ وجينغلات تنشرها Cabra Beats.", c_q="لنبنِ منتجك القادم معًا.", c_p="🌍 متاح للعمل في **أوروبا وآسيا والأمريكتين وأوقيانوسيا** — عن بُعد أو بنظام هجين أو مع الانتقال. وظائف بدوام كامل ومشاريع مستقلة وتعاون برمجي. راسلني وسأرد خلال 24 ساعة.",
  open="افتح {} ←", private="شيفرة خاصة", site="الموقع", repo="المستودع", lang_label="اللغة")
 SEC = {  # key: {lang: (title, right)}
  "about": {"en": ("ABOUT", "WHO · WHAT · HOW"), "es": ("SOBRE MÍ", "QUIÉN · QUÉ · CÓMO"), "de": ("ÜBER MICH", "WER · WAS · WIE"), "it": ("CHI SONO", "CHI · COSA · COME"), "fr": ("À PROPOS", "QUI · QUOI · COMMENT"), "zh": ("关于我", "谁 · 什么 · 如何"), "ar": ("نبذة", "من · ماذا · كيف")},

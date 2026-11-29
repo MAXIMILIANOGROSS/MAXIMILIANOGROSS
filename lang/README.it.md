@@ -582,8 +582,11 @@ Access granted.
 
 <div align="center">
 
-**Ti va di costruire qualcosa di importante insieme?**<br>
-Aperto a opportunità da remoto, collaborazioni software e progetti interessanti — Grecia / UE.
+### Costruiamo insieme il tuo prossimo prodotto.
+
+🌍 Disponibile a lavorare in **Europa, Asia, America e Oceania** — da remoto, in ibrido o con trasferimento. Posizioni a tempo pieno, progetti freelance e collaborazioni software. Scrivimi e ti rispondo entro 24 ore.
+
+<a href="https://wa.me/34613191271"><img src="https://img.shields.io/badge/WhatsApp-%2B34%20613%2019%2012%2071-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp +34 613 19 12 71" height="40"></a>&nbsp;&nbsp;<a href="mailto:maximilianolmos89@gmail.com"><img src="https://img.shields.io/badge/Email-maximilianolmos89%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="maximilianolmos89@gmail.com" height="40"></a>
 
 <a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://github.com/maximiliano-olmos-developer"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -593,6 +596,8 @@ Aperto a opportunità da remoto, collaborazioni software e progetti interessanti
 <a href="https://lebenslaufy.com"><img src="https://img.shields.io/badge/LEBENSLAUFY.COM-D32F2F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 
 <img src="../assets/branding/it/footer.svg" alt="Think. Build. Ship. Evolve." width="100%">
+
+<a href="https://wa.me/34613191271"><img src="https://img.shields.io/badge/WhatsApp-%2B34%20613%2019%2012%2071-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>&nbsp;<a href="mailto:maximilianolmos89@gmail.com"><img src="https://img.shields.io/badge/Email-maximilianolmos89%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 <img src="../assets/generated/frame-bottom.svg" alt="" width="100%">
 

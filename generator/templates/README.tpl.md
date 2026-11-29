@@ -446,8 +446,11 @@ Access granted.
 
 <div align="center">
 
-**{{t.c_q}}**<br>
+### {{t.c_q}}
+
 {{t.c_p}}
+
+<a href="https://wa.me/34613191271"><img src="https://img.shields.io/badge/WhatsApp-%2B34%20613%2019%2012%2071-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp +34 613 19 12 71" height="40"></a>&nbsp;&nbsp;<a href="mailto:maximilianolmos89@gmail.com"><img src="https://img.shields.io/badge/Email-maximilianolmos89%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="maximilianolmos89@gmail.com" height="40"></a>
 
 <a href="{{LINKEDIN}}"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://github.com/{{OWNER}}"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -457,6 +460,8 @@ Access granted.
 <a href="https://lebenslaufy.com"><img src="https://img.shields.io/badge/LEBENSLAUFY.COM-D32F2F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 
 <img src="{{BD}}footer.svg" alt="Think. Build. Ship. Evolve." width="100%">
+
+<a href="https://wa.me/34613191271"><img src="https://img.shields.io/badge/WhatsApp-%2B34%20613%2019%2012%2071-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>&nbsp;<a href="mailto:maximilianolmos89@gmail.com"><img src="https://img.shields.io/badge/Email-maximilianolmos89%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 <img src="assets/generated/frame-bottom.svg" alt="" width="100%">
 
