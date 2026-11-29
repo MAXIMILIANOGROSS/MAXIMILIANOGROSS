@@ -1,10 +1,55 @@
 {
- "generated": "2026-11-29 21:33 UTC",
+ "generated": "2026-11-29 22:15 UTC",
  "public_repos": [
   {
    "name": "swift-inspection-kit",
-   "description": "Quality-inspection core from ENODEUS as a tested Swift package: weighted assessments, verifiable document IDs, audited work orders and EN 16931 e-invoices.",
+   "description": "🔍 Quality-inspection core from ENODEUS as a tested Swift package: weighted scoring, SHA-256 verifiable document IDs, audited work orders and EN 16931 e-invoices. Zero dependencies · MIT.",
    "language": "Swift",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   "recent": [
+    {
+     "msg": "README tecnológico en 7 idiomas con banner animado y vídeo",
+     "date": "2026-11-29T21:56:54Z",
+     "url": "https://github.com/maximiliano-olmos-developer/swift-inspection-kit/commit/8947eec7fc8ce8eb73c33f0bfa0507bb7f82bf41"
+    },
+    {
+     "msg": "README en 7 idiomas: inglés, español, alemán, portugués, chino, polaco y ruso",
+     "date": "2026-11-29T21:46:23Z",
+     "url": "https://github.com/maximiliano-olmos-developer/swift-inspection-kit/commit/03cc828dc2e36465c2b2da3d62af2826a9644dc3"
+    },
+    {
+     "msg": "InspectionKit: puntuación de inspecciones, IDs verificables, órdenes de trabajo y factura ",
+     "date": "2026-11-29T21:32:35Z",
+     "url": "https://github.com/maximiliano-olmos-developer/swift-inspection-kit/commit/24cb1be6b0b959b4062969e55128be6d3b85f366"
+    }
+   ],
+   "langs": {
+    "Swift": 25575
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-29T21:56:57Z",
+   "url": "https://github.com/maximiliano-olmos-developer/swift-inspection-kit",
+   "license": "MIT",
+   "release": null
+  },
+  {
+   "name": "carbon-is-android",
+   "description": "🌱 Carbonuxis for Android — public showcase: carbon, water and waste footprints with verifiable PDF reports, part of the ENODEUS suite. Source code in a private repository.",
+   "language": "Python",
    "weekly": [
     0,
     0,
@@ -21,24 +66,69 @@
    ],
    "recent": [
     {
-     "msg": "InspectionKit: puntuación de inspecciones, IDs verificables, órdenes de trabajo y factura ",
-     "date": "2026-11-29T21:32:35Z",
-     "url": "https://github.com/maximiliano-olmos-developer/swift-inspection-kit/commit/24cb1be6b0b959b4062969e55128be6d3b85f366"
+     "msg": "README tecnológico en 7 idiomas: Carbonuxis para Android",
+     "date": "2026-11-29T21:56:06Z",
+     "url": "https://github.com/maximiliano-olmos-developer/carbon-is-android/commit/f08cb55b816bba86b6e103f09649a901791d3c74"
     }
    ],
    "langs": {
-    "Swift": 25575
+    "Python": 58186
    },
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-11-29T21:32:42Z",
-   "url": "https://github.com/maximiliano-olmos-developer/swift-inspection-kit",
-   "license": "MIT",
+   "pushed_at": "2026-11-29T21:56:44Z",
+   "url": "https://github.com/maximiliano-olmos-developer/carbon-is-android",
+   "license": "",
+   "release": null
+  },
+  {
+   "name": "island-crew-legal",
+   "description": "⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance).",
+   "language": "Python",
+   "weekly": [
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "recent": [
+    {
+     "msg": "README tecnológico en 7 idiomas con banner animado, vídeo y la Crew; textos en español de ",
+     "date": "2026-11-29T21:56:06Z",
+     "url": "https://github.com/maximiliano-olmos-developer/island-crew-legal/commit/b8a78ac99a183034e76424a5dd35d5763f96b500"
+    },
+    {
+     "msg": "Add child safety standards documentation",
+     "date": "2026-09-21T10:04:39Z",
+     "url": "https://github.com/maximiliano-olmos-developer/island-crew-legal/commit/6587b3258447b9084c496247f67c5524748bc726"
+    },
+    {
+     "msg": "Add account deletion instructions to eliminar-cuenta.md",
+     "date": "2026-09-21T00:34:19Z",
+     "url": "https://github.com/maximiliano-olmos-developer/island-crew-legal/commit/cb3f4aa9a9a7614c5b43a88627a828b81885f9d2"
+    }
+   ],
+   "langs": {
+    "Python": 57516
+   },
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-11-29T21:56:40Z",
+   "url": "https://github.com/maximiliano-olmos-developer/island-crew-legal",
+   "license": "",
    "release": null
   },
   {
    "name": "island-crew-ai-office",
-   "description": "",
+   "description": "📞 AI virtual office and phone switchboard on your own computer: AI CEO, 16 departments, 53 agents and Maya, a voice receptionist on an Asterisk PBX. Mac & Windows.",
    "language": "Python",
    "weekly": [
     0,
@@ -52,9 +142,14 @@
     0,
     0,
     0,
-    32
+    33
    ],
    "recent": [
+    {
+     "msg": "README: traducción completa a portugués, chino, polaco y ruso (textos, tablas, diagramas y",
+     "date": "2026-11-29T21:44:27Z",
+     "url": "https://github.com/maximiliano-olmos-developer/island-crew-ai-office/commit/845e90ef3ad1c3a91882c6f5caf58fcc6495b939"
+    },
     {
      "msg": "Enlaces al nuevo usuario de GitHub: maximiliano-olmos-developer",
      "date": "2026-11-29T21:10:16Z",
@@ -64,15 +159,10 @@
      "msg": "README: contador de visitas",
      "date": "2026-11-29T16:36:33Z",
      "url": "https://github.com/maximiliano-olmos-developer/island-crew-ai-office/commit/2687bbc223afa76847e96429389e41dffe8b0c92"
-    },
-    {
-     "msg": "README: fotos de la Crew (las cabras de Island Crew) en los 7 idiomas",
-     "date": "2026-11-29T15:39:48Z",
-     "url": "https://github.com/maximiliano-olmos-developer/island-crew-ai-office/commit/e8f135d1c61f05f71239816fe58bb4962572e25d"
     }
    ],
    "langs": {
-    "Python": 800874,
+    "Python": 800984,
     "JavaScript": 39916,
     "CSS": 28236,
     "Shell": 22619,
@@ -83,7 +173,7 @@
    },
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-11-29T21:10:48Z",
+   "pushed_at": "2026-11-29T21:44:29Z",
    "url": "https://github.com/maximiliano-olmos-developer/island-crew-ai-office",
    "license": "",
    "release": {
@@ -95,8 +185,8 @@
   },
   {
    "name": "islandcreativestudio",
-   "description": "Conector to After Effects 2025",
-   "language": "JavaScript",
+   "description": "🎬 Desktop studio that turns your photos and footage into finished vertical Reels by driving Adobe After Effects for you. Free for macOS and Windows.",
+   "language": "Python",
    "weekly": [
     0,
     0,
@@ -109,9 +199,14 @@
     0,
     0,
     0,
-    7
+    8
    ],
    "recent": [
+    {
+     "msg": "README: traducción completa a alemán, portugués, chino, polaco y ruso (textos, secciones, ",
+     "date": "2026-11-29T21:39:06Z",
+     "url": "https://github.com/maximiliano-olmos-developer/islandcreativestudio/commit/a8aeb1d3865fa42fec826e0954fc007f312f735c"
+    },
     {
      "msg": "Enlaces al nuevo usuario de GitHub: maximiliano-olmos-developer",
      "date": "2026-11-29T21:10:15Z",
@@ -121,16 +216,11 @@
      "msg": "README: contador de visitas",
      "date": "2026-11-29T16:36:39Z",
      "url": "https://github.com/maximiliano-olmos-developer/islandcreativestudio/commit/36a5de0fa508d216f2f32a566f16c8a1ad985686"
-    },
-    {
-     "msg": "README: fotos de la Crew (las cabras de Island Crew) en los 7 idiomas",
-     "date": "2026-11-29T15:39:55Z",
-     "url": "https://github.com/maximiliano-olmos-developer/islandcreativestudio/commit/ffab7b7d648388407f27d46e7242d0d162f662c3"
     }
    ],
    "langs": {
+    "Python": 138179,
     "JavaScript": 131351,
-    "Python": 95824,
     "CSS": 9403,
     "HTML": 8437,
     "PowerShell": 753,
@@ -138,7 +228,7 @@
    },
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-11-29T21:10:46Z",
+   "pushed_at": "2026-11-29T21:39:08Z",
    "url": "https://github.com/maximiliano-olmos-developer/islandcreativestudio",
    "license": "NOASSERTION",
    "release": {
@@ -150,7 +240,7 @@
   },
   {
    "name": "islandcrewsuite",
-   "description": "suite marketing",
+   "description": "🧰 Island Crew Marketing desktop suite: music, posts and calendar, Carta Viva menus and a monitor panel — each program in its own window on Mac and Windows.",
    "language": "Python",
    "weekly": [
     0,
@@ -164,9 +254,14 @@
     0,
     11,
     0,
-    10
+    11
    ],
    "recent": [
+    {
+     "msg": "Ventana del Mac: la barra de menús muestra el nombre del programa (no «ventana-mac»)",
+     "date": "2026-11-29T21:34:21Z",
+     "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite/commit/50ad0f26fb1bfa9332deeaf1a911ce2761734055"
+    },
     {
      "msg": "Enlaces al nuevo usuario de GitHub: maximiliano-olmos-developer",
      "date": "2026-11-29T21:10:15Z",
@@ -176,19 +271,14 @@
      "msg": "README: contador de visitas",
      "date": "2026-11-29T16:36:43Z",
      "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite/commit/a2e8b2dcd9caeeb1db3310b69734f9d61bde4fd0"
-    },
-    {
-     "msg": "Cabra Beats: Ollama para clientes con modelos en disco externo; el lanzador comprueba que ",
-     "date": "2026-11-29T16:32:09Z",
-     "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite/commit/0d9546b9d561f2d7bf40263cfc20d5210c8dad2f"
     }
    ],
    "langs": {
-    "Python": 1105026,
+    "Python": 1105037,
     "JavaScript": 225831,
     "HTML": 203827,
     "Shell": 46134,
-    "Swift": 18953,
+    "Swift": 21256,
     "PLpgSQL": 16926,
     "PowerShell": 4537,
     "TypeScript": 1406,
@@ -196,14 +286,14 @@
    },
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-11-29T21:10:45Z",
+   "pushed_at": "2026-11-29T21:34:24Z",
    "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite",
    "license": "",
    "release": null
   },
   {
    "name": "meeting-booker-repo",
-   "description": "",
+   "description": "🤝 Booker Brody: finds companies that are hiring, drafts the message, builds a CV tailored to each job and books the meeting. You approve and send. Runs on your computer.",
    "language": "Python",
    "weekly": [
     0,
@@ -237,7 +327,7 @@
     }
    ],
    "langs": {
-    "Python": 148183,
+    "Python": 148315,
     "JavaScript": 99660,
     "HTML": 60448,
     "Shell": 3266
@@ -256,7 +346,7 @@
   },
   {
    "name": "MyBrain",
-   "description": "Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT",
+   "description": "🧠 Your second self: a daily decision loop that observes real data, proposes one action a day, waits for your approval, measures and learns. Free · MIT.",
    "language": "Python",
    "weekly": [
     0,
@@ -290,7 +380,7 @@
     }
    ],
    "langs": {
-    "Python": 105962,
+    "Python": 106050,
     "TypeScript": 23432,
     "JavaScript": 6829
    },
@@ -303,7 +393,7 @@
   },
   {
    "name": "virtual-office",
-   "description": "Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase.",
+   "description": "🏢 Blank 3D virtual office with 43 AI agents, a marketing and video studio and a 24/7 cycle, ready for any project. Next.js + Supabase.",
    "language": "TypeScript",
    "weekly": [
     0,
@@ -338,7 +428,7 @@
    ],
    "langs": {
     "TypeScript": 666050,
-    "Python": 112785,
+    "Python": 112873,
     "PLpgSQL": 64688,
     "JavaScript": 3804,
     "CSS": 262
@@ -352,7 +442,7 @@
   },
   {
    "name": "cabrasbeat",
-   "description": "creador de musica",
+   "description": "🐐 Cabra Beats: Island Crew's music software — lyrics, music, cover art, lyric video and YouTube upload, all on your own Mac with local AI.",
    "language": "Python",
    "weekly": [
     0,
@@ -386,7 +476,7 @@
     }
    ],
    "langs": {
-    "Python": 386246,
+    "Python": 386356,
     "HTML": 109902,
     "Shell": 15445,
     "Swift": 6873
@@ -400,7 +490,7 @@
   },
   {
    "name": "island-crew-downloads",
-   "description": "island-crew-downloads",
+   "description": "⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer.",
    "language": "Python",
    "weekly": [
     0,
@@ -434,7 +524,7 @@
     }
    ],
    "langs": {
-    "Python": 84808,
+    "Python": 84907,
     "HTML": 9394
    },
    "stars": 1,
@@ -451,7 +541,7 @@
   },
   {
    "name": "carbonuxis-ios",
-   "description": "carbonuxis-ios app",
+   "description": "🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store.",
    "language": "Swift",
    "weekly": [
     1,
@@ -494,84 +584,14 @@
    "url": "https://github.com/maximiliano-olmos-developer/carbonuxis-ios",
    "license": "",
    "release": null
-  },
-  {
-   "name": "carbon-is-android",
-   "description": "carbonáis para android",
-   "language": "",
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "recent": [],
-   "langs": {},
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-09-24T23:27:59Z",
-   "url": "https://github.com/maximiliano-olmos-developer/carbon-is-android",
-   "license": "",
-   "release": null
-  },
-  {
-   "name": "island-crew-legal",
-   "description": "",
-   "language": "",
-   "weekly": [
-    1,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "recent": [
-    {
-     "msg": "Add child safety standards documentation",
-     "date": "2026-09-21T10:04:39Z",
-     "url": "https://github.com/maximiliano-olmos-developer/island-crew-legal/commit/6587b3258447b9084c496247f67c5524748bc726"
-    },
-    {
-     "msg": "Add account deletion instructions to eliminar-cuenta.md",
-     "date": "2026-09-21T00:34:19Z",
-     "url": "https://github.com/maximiliano-olmos-developer/island-crew-legal/commit/cb3f4aa9a9a7614c5b43a88627a828b81885f9d2"
-    },
-    {
-     "msg": "Política de privacidad",
-     "date": "2026-09-12T11:18:39Z",
-     "url": "https://github.com/maximiliano-olmos-developer/island-crew-legal/commit/54962db5df0af4b864bc1a5ea079557d37e5e66c"
-    }
-   ],
-   "langs": {},
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-09-21T10:04:39Z",
-   "url": "https://github.com/maximiliano-olmos-developer/island-crew-legal",
-   "license": "",
-   "release": null
   }
  ],
  "languages": {
-  "Python": 2891074,
+  "Python": 3049769,
   "TypeScript": 690888,
   "JavaScript": 507391,
   "HTML": 394683,
-  "Swift": 269081,
+  "Swift": 271384,
   "Shell": 88031,
   "PLpgSQL": 81614,
   "CSS": 37901,
