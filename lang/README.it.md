@@ -137,7 +137,7 @@ Indipendente, documentato, consegnato. Imparo creando prodotti reali.
 
 <img src="../assets/generated/it/radar-a02e552f.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/it/gravity-n-1d15a42a.svg"><img src="../assets/generated/it/gravity-61c920bb.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/it/gravity-n-b22a4ed3.svg"><img src="../assets/generated/it/gravity-927b7702.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Prima e accanto al codice c'è la musica: le mie canzoni, i miei album e i miei 
 
 <img src="../assets/generated/it/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/it/telemetry-n-ab8d107d.svg"><img src="../assets/generated/it/telemetry-53cddd20.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/it/telemetry-n-ab8d107d.svg"><img src="../assets/generated/it/telemetry-05b1cf5b.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -500,6 +500,7 @@ Prima e accanto al codice c'è la musica: le mie canzoni, i miei album e i miei 
 
 <br>
 
+- [`island-crew-ai-office`](https://github.com/maximiliano-olmos-developer/island-crew-ai-office) <sub>Python · [`v1.3.0`](https://github.com/maximiliano-olmos-developer/island-crew-ai-office/releases/tag/v1.3.0) · 2026-11-29</sub>
 - [`islandcreativestudio`](https://github.com/maximiliano-olmos-developer/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
 - [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — suite marketing <sub>Python · 2026-11-29</sub>
 - [`meeting-booker-repo`](https://github.com/maximiliano-olmos-developer/meeting-booker-repo) <sub>Python · [`v1.2.2`](https://github.com/maximiliano-olmos-developer/meeting-booker-repo/releases/tag/v1.2.2) · 2026-11-29</sub>
@@ -507,12 +508,11 @@ Prima e accanto al codice c'è la musica: le mie canzoni, i miei album e i miei 
 - [`virtual-office`](https://github.com/maximiliano-olmos-developer/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
 - [`cabrasbeat`](https://github.com/maximiliano-olmos-developer/cabrasbeat) — creador de musica <sub>Python · 2026-11-29</sub>
 - [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
-- [`island-crew-ai-office`](https://github.com/maximiliano-olmos-developer/island-crew-ai-office) <sub>Python · [`v1.3.0`](https://github.com/maximiliano-olmos-developer/island-crew-ai-office/releases/tag/v1.3.0) · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — carbonuxis-ios app <sub>Swift · 2026-11-29</sub>
 - [`carbon-is-android`](https://github.com/maximiliano-olmos-developer/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Ultimo aggiornamento da GitHub Actions: 2026-11-29 21:10 UTC</sub>
+<sub>Ultimo aggiornamento da GitHub Actions: 2026-11-29 21:12 UTC</sub>
 
 </details>
 
