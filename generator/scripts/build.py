@@ -53,6 +53,20 @@ def logo(animated):
 # ---------- hero ----------
 LG = 'en'
 def Xt(): return i18n_art.X[LG]
+FRASES = {
+ "en": ["👋 Hi, I'm Maximiliano", "Got an idea or a project?", "Let's build it together", "Apps · desktop software · web · AI", "Open to work in Europe, Asia, the Americas & Oceania", "📲 WhatsApp +34 613 19 12 71", "✉️ maximilianolmos89@gmail.com"],
+ "es": ["👋 Hola, soy Maximiliano", "¿Tienes una idea o un proyecto?", "La desarrollamos juntos", "Apps · software de escritorio · webs · IA", "Abierto a oportunidades en Europa, Asia, América y Oceanía", "📲 WhatsApp +34 613 19 12 71", "✉️ maximilianolmos89@gmail.com"],
+ "de": ["👋 Hallo, ich bin Maximiliano", "Du hast eine Idee oder ein Projekt?", "Lass es uns gemeinsam umsetzen", "Apps · Desktop-Software · Web · KI", "Offen für Jobs in Europa, Asien, Amerika und Ozeanien", "📲 WhatsApp +34 613 19 12 71", "✉️ maximilianolmos89@gmail.com"],
+ "it": ["👋 Ciao, sono Maximiliano", "Hai un'idea o un progetto?", "Sviluppiamolo insieme", "App · software desktop · web · IA", "Aperto a opportunità in Europa, Asia, America e Oceania", "📲 WhatsApp +34 613 19 12 71", "✉️ maximilianolmos89@gmail.com"],
+ "fr": ["👋 Salut, je suis Maximiliano", "Tu as une idée ou un projet ?", "Développons-le ensemble", "Apps · logiciels de bureau · web · IA", "Ouvert aux opportunités en Europe, Asie, Amériques et Océanie", "📲 WhatsApp +34 613 19 12 71", "✉️ maximilianolmos89@gmail.com"],
+ "zh": ["👋 你好，我是 Maximiliano", "你有想法或项目吗？", "我们一起把它做出来", "应用 · 桌面软件 · 网站 · AI", "欢迎欧洲、亚洲、美洲和大洋洲的工作机会", "📲 WhatsApp +34 613 19 12 71", "✉️ maximilianolmos89@gmail.com"],
+ "ar": ["👋 مرحبًا، أنا ماكسيميليانو", "لديك فكرة أو مشروع؟", "لنطوّره معًا", "تطبيقات · برامج مكتبية · ويب · ذكاء اصطناعي", "منفتح على فرص في أوروبا وآسيا والأمريكتين وأوقيانوسيا", "📲 WhatsApp +34 613 19 12 71", "✉️ maximilianolmos89@gmail.com"],
+ "pt": ["👋 Olá, sou o Maximiliano", "Tens uma ideia ou um projeto?", "Vamos desenvolvê-lo juntos", "Apps · software de secretária · web · IA", "Aberto a oportunidades na Europa, Ásia, Américas e Oceânia", "📲 WhatsApp +34 613 19 12 71", "✉️ maximilianolmos89@gmail.com"],
+ "pl": ["👋 Cześć, jestem Maximiliano", "Masz pomysł albo projekt?", "Zrealizujmy go razem", "Aplikacje · desktop · web · AI", "Otwarty na pracę w Europie, Azji, Amerykach i Oceanii", "📲 WhatsApp +34 613 19 12 71", "✉️ maximilianolmos89@gmail.com"],
+ "ru": ["👋 Привет, я Максимилиано", "Есть идея или проект?", "Давай создадим его вместе", "Приложения · десктоп · веб · ИИ", "Открыт для работы в Европе, Азии, Америке и Океании", "📲 WhatsApp +34 613 19 12 71", "✉️ maximilianolmos89@gmail.com"],
+}
+
+
 HOLA = {
  "en": "👋 Hi, I'm Maximiliano. Got an idea or a project? Let's build it together: apps, desktop software, web platforms and AI. Companies and clients: I'm open to new opportunities in Europe, Asia, the Americas and Oceania.  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
  "es": "👋 Hola, soy Maximiliano. ¿Tienes una idea o un proyecto? ¡La desarrollamos juntos!: apps, software de escritorio, webs e IA. Empresas y clientes: estoy abierto a nuevas oportunidades en Europa, Asia, América y Oceanía.  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
@@ -92,46 +106,20 @@ def hero():
         o.append(f'<circle cx="{x}" cy="{y}" r="2.6" fill="{C["cyan"]}"><animate attributeName="opacity" values=".2;1;.2" dur="{3+i%4}s" begin="{i*.3:.1f}s" repeatCount="indefinite"/></circle>')
     # scan line
     o.append(f'<rect x="0" y="-70" width="{W}" height="70" fill="url(#sc)"><animate attributeName="y" from="-70" to="{H}" dur="6s" repeatCount="indefinite"/></rect>')
-    # central tech core
-    def rot(r, dur, rev=False): return f'<animateTransform attributeName="transform" type="rotate" from="{360 if rev else 0} {cx} {cy}" to="{0 if rev else 360} {cx} {cy}" dur="{dur}s" repeatCount="indefinite"/>'
-    o.append(f'<circle cx="{cx}" cy="{cy}" r="215" fill="none" stroke="{C["line"]}" stroke-width="2"/>')
-    o.append(f'<circle cx="{cx}" cy="{cy}" r="200" fill="none" stroke="{C["cyan"]}" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 14">{rot(200, 60)}</circle>')
-    o.append(f'<circle cx="{cx}" cy="{cy}" r="160" fill="none" stroke="url(#ac)" stroke-width="3" stroke-dasharray="90 40 20 40">{rot(160, 14, True)}</circle>')
-    o.append(f'<polygon points="{hexpts(cx,cy,125)}" fill="none" stroke="{C["cyan"]}" stroke-opacity=".6" stroke-width="2" stroke-dasharray="10 10">{rot(125, 26)}</polygon>')
-    o.append(f'<polygon points="{hexpts(cx,cy,92)}" fill="#0b1220" stroke="url(#ac)" stroke-width="4" filter="url(#glow)"><animate attributeName="stroke-opacity" values="1;.55;1" dur="2.4s" repeatCount="indefinite"/></polygon>')
-    o.append(f'<text x="{cx}" y="{cy+16}" text-anchor="middle" font-family="{MONO}" font-weight="800" font-size="50" fill="{C["cyan"]}" filter="url(#glow)">&lt;/&gt;</text>')
-    # radar sweep
-    o.append(f'<g>{rot(0, 5)}<path d="M{cx} {cy} L{cx+200} {cy-34} A203 203 0 0 1 {cx+200} {cy+34} Z" fill="url(#sw)"/></g>')
-    # orbiting nodes
-    for j, (r, d, rev, col) in enumerate([(200, 18, False, "#7cecff"), (160, 11, True, C["green"]), (125, 8, False, "#a78bfa"), (200, 25, True, C["amber"]), (160, 15, False, "#7cecff")]):
-        a = j * 72
-        o.append(f'<g transform="rotate({a} {cx} {cy})"><g>{rot(r, d, rev)}<circle cx="{cx+r}" cy="{cy}" r="6" fill="{col}" filter="url(#glow)"/><circle cx="{cx+r}" cy="{cy}" r="12" fill="none" stroke="{col}" stroke-opacity=".5"><animate attributeName="r" values="7;16;7" dur="2.2s" begin="{j*.4}s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".7;0;.7" dur="2.2s" begin="{j*.4}s" repeatCount="indefinite"/></circle></g></g>')
-    # labels around the core
-    for t, a in [("iOS", -90), ("ANDROID", -18), ("macOS", 54), ("WINDOWS", 126), ("AI", 198)]:
-        import math as _m
-        lx = cx + 232 * _m.cos(_m.radians(a)); ly = cy + 232 * _m.sin(_m.radians(a)) + 4
-        o.append(f'<text x="{lx:.0f}" y="{ly:.0f}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="#65d9ff" letter-spacing="2">{t}<animate attributeName="opacity" values=".4;1;.4" dur="3.5s" begin="{a%7}s" repeatCount="indefinite"/></text>')
-    # text block (right)
-    x0 = 900
-    # saludo que va pasando (marquesina) + usuario de GitHub
-    hola = HOLA.get(LG, HOLA["en"]); cw = 680
-    o.append(f'<text x="{x0}" y="56" font-family="{MONO}" font-size="17" fill="{C["green"]}">@{P["owner"].lower()}<tspan fill="{C["cyan"]}"> ▍<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>')
-    o.append(f'<clipPath id="mq"><rect x="{x0}" y="70" width="{cw}" height="42"/></clipPath><rect x="{x0}" y="70" width="{cw}" height="42" rx="8" fill="#0b1726" stroke="{C["cyan"]}" stroke-opacity=".35"/>')
-    tw = int(len(hola) * 13.2) + 120
-    o.append(f'<g clip-path="url(#mq)"><g><animateTransform attributeName="transform" type="translate" from="{cw} 0" to="{-tw} 0" dur="{max(18, len(hola) // 7)}s" repeatCount="indefinite"/>'
-             f'<text x="{x0}" y="98" font-family="{SANS}" font-weight="700" font-size="22" fill="{C["txt"]}">{esc(hola)}</text></g></g>')
-    o.append(f'<text x="{x0}" y="190" font-family="{SANS}" font-weight="800" font-size="86" fill="{C["txt"]}" letter-spacing="-1" filter="url(#glow)">MAXIMILIANO</text>')
-    o.append(f'<text x="{x0}" y="278" font-family="{SANS}" font-weight="800" font-size="86" fill="url(#ac)" letter-spacing="-1">OLMOS</text>')
-    o.append(f'<text x="{x0}" y="366" font-family="{SANS}" font-weight="800" font-size="86" fill="url(#ac)" letter-spacing="-1">SÁNCHEZ</text>')
-    o.append(f'<rect x="{x0}" y="384" width="120" height="4" fill="{C["cyan"]}"><animate attributeName="width" values="40;420;40" dur="4s" repeatCount="indefinite"/></rect>')
-    o.append(f'<text x="{x0+2}" y="424" font-family="{MONO}" font-size="{min(20, (600/len(Xt()["sub"]) - 3) / 0.62):.1f}" fill="#9fb6cc" letter-spacing="3" textLength="{min(len(Xt()["sub"]) * (0.62 * 20 + 3), 600):.0f}" lengthAdjust="spacingAndGlyphs">{esc(Xt()["sub"])}</text>')
-    lines = Xt()["tags"]
-    for i, t in enumerate(lines):
-        op = "1" if i == 0 else "0"
-        o.append(f'<text x="{x0+2}" y="458" font-family="{MONO}" font-size="22" fill="{C["cyan"]}" opacity="{op}">&gt; {esc(t)}<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;{i/3:.3f};{i/3+.03:.3f};{i/3+.30:.3f};{i/3+.33:.3f};1" dur="9s" repeatCount="indefinite"/></text>')
-    x = x0 + 2
-    for t, c in zip(Xt()["pills"], [C["cyan"], C["green"], "#a78bfa"]):
-        s, w = pill(x, 482, t, c, 34); o.append(s); x += w + 14
+    # mensaje de captación: frases grandes y centradas que van pasando (traducidas)
+    fr = FRASES.get(LG, FRASES["en"]); n = len(fr); T = 3.6 * n
+    for k, t in enumerate(fr):
+        fs = min(104, 1500 / (max(len(t), 8) * 0.52))
+        a, b = k / n, (k + 1) / n; e = 0.35 / T
+        kt = f"0;{a:.4f};{a+e:.4f};{b-e:.4f};{b:.4f};1" if k else f"0;{e:.4f};{b-e:.4f};{b:.4f};1"
+        vals = "0;0;1;1;0;0" if k else "0;1;1;0;0"
+        col = 'url(#hg)' if k % 2 == 0 else C["txt"]
+        o.append(f'<text x="{W/2}" y="{H/2 + fs*0.35:.0f}" text-anchor="middle" font-family="{SANS}" font-weight="800" font-size="{fs:.0f}" fill="{col}" filter="url(#glow)" opacity="0">{esc(t)}'
+                 f'<animate attributeName="opacity" values="{vals}" keyTimes="{kt}" dur="{T:.1f}s" repeatCount="indefinite"/>'
+                 f'<animateTransform attributeName="transform" type="translate" values="0 18;0 0;0 0;0 -12" keyTimes="0;{max(e*3,0.001):.4f};0.9;1" dur="{T/n:.1f}s" begin="{T*k/n:.1f}s" repeatCount="indefinite"/></text>')
+    o.append(f'<defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{C["cyan"]}"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>')
+    # barra de progreso de las frases
+    o.append(f'<rect x="{W/2-160}" y="{H-62}" width="320" height="4" rx="2" fill="#1b2a3d"/><rect x="{W/2-160}" y="{H-62}" width="0" height="4" rx="2" fill="{C["cyan"]}"><animate attributeName="width" values="0;320" dur="{T/n:.1f}s" repeatCount="indefinite"/></rect>')
     o.append(f'<rect width="{W}" height="6" fill="url(#ac)"/><rect y="{H-3}" width="{W}" height="3" fill="url(#ac)" opacity=".6"/>')
     o.append(f'<rect y="{H-3}" width="260" height="3" fill="#fff" opacity=".9"><animate attributeName="x" from="-260" to="{W}" dur="3.5s" repeatCount="indefinite"/></rect>')
     return svg(W, H, "".join(o), "Maximiliano Olmos Sánchez — Software Developer, Product Builder")
