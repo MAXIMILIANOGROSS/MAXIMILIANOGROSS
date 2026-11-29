@@ -1,6 +1,53 @@
 {
- "generated": "2026-11-29 04:51 UTC",
+ "generated": "2026-11-29 13:44 UTC",
  "public_repos": [
+  {
+   "name": "meeting-booker-repo",
+   "description": "",
+   "language": "Python",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    8,
+    0,
+    0,
+    0,
+    6
+   ],
+   "recent": [
+    {
+     "msg": "README: vídeo en el centro",
+     "date": "2026-11-29T03:58:20Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/95a0f6740342cb4282e6cb1022e32e98612a2c6c"
+    },
+    {
+     "msg": "README: vídeo animado de Booker (giro 360° y poses)",
+     "date": "2026-11-29T03:43:08Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/9a6136b8f781d368fbe701124d56958a4a405f1d"
+    },
+    {
+     "msg": "README rediseñado: banner animado, navegación, estadísticas, funciones, flujo, capturas re",
+     "date": "2026-11-29T03:41:21Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/a441af5f73bfbad79c6b6917da223c79e61b3f41"
+    }
+   ],
+   "langs": {
+    "Python": 145628,
+    "JavaScript": 89412,
+    "HTML": 54585
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-29T13:26:55Z",
+   "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo",
+   "license": "",
+   "release": null
+  },
   {
    "name": "islandcreativestudio",
    "description": "Conector to After Effects 2025",
@@ -38,7 +85,7 @@
    ],
    "langs": {
     "JavaScript": 131351,
-    "Python": 89912,
+    "Python": 95824,
     "CSS": 9403,
     "HTML": 8437,
     "PowerShell": 753,
@@ -92,7 +139,7 @@
     }
    ],
    "langs": {
-    "Python": 69155,
+    "Python": 75067,
     "HTML": 9394
    },
    "stars": 0,
@@ -201,53 +248,6 @@
    "pushed_at": "2026-11-29T03:58:25Z",
    "url": "https://github.com/MAXIMILIANOGROSS/MyBrain",
    "license": "MIT",
-   "release": null
-  },
-  {
-   "name": "meeting-booker-repo",
-   "description": "",
-   "language": "Python",
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    6,
-    8,
-    0,
-    0,
-    0,
-    6
-   ],
-   "recent": [
-    {
-     "msg": "README: vídeo en el centro",
-     "date": "2026-11-29T03:58:20Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/95a0f6740342cb4282e6cb1022e32e98612a2c6c"
-    },
-    {
-     "msg": "README: vídeo animado de Booker (giro 360° y poses)",
-     "date": "2026-11-29T03:43:08Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/9a6136b8f781d368fbe701124d56958a4a405f1d"
-    },
-    {
-     "msg": "README rediseñado: banner animado, navegación, estadísticas, funciones, flujo, capturas re",
-     "date": "2026-11-29T03:41:21Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/a441af5f73bfbad79c6b6917da223c79e61b3f41"
-    }
-   ],
-   "langs": {
-    "Python": 145628,
-    "JavaScript": 89412,
-    "HTML": 54585
-   },
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-11-29T03:58:21Z",
-   "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo",
-   "license": "",
    "release": null
   },
   {
@@ -375,7 +375,7 @@
   }
  ],
  "languages": {
-  "Python": 1624314,
+  "Python": 1636138,
   "TypeScript": 690888,
   "JavaScript": 457227,
   "HTML": 275900,
