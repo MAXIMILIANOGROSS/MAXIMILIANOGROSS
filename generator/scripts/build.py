@@ -53,6 +53,20 @@ def logo(animated):
 # ---------- hero ----------
 LG = 'en'
 def Xt(): return i18n_art.X[LG]
+HOLA = {
+ "en": "👋 Hi, I'm Maximiliano. Shall we build your idea together? I'm open to new opportunities in Europe, Asia, the Americas and Oceania — let's talk!",
+ "es": "👋 Hola, soy Maximiliano. ¿Desarrollamos tu idea juntos? Estoy abierto a nuevas oportunidades en Europa, Asia, América y Oceanía. ¡Hablemos!",
+ "de": "👋 Hallo, ich bin Maximiliano. Entwickeln wir deine Idee gemeinsam? Ich bin offen für neue Chancen in Europa, Asien, Amerika und Ozeanien. Lass uns reden!",
+ "it": "👋 Ciao, sono Maximiliano. Sviluppiamo insieme la tua idea? Sono aperto a nuove opportunità in Europa, Asia, America e Oceania. Parliamone!",
+ "fr": "👋 Salut, je suis Maximiliano. On développe ton idée ensemble ? Je suis ouvert à de nouvelles opportunités en Europe, Asie, Amériques et Océanie. Parlons-en !",
+ "zh": "👋 你好，我是 Maximiliano。一起把你的想法做出来吧？我正在寻找欧洲、亚洲、美洲和大洋洲的新机会，欢迎联系我！",
+ "ar": "👋 مرحبًا، أنا ماكسيميليانو. هل نطوّر فكرتك معًا؟ أنا منفتح على فرص جديدة في أوروبا وآسيا والأمريكتين وأوقيانوسيا. لنتحدث!",
+ "pt": "👋 Olá, sou o Maximiliano. Desenvolvemos a tua ideia juntos? Estou aberto a novas oportunidades na Europa, Ásia, Américas e Oceânia. Vamos falar!",
+ "pl": "👋 Cześć, jestem Maximiliano. Zrealizujemy razem twój pomysł? Jestem otwarty na nowe możliwości w Europie, Azji, obu Amerykach i Oceanii. Porozmawiajmy!",
+ "ru": "👋 Привет, я Максимилиано. Воплотим твою идею вместе? Я открыт для новых возможностей в Европе, Азии, Америке и Океании. Давай поговорим!",
+}
+
+
 def hero():
     W, H = 1600, 540; random.seed(7); o = []
     cx, cy = 430, 270
@@ -99,7 +113,13 @@ def hero():
         o.append(f'<text x="{lx:.0f}" y="{ly:.0f}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="#65d9ff" letter-spacing="2">{t}<animate attributeName="opacity" values=".4;1;.4" dur="3.5s" begin="{a%7}s" repeatCount="indefinite"/></text>')
     # text block (right)
     x0 = 900
-    o.append(f'<text x="{x0}" y="95" font-family="{MONO}" font-size="20" fill="{C["green"]}">{P["owner"].lower()}@lab:~$ <tspan fill="{C["mute"]}">whoami</tspan><tspan fill="{C["cyan"]}">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>')
+    # saludo que va pasando (marquesina) + usuario de GitHub
+    hola = HOLA.get(LG, HOLA["en"]); cw = 680
+    o.append(f'<text x="{x0}" y="56" font-family="{MONO}" font-size="17" fill="{C["green"]}">@{P["owner"].lower()}<tspan fill="{C["cyan"]}"> ▍<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>')
+    o.append(f'<clipPath id="mq"><rect x="{x0}" y="70" width="{cw}" height="42"/></clipPath><rect x="{x0}" y="70" width="{cw}" height="42" rx="8" fill="#0b1726" stroke="{C["cyan"]}" stroke-opacity=".35"/>')
+    tw = int(len(hola) * 13.2) + 120
+    o.append(f'<g clip-path="url(#mq)"><g><animateTransform attributeName="transform" type="translate" from="{cw} 0" to="{-tw} 0" dur="{max(14, len(hola) // 6)}s" repeatCount="indefinite"/>'
+             f'<text x="{x0}" y="98" font-family="{SANS}" font-weight="700" font-size="22" fill="{C["txt"]}">{esc(hola)}</text></g></g>')
     o.append(f'<text x="{x0}" y="190" font-family="{SANS}" font-weight="800" font-size="86" fill="{C["txt"]}" letter-spacing="-1" filter="url(#glow)">MAXIMILIANO</text>')
     o.append(f'<text x="{x0}" y="278" font-family="{SANS}" font-weight="800" font-size="86" fill="url(#ac)" letter-spacing="-1">OLMOS</text>')
     o.append(f'<text x="{x0}" y="366" font-family="{SANS}" font-weight="800" font-size="86" fill="url(#ac)" letter-spacing="-1">SÁNCHEZ</text>')
