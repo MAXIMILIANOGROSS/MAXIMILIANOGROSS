@@ -109,7 +109,7 @@ def hero():
     # mensaje de captación: frases grandes y centradas que van pasando (traducidas)
     fr = FRASES.get(LG, FRASES["en"]); n = len(fr); T = 3.6 * n
     for k, t in enumerate(fr):
-        fs = min(104, 1500 / (max(len(t), 8) * 0.52))
+        fs = min(104, 1480 / (max(len(t), 8) * (0.60 if any('\u0400' <= ch <= '\u04ff' for ch in t) else 0.52)))
         a, b = k / n, (k + 1) / n; e = 0.35 / T
         kt = f"0;{a:.4f};{a+e:.4f};{b-e:.4f};{b:.4f};1" if k else f"0;{e:.4f};{b-e:.4f};{b:.4f};1"
         vals = "0;0;1;1;0;0" if k else "0;1;1;0;0"
