@@ -31,6 +31,18 @@
 
 </div>
 
+<div align="center">
+
+<a href="#recommendations"><img src="../assets/generated/ar/achievements-6f591381.svg" alt="Highlights" width="100%"></a>
+
+<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/16-LinkedIn%20recommendations-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn recommendations"></a>
+<a href="#products"><img src="https://img.shields.io/badge/5-apps%20on%20the%20App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117" alt="App Store"></a>
+<a href="#podcast"><img src="https://img.shields.io/badge/2-podcasts-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="Podcasts"></a>
+<img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views">
+<a href="https://github.com/MAXIMILIANOGROSS?tab=followers"><img src="https://img.shields.io/github/followers/MAXIMILIANOGROSS?label=FOLLOW&style=for-the-badge&logo=github&color=a855f7&labelColor=0D1117" alt="Followers"></a>
+
+</div>
+
 أنا مطوّر برمجيات مستقل وصانع منتجات. لا أسلّم ميزات منفردة، بل **منتجات متكاملة**: الفكرة والواجهة والتطبيق والخادم والتكاملات والاختبار والتوثيق والإطلاق.
 
 خلفيتي هي الجودة بمعايير الطيران والفضاء: اختبارات غير إتلافية منذ 2007، و**PLD Space** (Miura 1)، وتدقيق في **Bureau Veritas**، و**SR Technics** — ولذلك أعمل بعقلية *عدم التسامح*: تتبّع وتحقق ونتائج قابلة للتكرار.
@@ -60,20 +72,6 @@
 </tr>
 </table>
 
-<details open>
-<summary><b>🌐 منظومة Island Crew — المواهب، المكتب الذكي، المطاعم، الأكاديمية، الإعلام</b></summary>
-
-<br>
-
-<div align="center">
-
-<img src="../assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
-
-<sub>منظومة واحدة للأشخاص والأعمال والابتكار في جزر الكناري — يدير Maxi OS مكتبًا ذكيًا من 60 وكيلًا في 16 قسمًا.</sub>
-
-</div>
-
-</details>
 
 <img src="../assets/generated/snake-02.svg" alt="" width="100%">
 
@@ -109,6 +107,21 @@
 <br>
 
 <img src="../assets/screenshots/appstore.png" alt="App Store developer page: Island Crew, TOMAGUA, CARBONUXIS, Lebenslaufy, ENODEUS" width="720">
+
+</details>
+
+<details open>
+<summary><b>🌐 منظومة Island Crew — المواهب، المكتب الذكي، المطاعم، الأكاديمية، الإعلام</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
+
+<sub>منظومة واحدة للأشخاص والأعمال والابتكار في جزر الكناري — يدير Maxi OS مكتبًا ذكيًا من 60 وكيلًا في 16 قسمًا.</sub>
+
+</div>
 
 </details>
 

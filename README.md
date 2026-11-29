@@ -31,6 +31,18 @@ Applications · desktop software · web platforms · AI & automation — from co
 
 </div>
 
+<div align="center">
+
+<a href="#recommendations"><img src="assets/generated/achievements-aa98c77b.svg" alt="Highlights" width="100%"></a>
+
+<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/16-LinkedIn%20recommendations-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn recommendations"></a>
+<a href="#products"><img src="https://img.shields.io/badge/5-apps%20on%20the%20App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117" alt="App Store"></a>
+<a href="#podcast"><img src="https://img.shields.io/badge/2-podcasts-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="Podcasts"></a>
+<img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views">
+<a href="https://github.com/MAXIMILIANOGROSS?tab=followers"><img src="https://img.shields.io/github/followers/MAXIMILIANOGROSS?label=FOLLOW&style=for-the-badge&logo=github&color=a855f7&labelColor=0D1117" alt="Followers"></a>
+
+</div>
+
 I'm an independent software developer and product builder. I don't ship isolated features — I ship **complete products**: idea, interface, application, backend, integrations, testing, documentation and release.
 
 My background is aerospace-grade quality: NDT since 2007, **PLD Space** (Miura 1), **Bureau Veritas** audits and **SR Technics** — so I build with a *zero-tolerance* mindset: traceability, verification, reproducible results.
@@ -60,20 +72,6 @@ Independent, documented, shipped. I learn by creating real products.
 </tr>
 </table>
 
-<details open>
-<summary><b>🌐 The Island Crew ecosystem — talent, AI office, restaurants, academy, media</b></summary>
-
-<br>
-
-<div align="center">
-
-<img src="assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
-
-<sub>One ecosystem for people, business and innovation in the Canary Islands — Maxi OS coordinates an AI Office of 60 agents in 16 departments.</sub>
-
-</div>
-
-</details>
 
 <img src="assets/generated/snake-02.svg" alt="" width="100%">
 
@@ -109,6 +107,21 @@ Independent, documented, shipped. I learn by creating real products.
 <br>
 
 <img src="assets/screenshots/appstore.png" alt="App Store developer page: Island Crew, TOMAGUA, CARBONUXIS, Lebenslaufy, ENODEUS" width="720">
+
+</details>
+
+<details open>
+<summary><b>🌐 The Island Crew ecosystem — talent, AI office, restaurants, academy, media</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
+
+<sub>One ecosystem for people, business and innovation in the Canary Islands — Maxi OS coordinates an AI Office of 60 agents in 16 departments.</sub>
+
+</div>
 
 </details>
 

@@ -31,6 +31,18 @@ Aplikacje · oprogramowanie desktopowe · platformy webowe · AI i automatyzacja
 
 </div>
 
+<div align="center">
+
+<a href="#recommendations"><img src="../assets/generated/pl/achievements-b9b7ca88.svg" alt="Highlights" width="100%"></a>
+
+<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/16-LinkedIn%20recommendations-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn recommendations"></a>
+<a href="#products"><img src="https://img.shields.io/badge/5-apps%20on%20the%20App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117" alt="App Store"></a>
+<a href="#podcast"><img src="https://img.shields.io/badge/2-podcasts-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="Podcasts"></a>
+<img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views">
+<a href="https://github.com/MAXIMILIANOGROSS?tab=followers"><img src="https://img.shields.io/github/followers/MAXIMILIANOGROSS?label=FOLLOW&style=for-the-badge&logo=github&color=a855f7&labelColor=0D1117" alt="Followers"></a>
+
+</div>
+
 Jestem niezależnym programistą i twórcą produktów. Nie dostarczam pojedynczych funkcji — dostarczam **kompletne produkty**: pomysł, interfejs, aplikację, backend, integracje, testy, dokumentację i wydanie.
 
 Pochodzę z jakości na poziomie lotniczym: NDT od 2007 roku, **PLD Space** (Miura 1), audyty **Bureau Veritas** i **SR Technics** — dlatego buduję z nastawieniem *zero tolerancji*: identyfikowalność, weryfikacja, powtarzalne wyniki.
@@ -60,20 +72,6 @@ Niezależnie, udokumentowane, dostarczone. Uczę się, tworząc prawdziwe produk
 </tr>
 </table>
 
-<details open>
-<summary><b>🌐 Ekosystem Island Crew — talenty, biuro AI, restauracje, akademia, media</b></summary>
-
-<br>
-
-<div align="center">
-
-<img src="../assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
-
-<sub>Jeden ekosystem dla ludzi, biznesu i innowacji na Wyspach Kanaryjskich — Maxi OS koordynuje Biuro AI z 60 agentami w 16 działach.</sub>
-
-</div>
-
-</details>
 
 <img src="../assets/generated/snake-02.svg" alt="" width="100%">
 
@@ -109,6 +107,21 @@ Niezależnie, udokumentowane, dostarczone. Uczę się, tworząc prawdziwe produk
 <br>
 
 <img src="../assets/screenshots/appstore.png" alt="App Store developer page: Island Crew, TOMAGUA, CARBONUXIS, Lebenslaufy, ENODEUS" width="720">
+
+</details>
+
+<details open>
+<summary><b>🌐 Ekosystem Island Crew — talenty, biuro AI, restauracje, akademia, media</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
+
+<sub>Jeden ekosystem dla ludzi, biznesu i innowacji na Wyspach Kanaryjskich — Maxi OS koordynuje Biuro AI z 60 agentami w 16 działach.</sub>
+
+</div>
 
 </details>
 

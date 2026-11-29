@@ -31,6 +31,18 @@
 
 </div>
 
+<div align="center">
+
+<a href="#recommendations"><img src="../assets/generated/zh/achievements-33206916.svg" alt="Highlights" width="100%"></a>
+
+<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/16-LinkedIn%20recommendations-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn recommendations"></a>
+<a href="#products"><img src="https://img.shields.io/badge/5-apps%20on%20the%20App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117" alt="App Store"></a>
+<a href="#podcast"><img src="https://img.shields.io/badge/2-podcasts-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="Podcasts"></a>
+<img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views">
+<a href="https://github.com/MAXIMILIANOGROSS?tab=followers"><img src="https://img.shields.io/github/followers/MAXIMILIANOGROSS?label=FOLLOW&style=for-the-badge&logo=github&color=a855f7&labelColor=0D1117" alt="Followers"></a>
+
+</div>
+
 我是独立软件开发者和产品构建者。我交付的不是零散功能，而是**完整的产品**：创意、界面、应用、后端、集成、测试、文档和发布。
 
 我的背景是航空航天级质量：2007 年起从事无损检测，经历 **PLD Space**（Miura 1）、**Bureau Veritas** 审核和 **SR Technics** —— 因此我以*零容忍*的态度做事：可追溯、可验证、结果可复现。
@@ -60,20 +72,6 @@
 </tr>
 </table>
 
-<details open>
-<summary><b>🌐 Island Crew 生态系统 —— 人才、AI 办公室、餐厅、学院、媒体</b></summary>
-
-<br>
-
-<div align="center">
-
-<img src="../assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
-
-<sub>服务加那利群岛的人、企业与创新的一体化生态 —— Maxi OS 统筹由 60 个智能体、16 个部门组成的 AI 办公室。</sub>
-
-</div>
-
-</details>
 
 <img src="../assets/generated/snake-02.svg" alt="" width="100%">
 
@@ -109,6 +107,21 @@
 <br>
 
 <img src="../assets/screenshots/appstore.png" alt="App Store developer page: Island Crew, TOMAGUA, CARBONUXIS, Lebenslaufy, ENODEUS" width="720">
+
+</details>
+
+<details open>
+<summary><b>🌐 Island Crew 生态系统 —— 人才、AI 办公室、餐厅、学院、媒体</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
+
+<sub>服务加那利群岛的人、企业与创新的一体化生态 —— Maxi OS 统筹由 60 个智能体、16 个部门组成的 AI 办公室。</sub>
+
+</div>
 
 </details>
 

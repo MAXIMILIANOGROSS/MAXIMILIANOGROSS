@@ -6,7 +6,7 @@ from xml.sax.saxutils import escape as esc
 ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 import sys; sys.path.insert(0, str(ROOT / "generator/scripts")); import anim, i18n, i18n_art
 from i18n_extra import E as _EX
-import i18n_recs, recs, arte
+import i18n_recs, recs, arte, achv
 P = json.loads((ROOT / "generator/data/projects.json").read_text())
 try: R = json.loads((ROOT / "generator/data/repos.json").read_text())
 except FileNotFoundError: R = {"generated": "", "public_repos": [], "languages": {}}
@@ -25,7 +25,7 @@ METRICS = _json.loads((ROOT / "generator/data/metrics.json").read_text(encoding=
 def svg(w, h, body, label):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{esc(label)}">{DEFS}{body}</svg>'
 import fx as FXL
-FX_FULL = ("radar", "terminal", "pipeline", "orbit", "journey", "cstats", "mapping", "stats", "standards", "telemetry-n", "gravity-n", "devlog-n", "mapping-n", "standards-n")
+FX_FULL = ("achievements", "radar", "terminal", "pipeline", "orbit", "journey", "cstats", "mapping", "stats", "standards", "telemetry-n", "gravity-n", "devlog-n", "mapping-n", "standards-n")
 FX_LITE = ("assets/sections/", "ticker")
 def write(rel, content):
     if "/ar/" in rel and rel.endswith(".svg"): content = re.sub(r' letter-spacing="[^"]*"', '', content)
@@ -703,7 +703,7 @@ def main():
             if lg != "en" and p["id"] in i18n.PROJ: q["tagline"], q["access"] = i18n.PROJ[p["id"]][lg]
             write(("assets/projects/" if lg == "en" else f"assets/projects/{lg}/") + f"{p['id']}.svg", card(q))
         write("assets/generated/pulse.svg", pulse())
-    HERO, ORB, CAR, MAP, CST, RAD, STD, TEL, GRV, DLG, NAR = {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
+    ACH = {}; HERO, ORB, CAR, MAP, CST, RAD, STD, TEL, GRV, DLG, NAR = {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
     for lg, _, _ in i18n.LANGS:
         LG = lg; bd = "assets/branding/" + ("" if lg == "en" else lg + "/"); gd = "assets/generated/" + ("" if lg == "en" else lg + "/")
         import hashlib, glob
@@ -711,7 +711,7 @@ def main():
             for f in glob.glob(str(ROOT / d / (base + "*.svg"))): pathlib.Path(f).unlink()
             name = f"{base}-{hashlib.md5(content.encode()).hexdigest()[:8]}.svg"; write(d + name, content); return d + name
         HERO[lg] = hashed(bd, "hero", hero())
-        CAR[lg] = hashed(gd, "journey", journey(lg)); MAP[lg] = hashed(gd, "mapping", mapping(lg)); STD[lg] = hashed(gd, "standards", standards(lg)); CST[lg] = hashed(gd, "cstats", cstats(lg))
+        CAR[lg] = hashed(gd, "journey", journey(lg)); MAP[lg] = hashed(gd, "mapping", mapping(lg)); STD[lg] = hashed(gd, "standards", standards(lg)); CST[lg] = hashed(gd, "cstats", cstats(lg)); ACH[lg] = hashed(gd, "achievements", achv.svg(lg, n_recs=len(list((ROOT / "assets/recommendations").glob("rec-*.jpg"))), n_albums=len(arte.DISCOS), n_pods=len(arte.PODS)))
         npub = sum(1 for q in P['projects'] if q['ring'] == 'published')
         write(gd + "ticker.svg", anim.ticker([t.format(n=METRICS["appstore_apps"]) for t in Xt()["ticker"]]))
         ORB[lg] = hashed(gd, "orbit", anim.orbit(Xt()["o_sub"], Xt()["o_cap"]))
@@ -748,7 +748,7 @@ def main():
         bar.append("</p>")
         rtl = lg == "ar"
         out = tpl0
-        for k, v in {"{{LANGBAR}}": " ".join(bar), "{{NAV}}": nav, "{{DIR_OPEN}}": '<div dir="rtl">' if rtl else "", "{{DIR_CLOSE}}": "</div>" if rtl else "", "{{SD}}": "" if lg == "en" else lg + "/", "{{HERO}}": HERO[lg], "{{CAREER}}": CAR[lg], "{{RADAR}}": RAD[lg], "{{TELE}}": TEL[lg], "{{GRAV}}": GRV[lg], **{"{{" + k + "}}": v for k, v in NAR[lg].items()}, "{{WORLDS}}": "<p align=\"center\"><sub><b>" + WH[lg] + "</b></sub></p>\n<table><tr><td width=\"50%\">" + WORLD_ROWS[0] + "</td><td width=\"50%\">" + WORLD_ROWS[1] + "</td></tr><tr><td>" + WORLD_ROWS[2] + "</td><td>" + WORLD_ROWS[3] + "</td></tr></table>", "{{DEVLOG}}": DLG[lg], "{{STANDARDS}}": STD[lg], "{{MAPPING}}": MAP[lg], "{{CSTATS}}": CST[lg], "{{ORBIT}}": ORB[lg], "{{BD}}": "assets/branding/" + ("" if lg == "en" else lg + "/"), "{{GD}}": "assets/generated/" + ("" if lg == "en" else lg + "/"),
+        for k, v in {"{{LANGBAR}}": " ".join(bar), "{{NAV}}": nav, "{{DIR_OPEN}}": '<div dir="rtl">' if rtl else "", "{{DIR_CLOSE}}": "</div>" if rtl else "", "{{SD}}": "" if lg == "en" else lg + "/", "{{HERO}}": HERO[lg], "{{CAREER}}": CAR[lg], "{{RADAR}}": RAD[lg], "{{TELE}}": TEL[lg], "{{GRAV}}": GRV[lg], **{"{{" + k + "}}": v for k, v in NAR[lg].items()}, "{{WORLDS}}": "<p align=\"center\"><sub><b>" + WH[lg] + "</b></sub></p>\n<table><tr><td width=\"50%\">" + WORLD_ROWS[0] + "</td><td width=\"50%\">" + WORLD_ROWS[1] + "</td></tr><tr><td>" + WORLD_ROWS[2] + "</td><td>" + WORLD_ROWS[3] + "</td></tr></table>", "{{DEVLOG}}": DLG[lg], "{{STANDARDS}}": STD[lg], "{{MAPPING}}": MAP[lg], "{{CSTATS}}": CST[lg], "{{ACH}}": ACH[lg], "{{NRECS}}": str(len(list((ROOT / "assets/recommendations").glob("rec-*.jpg")))), "{{NAPPS}}": str(METRICS["appstore_apps"]), "{{ORBIT}}": ORB[lg], "{{BD}}": "assets/branding/" + ("" if lg == "en" else lg + "/"), "{{GD}}": "assets/generated/" + ("" if lg == "en" else lg + "/"),
                      "{{GRID}}": grid, "{{STUDIO}}": studio_grid(T), "{{LAB}}": lab, "{{REPOS}}": repo_table(), "{{SNAKE}}": snake, "{{UPDATED}}": R.get("generated", "pending first workflow run"), "{{OWNER}}": P["owner"], "{{PODCAST}}": arte.podcast_md(T), "{{ARTE}}": arte.arte_md(T), "{{RECS_ALL}}": "<table>\n" + "".join(f'<tr><td><img src="assets/recommendations/rec-{i:02d}.jpg" alt="LinkedIn recommendation {i}" width="100%"></td></tr>\n' for i in range(1, len(list((ROOT / 'assets/recommendations').glob('rec-*.jpg'))) + 1)) + "</table>",
                      "{{LINKEDIN}}": P["contact"]["linkedin"], "{{SITE}}": P["contact"]["site"]}.items(): out = out.replace(k, v)
         out = re.sub(r"\{\{t\.(\w+)\}\}", lambda m: T[m.group(1)], out)
