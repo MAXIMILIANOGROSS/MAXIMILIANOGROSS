@@ -1,6 +1,8 @@
 <!-- GENERATED FILE: edit templates/README.tpl.md, scripts/i18n.py and data/*.json, then run `python3 scripts/build.py`. -->
 <div align="center">
 
+<img src="../assets/generated/frame-top.svg" alt="" width="100%">
+
 <p>🌐 <a href="../README.md"><img src="https://img.shields.io/badge/English-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="English"></a> <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Español"></a> <a href="README.de.md"><img src="https://img.shields.io/badge/Deutsch-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Deutsch"></a> <a href="README.it.md"><img src="https://img.shields.io/badge/Italiano-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Italiano"></a> <a href="README.fr.md"><img src="https://img.shields.io/badge/Fran%C3%A7ais-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Français"></a> <a href="README.zh.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="中文"></a> <a href="README.ar.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="العربية"></a> <a href="README.pt.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Português"></a> <a href="README.pl.md"><img src="https://img.shields.io/badge/Polski-00D4FF?style=flat-square&labelColor=0D1117&logoColor=black" alt="Polski"></a> <a href="README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Русский"></a> </p>
 
 <img src="../assets/branding/pl/hero-e49f9027.svg" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
@@ -121,7 +123,7 @@ Niezależnie, udokumentowane, dostarczone. Uczę się, tworząc prawdziwe produk
 
 <img src="../assets/generated/pl/radar-ad4cab2d.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/gravity-n-d4031bb8.svg"><img src="../assets/generated/pl/gravity-c2793b33.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/gravity-n-3e71af3a.svg"><img src="../assets/generated/pl/gravity-e1a42c54.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -451,14 +453,14 @@ Przed kodem i obok niego jest muzyka: moje piosenki, albumy i teledyski, od 2006
 
 <p align="center"><b>Teledyski</b></p>
 
-<table><tr><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=I5BnKNEUgRc"><img src="../assets/arte/video-hermetismo.jpg" alt="Hermetismo (Instrumental)" width="100%"></a><br><b>▶ Hermetismo (Instrumental)</b></td><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=8AjqDcd3RjM"><img src="../assets/arte/video-recopilacion.jpg" alt="Recopilación · Official Music Video (full album)" width="100%"></a><br><b>▶ Recopilación · Official Music Video (full album)</b></td></tr></table>
+<p align="center"><a href="https://www.youtube.com/watch?v=I5BnKNEUgRc"><img src="../assets/generated/card-video-I5BnKNEUgRc.svg" alt="Hermetismo (Instrumental)" width="49%"></a> <a href="https://www.youtube.com/watch?v=8AjqDcd3RjM"><img src="../assets/generated/card-video-8AjqDcd3RjM.svg" alt="Recopilación · Official Music Video (full album)" width="49%"></a></p>
 
 <sub>▶ Kliknij teledysk, aby odtworzyć go na YouTube.</sub>
 
 <p align="center"><b>Albumy</b></p>
 
-<table><tr><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/migrante-2024"><img src="../assets/arte/disco-migrante.jpg" alt="MIGRANTE (2024)" width="100%"></a><br><sub><b>MIGRANTE (2024)</b></sub></td><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/alambrando-2025"><img src="../assets/arte/disco-alambrando.jpg" alt="ALAMBRANDO (2025)" width="100%"></a><br><sub><b>ALAMBRANDO (2025)</b></sub></td></tr></table>
-<table><tr><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/malabares-2026"><img src="../assets/arte/disco-malabares.jpg" alt="MALABARES (2026)" width="100%"></a><br><sub><b>MALABARES (2026)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/les-therians"><img src="../assets/arte/disco-les-therians.jpg" alt="LES THERIANS" width="100%"></a><br><sub><b>LES THERIANS</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/berlin-buskers-2023"><img src="../assets/arte/disco-berlin-buskers.jpg" alt="BERLIN BUSKERS (2023)" width="100%"></a><br><sub><b>BERLIN BUSKERS (2023)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/unos-reggaes-2022"><img src="../assets/arte/disco-unos-reggaes.jpg" alt="UNOS REGGAES (2022)" width="100%"></a><br><sub><b>UNOS REGGAES (2022)</b></sub></td></tr></table>
+<p align="center"><a href="https://maximilianoolmos.bandcamp.com/album/migrante-2024"><img src="../assets/generated/card-disco-migrante.svg" alt="MIGRANTE (2024)" width="49%"></a> <a href="https://maximilianoolmos.bandcamp.com/album/alambrando-2025"><img src="../assets/generated/card-disco-alambrando.svg" alt="ALAMBRANDO (2025)" width="49%"></a></p>
+<p align="center"><a href="https://maximilianoolmos.bandcamp.com/album/malabares-2026"><img src="../assets/generated/card-disco-malabares.svg" alt="MALABARES (2026)" width="24%"></a> <a href="https://maximilianoolmos.bandcamp.com/album/les-therians"><img src="../assets/generated/card-disco-les-therians.svg" alt="LES THERIANS" width="24%"></a> <a href="https://maximilianoolmos.bandcamp.com/album/berlin-buskers-2023"><img src="../assets/generated/card-disco-berlin-buskers.svg" alt="BERLIN BUSKERS (2023)" width="24%"></a> <a href="https://maximilianoolmos.bandcamp.com/album/unos-reggaes-2022"><img src="../assets/generated/card-disco-unos-reggaes.svg" alt="UNOS REGGAES (2022)" width="24%"></a></p>
 
 <p align="center"><a href="https://www.youtube.com/@maximilianoarte"><img src="https://img.shields.io/badge/YouTube-@maximilianoarte-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube"></a> <a href="https://maximilianoolmos.bandcamp.com"><img src="https://img.shields.io/badge/Bandcamp-wszystkie%20albumy-1DA0C3?style=for-the-badge&logo=bandcamp&logoColor=white&labelColor=0D1117" alt="Bandcamp"></a></p>
 
@@ -574,6 +576,8 @@ Otwarty na zdalne możliwości, współpracę programistyczną i ciekawe projekt
 <a href="https://lebenslaufy.com"><img src="https://img.shields.io/badge/LEBENSLAUFY.COM-D32F2F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 
 <img src="../assets/branding/pl/footer.svg" alt="Think. Build. Ship. Evolve." width="100%">
+
+<img src="../assets/generated/frame-bottom.svg" alt="" width="100%">
 
 </div>
 

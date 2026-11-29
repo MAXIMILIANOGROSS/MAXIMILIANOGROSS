@@ -77,6 +77,7 @@ def vinyl_svg():
 
 def build():
     import fx
+    cards(); frames()
     for P in PODS: (ROOT / f"assets/generated/{P['key']}.svg").write_text(fx.glam(podcast_svg(P), P["key"]), encoding="utf-8")
     (ROOT / "assets/generated/vinyl.svg").write_text(fx.glam(vinyl_svg(), "vinyl"), encoding="utf-8")
 
@@ -91,12 +92,79 @@ def podcast_md(T):
     return "\n\n<br>\n\n".join(out)
 
 
+# ---------- Tarjetas animadas para vídeos y discos (fondo vivo detrás de cada imagen) ----------
+def _card(img_path, title, w_img, h_img, W, H, uid, kind):
+    import fx
+    data, _ = b64(img_path, w_img * 2 if kind == "video" else w_img)
+    defs, under, over = fx.layer(W, H, uid)
+    x, y = (W - w_img) // 2, 26
+    ring = ""
+    if kind == "video":
+        cx, cy = x + w_img / 2, y + h_img / 2
+        play = (f'<circle cx="{cx}" cy="{cy}" r="44" fill="none" stroke="#FF0033" stroke-width="3"><animate attributeName="r" values="40;70" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1.8s" repeatCount="indefinite"/></circle>'
+                f'<circle cx="{cx}" cy="{cy}" r="40" fill="#FF0033" opacity=".92" filter="url(#fxg{uid})"><animate attributeName="r" values="38;42;38" dur="1.8s" repeatCount="indefinite"/></circle>'
+                f'<path d="M{cx-12} {cy-18} L{cx-12} {cy+18} L{cx+20} {cy} Z" fill="#fff"/>')
+    else:
+        play = ""
+        ring = (f'<g><rect x="{x-8}" y="{y-8}" width="{w_img+16}" height="{h_img+16}" rx="18" fill="none" stroke="url(#fxr{uid})" stroke-width="5" stroke-dasharray="90 40" filter="url(#fxg{uid})">'
+                f'<animate attributeName="stroke-dashoffset" values="0;-520" dur="5s" repeatCount="indefinite"/></rect></g>')
+    eq = "".join(f'<rect x="{W/2 - 120 + j*15:.0f}" y="{H-34}" width="9" height="14" rx="2" fill="{["#00d4ff","#a855f7","#f472b6","#fbbf24"][j%4]}"><animate attributeName="height" values="4;{10 + (j*7)%14};4" dur="{0.6 + (j%5)*0.15:.2f}s" repeatCount="indefinite"/><animate attributeName="y" values="{H-22};{H-32 - (j*7)%14 + 10};{H-22}" dur="{0.6 + (j%5)*0.15:.2f}s" repeatCount="indefinite"/></rect>' for j in range(17))
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">{defs}'
+           f'<rect width="{W}" height="{H}" rx="18" fill="#050816"/>{under}'
+           f'<clipPath id="ci{uid}"><rect x="{x}" y="{y}" width="{w_img}" height="{h_img}" rx="14"/></clipPath>{ring}'
+           f'<rect x="{x-3}" y="{y-3}" width="{w_img+6}" height="{h_img+6}" rx="16" fill="none" stroke="url(#fxr{uid})" stroke-width="3" filter="url(#fxg{uid})"/>'
+           f'<image x="{x}" y="{y}" width="{w_img}" height="{h_img}" preserveAspectRatio="xMidYMid slice" clip-path="url(#ci{uid})" href="data:image/jpeg;base64,{data}"/>{play}'
+           f'<text x="{W/2}" y="{y+h_img+38}" text-anchor="middle" font-size="{20 if len(title) < 30 else 16}" font-weight="800" fill="url(#fxr{uid})" letter-spacing="1.5" filter="url(#fxg{uid})">{e(title)}</text>'
+           f'{eq}{over}</svg>')
+    return svg
+
+
+def cards():
+    import hashlib
+    out = {}
+    for v, f, t in VIDEOS:
+        k = f"card-video-{v}"; out[k] = _card(A / f, ("▶ " + t.split(" · ")[0]), 560, 315, 640, 430, hashlib.md5(k.encode()).hexdigest()[:6], "video")
+    for slug, f, t in DISCOS:
+        k = f"card-disco-{f}"; out[k] = _card(A / f"disco-{f}.jpg", t, 380, 380, 460, 500, hashlib.md5(k.encode()).hexdigest()[:6], "disco")
+    for k, s in out.items(): (ROOT / f"assets/generated/{k}.svg").write_text(s, encoding="utf-8")
+
+
 def arte_md(T):
-    vids = "".join(f'<td width="50%" align="center"><a href="https://www.youtube.com/watch?v={v}"><img src="assets/arte/{f}" alt="{e(t)}" width="100%"></a><br><b>▶ {e(t)}</b></td>' for v, f, t in VIDEOS)
-    def cell(slug, f, t, w): return f'<td align="center" width="{w}"><a href="{BANDCAMP}/album/{slug}"><img src="assets/arte/disco-{f}.jpg" alt="{t}" width="100%"></a><br><sub><b>{t}</b></sub></td>'
-    top = "".join(cell(*d, "50%") for d in DISCOS[:2]); rest = "".join(cell(*d, "25%") for d in DISCOS[2:])
+    vids = " ".join(f'<a href="https://www.youtube.com/watch?v={v}"><img src="assets/generated/card-video-{v}.svg" alt="{e(t)}" width="49%"></a>' for v, f, t in VIDEOS)
+    top = " ".join(f'<a href="{BANDCAMP}/album/{s}"><img src="assets/generated/card-disco-{f}.svg" alt="{t}" width="49%"></a>' for s, f, t in DISCOS[:2])
+    rest = " ".join(f'<a href="{BANDCAMP}/album/{s}"><img src="assets/generated/card-disco-{f}.svg" alt="{t}" width="24%"></a>' for s, f, t in DISCOS[2:])
     return (f'<img src="assets/generated/vinyl.svg" alt="Maximiliano Olmos — music" width="100%">\n\n{T["art_p"]}\n\n'
-            f'<p align="center"><b>{T["art_vid"]}</b></p>\n\n<table><tr>{vids}</tr></table>\n\n<sub>{T["art_note"]}</sub>\n\n'
-            f'<p align="center"><b>{T["art_disc"]}</b></p>\n\n<table><tr>{top}</tr></table>\n<table><tr>{rest}</tr></table>\n\n'
+            f'<p align="center"><b>{T["art_vid"]}</b></p>\n\n<p align="center">{vids}</p>\n\n<sub>{T["art_note"]}</sub>\n\n'
+            f'<p align="center"><b>{T["art_disc"]}</b></p>\n\n<p align="center">{top}</p>\n<p align="center">{rest}</p>\n\n'
             f'<p align="center"><a href="{CHANNEL}"><img src="https://img.shields.io/badge/YouTube-@maximilianoarte-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube"></a> '
             f'<a href="{BANDCAMP}"><img src="https://img.shields.io/badge/Bandcamp-{T["art_bc"].replace(" ", "%20")}-1DA0C3?style=for-the-badge&logo=bandcamp&logoColor=white&labelColor=0D1117" alt="Bandcamp"></a></p>')
+
+
+# ---------- Marco con serpiente de neón (arriba y abajo del README) ----------
+def frame(bottom=False):
+    W, H = 1200, 54
+    y = 14 if not bottom else H - 14
+    corner = 22
+    if not bottom:
+        path = f"M2 {H} V{y + corner} Q2 {y} {2 + corner} {y} H{W - 2 - corner} Q{W - 2} {y} {W - 2} {y + corner} V{H}"
+        mpath = f"M2 {H} V{y + corner} Q2 {y} {2 + corner} {y} H{W - 2 - corner} Q{W - 2} {y} {W - 2} {y + corner} V{H}"
+    else:
+        path = f"M{W - 2} 0 V{y - corner} Q{W - 2} {y} {W - 2 - corner} {y} H{2 + corner} Q2 {y} 2 {y - corner} V0"
+        mpath = path
+    D = 9.0; n = 22; cols = ["#34d399", "#22d3ee", "#00d4ff", "#a855f7", "#f472b6"]
+    body = "".join(f'<circle r="{max(2.5, 7 - i * 0.22):.1f}" fill="{cols[(i // 5) % 5]}" opacity="{1 - i * 0.03:.2f}" filter="url(#sg)"><animateMotion dur="{D}s" begin="{-i * 0.07:.2f}s" repeatCount="indefinite" path="{mpath}"/></circle>' for i in range(n, 0, -1))
+    head = (f'<g filter="url(#sg)"><animateMotion dur="{D}s" repeatCount="indefinite" rotate="auto" path="{mpath}"/>'
+            f'<ellipse rx="11" ry="8" fill="#34d399"/><circle cx="4" cy="-3.5" r="2" fill="#050816"/><circle cx="4" cy="3.5" r="2" fill="#050816"/>'
+            f'<path d="M10 0 L17 -2 M10 0 L17 2" stroke="#f472b6" stroke-width="1.6"><animate attributeName="opacity" values="1;0;1" dur=".6s" repeatCount="indefinite"/></path></g>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">'
+            f'<defs><filter id="sg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+            f'<linearGradient id="fr" x1="0" x2="1"><stop offset="0" stop-color="#00d4ff"/><stop offset=".33" stop-color="#a855f7"/><stop offset=".66" stop-color="#f472b6"/><stop offset="1" stop-color="#fbbf24"/>'
+            f'<animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/></linearGradient></defs>'
+            f'<path d="{path}" fill="none" stroke="url(#fr)" stroke-width="3" opacity=".85" filter="url(#sg)"/>'
+            f'<path d="{path}" fill="none" stroke="#fff" stroke-width="1" stroke-dasharray="3 14" opacity=".5"><animate attributeName="stroke-dashoffset" values="0;-170" dur="3s" repeatCount="indefinite"/></path>'
+            f'{body}{head}</svg>')
+
+
+def frames():
+    (ROOT / "assets/generated/frame-top.svg").write_text(frame(False), encoding="utf-8")
+    (ROOT / "assets/generated/frame-bottom.svg").write_text(frame(True), encoding="utf-8")

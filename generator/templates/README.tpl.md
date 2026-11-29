@@ -1,6 +1,8 @@
 <!-- GENERATED FILE: edit templates/README.tpl.md, scripts/i18n.py and data/*.json, then run `python3 scripts/build.py`. -->
 <div align="center">
 
+<img src="assets/generated/frame-top.svg" alt="" width="100%">
+
 {{LANGBAR}}
 
 <img src="{{HERO}}" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
@@ -441,6 +443,8 @@ Access granted.
 <a href="https://lebenslaufy.com"><img src="https://img.shields.io/badge/LEBENSLAUFY.COM-D32F2F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 
 <img src="{{BD}}footer.svg" alt="Think. Build. Ship. Evolve." width="100%">
+
+<img src="assets/generated/frame-bottom.svg" alt="" width="100%">
 
 </div>
 
