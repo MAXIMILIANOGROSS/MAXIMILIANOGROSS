@@ -432,16 +432,16 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 
 <br>
 
-- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>JavaScript · 2026-11-29</sub>
-- [`MyBrain`](https://github.com/MAXIMILIANOGROSS/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
+- [`islandcreativestudio`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
 - [`island-crew-downloads`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
 - [`virtual-office`](https://github.com/MAXIMILIANOGROSS/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
-- [`islandcreativestudio`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
-- [`islandcrewsuite`](https://github.com/MAXIMILIANOGROSS/islandcrewsuite) — suite marketing <sub>Python · 2026-11-15</sub>
+- [`MyBrain`](https://github.com/MAXIMILIANOGROSS/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
+- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>Python · 2026-11-29</sub>
+- [`islandcrewsuite`](https://github.com/MAXIMILIANOGROSS/islandcrewsuite) — suite marketing <sub>Python · 2026-11-29</sub>
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Atualizado pela última vez pelo GitHub Actions: 2026-11-29 03:07 UTC</sub>
+<sub>Atualizado pela última vez pelo GitHub Actions: 2026-11-29 04:34 UTC</sub>
 
 </details>
 
@@ -472,11 +472,11 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 - **Virtual Office** `CÓDIGO ABERTO` — Escritório virtual 3D com 43 agentes de IA. Modelo em branco com Next.js + Supabase. · [repo](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `RELEASE` — Suite de marketing para restaurantes que se instala sozinha em Mac / Windows. Downloads publicados como releases. · [repo](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/gravity-n-58c4ea9f.svg"><img src="../assets/generated/pt/gravity-62d9491e.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/gravity-n-43749d98.svg"><img src="../assets/generated/pt/gravity-4fc893ca.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/devlog-n-4584831f.svg"><img src="../assets/generated/pt/devlog-a5612721.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/devlog-n-776448a7.svg"><img src="../assets/generated/pt/devlog-201bc5af.svg" alt="Development log" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-a1ff40e5.svg"><img src="../assets/generated/pt/telemetry-c9f71a17.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-ba384ac4.svg"><img src="../assets/generated/pt/telemetry-cf9ef322.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 Além do software</b></summary>

@@ -432,16 +432,16 @@ flowchart LR
 
 <br>
 
-- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>JavaScript · 2026-11-29</sub>
-- [`MyBrain`](https://github.com/MAXIMILIANOGROSS/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
+- [`islandcreativestudio`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
 - [`island-crew-downloads`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
 - [`virtual-office`](https://github.com/MAXIMILIANOGROSS/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
-- [`islandcreativestudio`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
-- [`islandcrewsuite`](https://github.com/MAXIMILIANOGROSS/islandcrewsuite) — suite marketing <sub>Python · 2026-11-15</sub>
+- [`MyBrain`](https://github.com/MAXIMILIANOGROSS/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
+- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>Python · 2026-11-29</sub>
+- [`islandcrewsuite`](https://github.com/MAXIMILIANOGROSS/islandcrewsuite) — suite marketing <sub>Python · 2026-11-29</sub>
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Последнее обновление через GitHub Actions: 2026-11-29 03:07 UTC</sub>
+<sub>Последнее обновление через GitHub Actions: 2026-11-29 04:34 UTC</sub>
 
 </details>
 
@@ -472,11 +472,11 @@ flowchart LR
 - **Virtual Office** `OPEN SOURCE` — 3D-офис с 43 ИИ-агентами. Пустой шаблон на Next.js + Supabase. · [репо](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `РЕЛИЗ` — Самоустанавливающийся маркетинговый пакет для ресторанов на Mac / Windows. Загрузки в releases. · [репо](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/gravity-n-9ab3b7ae.svg"><img src="../assets/generated/ru/gravity-95511cbb.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/gravity-n-84adba89.svg"><img src="../assets/generated/ru/gravity-0f0c654e.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/devlog-n-fd952cfd.svg"><img src="../assets/generated/ru/devlog-18df0361.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/devlog-n-78e04f7d.svg"><img src="../assets/generated/ru/devlog-b521c77d.svg" alt="Development log" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-88410a4b.svg"><img src="../assets/generated/ru/telemetry-c642b692.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-bb89670d.svg"><img src="../assets/generated/ru/telemetry-bbe7d9f9.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 Не только код</b></summary>
