@@ -121,6 +121,8 @@
 
 <img src="../assets/generated/ru/radar-9e06a729.svg" alt="Project radar" width="100%">
 
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/gravity-n-84adba89.svg"><img src="../assets/generated/ru/gravity-0f0c654e.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+
 </div>
 
 <img src="../assets/generated/pulse.svg" alt="" width="100%">
@@ -183,6 +185,8 @@
 <div align="center">
 
 <img src="../assets/generated/ru/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/devlog-n-78e04f7d.svg"><img src="../assets/generated/ru/devlog-b521c77d.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -425,6 +429,8 @@ flowchart LR
 
 <img src="../assets/generated/ru/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-bb89670d.svg"><img src="../assets/generated/ru/telemetry-27872587.svg" alt="Development telemetry" width="100%"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
 </div>
@@ -443,7 +449,7 @@ flowchart LR
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Последнее обновление через GitHub Actions: 2026-11-29 04:40 UTC</sub>
+<sub>Последнее обновление через GitHub Actions: 2026-11-29 04:39 UTC</sub>
 
 </details>
 
@@ -473,12 +479,6 @@ flowchart LR
 - **MyBrain** `OPEN SOURCE · MIT` — Второе я: наблюдает реальные данные, предлагает одно действие в день, ждёт одобрения и учится. · [репо](https://github.com/MAXIMILIANOGROSS/MyBrain)
 - **Virtual Office** `OPEN SOURCE` — 3D-офис с 43 ИИ-агентами. Пустой шаблон на Next.js + Supabase. · [репо](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `РЕЛИЗ` — Самоустанавливающийся маркетинговый пакет для ресторанов на Mac / Windows. Загрузки в releases. · [репо](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
-
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/gravity-n-84adba89.svg"><img src="../assets/generated/ru/gravity-0f0c654e.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
-
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/devlog-n-78e04f7d.svg"><img src="../assets/generated/ru/devlog-b521c77d.svg" alt="Development log" width="100%"></picture>
-
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-bb89670d.svg"><img src="../assets/generated/ru/telemetry-0383999d.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 Не только код</b></summary>

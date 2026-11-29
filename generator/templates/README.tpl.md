@@ -100,6 +100,8 @@
 
 <img src="{{RADAR}}" alt="Project radar" width="100%">
 
+<picture><source media="(max-width: 700px)" srcset="{{GRAV_N}}"><img src="{{GRAV}}" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+
 </div>
 
 <img src="assets/generated/pulse.svg" alt="" width="100%">
@@ -156,6 +158,8 @@
 <div align="center">
 
 <img src="{{GD}}pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
+
+<picture><source media="(max-width: 700px)" srcset="{{DEVLOG_N}}"><img src="{{DEVLOG}}" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -336,6 +340,8 @@ flowchart LR
 
 <img src="{{GD}}stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
+<picture><source media="(max-width: 700px)" srcset="{{TELE_N}}"><img src="{{TELE}}" alt="Development telemetry" width="100%"></picture>
+
 {{SNAKE}}
 
 </div>
@@ -369,12 +375,6 @@ flowchart LR
 
 {{t.lab_hdr}}
 {{LAB}}
-
-<picture><source media="(max-width: 700px)" srcset="{{GRAV_N}}"><img src="{{GRAV}}" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
-
-<picture><source media="(max-width: 700px)" srcset="{{DEVLOG_N}}"><img src="{{DEVLOG}}" alt="Development log" width="100%"></picture>
-
-<picture><source media="(max-width: 700px)" srcset="{{TELE_N}}"><img src="{{TELE}}" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>{{t.beyond_sum}}</b></summary>

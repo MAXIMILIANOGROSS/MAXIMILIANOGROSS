@@ -121,6 +121,8 @@
 
 <img src="../assets/generated/zh/radar-3f787105.svg" alt="Project radar" width="100%">
 
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/gravity-n-93359f59.svg"><img src="../assets/generated/zh/gravity-ba9eea2b.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+
 </div>
 
 <img src="../assets/generated/pulse.svg" alt="" width="100%">
@@ -183,6 +185,8 @@
 <div align="center">
 
 <img src="../assets/generated/zh/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/devlog-n-33c107e2.svg"><img src="../assets/generated/zh/devlog-ed7fad89.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -425,6 +429,8 @@ flowchart LR
 
 <img src="../assets/generated/zh/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/telemetry-n-9cf8f8a1.svg"><img src="../assets/generated/zh/telemetry-bb9e4673.svg" alt="Development telemetry" width="100%"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
 </div>
@@ -443,7 +449,7 @@ flowchart LR
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>GitHub Actions 最近更新： 2026-11-29 04:40 UTC</sub>
+<sub>GitHub Actions 最近更新： 2026-11-29 04:39 UTC</sub>
 
 </details>
 
@@ -473,12 +479,6 @@ flowchart LR
 - **MyBrain** `开源 · MIT` — 第二个自己：观察真实数据，每天提出一项行动，等待批准并持续学习。 · [仓库](https://github.com/MAXIMILIANOGROSS/MyBrain)
 - **Virtual Office** `开源` — 拥有 43 个 AI 智能体的 3D 虚拟办公室。基于 Next.js + Supabase 的空白模板。 · [仓库](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `发行版` — 面向餐厅的 Mac / Windows 自安装营销套件。下载以 release 形式发布。 · [仓库](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
-
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/gravity-n-93359f59.svg"><img src="../assets/generated/zh/gravity-ba9eea2b.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
-
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/devlog-n-33c107e2.svg"><img src="../assets/generated/zh/devlog-ed7fad89.svg" alt="Development log" width="100%"></picture>
-
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/telemetry-n-9cf8f8a1.svg"><img src="../assets/generated/zh/telemetry-480bc8db.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 软件之外</b></summary>

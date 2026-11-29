@@ -121,6 +121,8 @@ Independent, documented, shipped. I learn by creating real products.
 
 <img src="assets/generated/radar-69a21ee6.svg" alt="Project radar" width="100%">
 
+<picture><source media="(max-width: 700px)" srcset="assets/generated/gravity-n-d6880d23.svg"><img src="assets/generated/gravity-58a03aa0.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+
 </div>
 
 <img src="assets/generated/pulse.svg" alt="" width="100%">
@@ -183,6 +185,8 @@ Independent, documented, shipped. I learn by creating real products.
 <div align="center">
 
 <img src="assets/generated/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
+
+<picture><source media="(max-width: 700px)" srcset="assets/generated/devlog-n-dc604db6.svg"><img src="assets/generated/devlog-30206035.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -425,6 +429,8 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 
 <img src="assets/generated/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
+<picture><source media="(max-width: 700px)" srcset="assets/generated/telemetry-n-ded724bb.svg"><img src="assets/generated/telemetry-78b0e396.svg" alt="Development telemetry" width="100%"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg"><img alt="Contribution snake" src="assets/generated/snake.svg" width="100%"></picture>
 
 </div>
@@ -443,7 +449,7 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Last refreshed by GitHub Actions: 2026-11-29 04:40 UTC</sub>
+<sub>Last refreshed by GitHub Actions: 2026-11-29 04:39 UTC</sub>
 
 </details>
 
@@ -473,12 +479,6 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 - **MyBrain** `OPEN SOURCE · MIT` — A second self: observes real data, proposes one action a day, waits for approval, learns. · [repo](https://github.com/MAXIMILIANOGROSS/MyBrain)
 - **Virtual Office** `OPEN SOURCE` — 3D virtual office with 43 AI agents. Blank template on Next.js + Supabase. · [repo](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `RELEASE` — Self-installing Mac / Windows marketing suite for restaurants. Downloads published as releases. · [repo](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
-
-<picture><source media="(max-width: 700px)" srcset="assets/generated/gravity-n-d6880d23.svg"><img src="assets/generated/gravity-58a03aa0.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
-
-<picture><source media="(max-width: 700px)" srcset="assets/generated/devlog-n-dc604db6.svg"><img src="assets/generated/devlog-30206035.svg" alt="Development log" width="100%"></picture>
-
-<picture><source media="(max-width: 700px)" srcset="assets/generated/telemetry-n-ded724bb.svg"><img src="assets/generated/telemetry-d08fda64.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 Beyond software</b></summary>

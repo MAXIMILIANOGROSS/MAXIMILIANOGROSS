@@ -121,6 +121,8 @@ Independente, documentado, entregue. Aprendo criando produtos reais.
 
 <img src="../assets/generated/pt/radar-12195b23.svg" alt="Project radar" width="100%">
 
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/gravity-n-43749d98.svg"><img src="../assets/generated/pt/gravity-4fc893ca.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+
 </div>
 
 <img src="../assets/generated/pulse.svg" alt="" width="100%">
@@ -183,6 +185,8 @@ Independente, documentado, entregue. Aprendo criando produtos reais.
 <div align="center">
 
 <img src="../assets/generated/pt/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/devlog-n-776448a7.svg"><img src="../assets/generated/pt/devlog-201bc5af.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -425,6 +429,8 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 
 <img src="../assets/generated/pt/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-ba384ac4.svg"><img src="../assets/generated/pt/telemetry-5b6ce8a8.svg" alt="Development telemetry" width="100%"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
 </div>
@@ -443,7 +449,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Atualizado pela última vez pelo GitHub Actions: 2026-11-29 04:40 UTC</sub>
+<sub>Atualizado pela última vez pelo GitHub Actions: 2026-11-29 04:39 UTC</sub>
 
 </details>
 
@@ -473,12 +479,6 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 - **MyBrain** `CÓDIGO ABERTO · MIT` — Um segundo eu: observa dados reais, propõe uma ação por dia, espera aprovação e aprende. · [repo](https://github.com/MAXIMILIANOGROSS/MyBrain)
 - **Virtual Office** `CÓDIGO ABERTO` — Escritório virtual 3D com 43 agentes de IA. Modelo em branco com Next.js + Supabase. · [repo](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `RELEASE` — Suite de marketing para restaurantes que se instala sozinha em Mac / Windows. Downloads publicados como releases. · [repo](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
-
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/gravity-n-43749d98.svg"><img src="../assets/generated/pt/gravity-4fc893ca.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
-
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/devlog-n-776448a7.svg"><img src="../assets/generated/pt/devlog-201bc5af.svg" alt="Development log" width="100%"></picture>
-
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-ba384ac4.svg"><img src="../assets/generated/pt/telemetry-5bc77a66.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 Além do software</b></summary>
