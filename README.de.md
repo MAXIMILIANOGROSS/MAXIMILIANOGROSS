@@ -302,6 +302,48 @@ Die ZfP ist seit 2007 mein Handwerk: Schweißnähte, Flugzeugtriebwerke und Rake
 
 </details>
 
+<a id="recommendations"></a>
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>⭐ Empfehlungen · was ehemalige Kollegen sagen</b></summary>
+
+<br>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="assets/generated/recommendations.svg" alt="LinkedIn recommendations carousel" width="100%"></a>
+
+</div>
+
+Vierzehn LinkedIn-Empfehlungen von Vorgesetzten, Teamkollegen und Kunden aus meiner Arbeit in ZfP, Luft- und Raumfahrt und QA/QC — in Argentinien, Spanien und der Schweiz, auf Spanisch, Englisch, Deutsch und Chinesisch.
+
+<details>
+<summary><b>Alle 14 Empfehlungen ansehen</b></summary>
+
+<br>
+
+<table>
+<tr><td><img src="assets/recommendations/rec-01.jpg" alt="LinkedIn recommendation 1" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-02.jpg" alt="LinkedIn recommendation 2" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-03.jpg" alt="LinkedIn recommendation 3" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-04.jpg" alt="LinkedIn recommendation 4" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-05.jpg" alt="LinkedIn recommendation 5" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-06.jpg" alt="LinkedIn recommendation 6" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-07.jpg" alt="LinkedIn recommendation 7" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-08.jpg" alt="LinkedIn recommendation 8" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-09.jpg" alt="LinkedIn recommendation 9" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-10.jpg" alt="LinkedIn recommendation 10" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-11.jpg" alt="LinkedIn recommendation 11" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+</table>
+
+</details>
+
+</details>
+
 <a id="metrics"></a>
 <img src="assets/sections/de/metrics.svg" alt="07 Verified metrics" width="100%">
 

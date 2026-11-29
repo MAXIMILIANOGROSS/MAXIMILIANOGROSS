@@ -270,6 +270,33 @@ flowchart LR
 
 </details>
 
+<a id="recommendations"></a>
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>{{t.recs_sum}}</b></summary>
+
+<br>
+
+<div align="center">
+
+<a href="{{LINKEDIN}}"><img src="assets/generated/recommendations.svg" alt="LinkedIn recommendations carousel" width="100%"></a>
+
+</div>
+
+{{t.recs_p}}
+
+<details>
+<summary><b>{{t.recs_all}}</b></summary>
+
+<br>
+
+{{RECS_ALL}}
+
+</details>
+
+</details>
+
 <a id="metrics"></a>
 <img src="assets/sections/{{SD}}metrics.svg" alt="07 Verified metrics" width="100%">
 
