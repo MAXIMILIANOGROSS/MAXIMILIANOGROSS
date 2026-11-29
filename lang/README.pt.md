@@ -489,7 +489,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 
 <img src="../assets/generated/pt/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-75042966.svg"><img src="../assets/generated/pt/telemetry-e20b4833.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-75042966.svg"><img src="../assets/generated/pt/telemetry-2757282b.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -512,7 +512,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 - [`carbon-is-android`](https://github.com/maximiliano-olmos-developer/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Atualizado pela última vez pelo GitHub Actions: 2026-11-29 21:16 UTC</sub>
+<sub>Atualizado pela última vez pelo GitHub Actions: 2026-11-29 21:17 UTC</sub>
 
 </details>
 
