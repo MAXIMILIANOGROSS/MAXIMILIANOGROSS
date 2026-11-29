@@ -7,7 +7,7 @@
 
 <img src="../assets/branding/it/hero-dba4ca4a.svg" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
 
-<a href="https://github.com/MAXIMILIANOGROSS"><img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=%F0%9F%91%81%20PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views" height="42"></a>
+<a href="https://github.com/maximiliano-olmos-developer"><img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=%F0%9F%91%81%20PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views" height="42"></a>
 
 <a href="#about"><img src="../assets/generated/it/nav-about-220c6679.svg" alt="CHI SONO" height="44"></a>&nbsp;<a href="#products"><img src="../assets/generated/it/nav-products-7b66631e.svg" alt="PRODOTTI" height="44"></a>&nbsp;<a href="#radar"><img src="../assets/generated/it/nav-radar-f5d9c80f.svg" alt="RADAR" height="44"></a>&nbsp;<a href="#building"><img src="../assets/generated/it/nav-building-9268759f.svg" alt="IN COSTRUZIONE" height="44"></a>&nbsp;<a href="#career"><img src="../assets/generated/it/nav-career-02f93ff8.svg" alt="CARRIERA" height="44"></a>&nbsp;<a href="#metrics"><img src="../assets/generated/it/nav-metrics-e4c7ef94.svg" alt="METRICHE" height="44"></a>&nbsp;<a href="#connect"><img src="../assets/generated/it/nav-connect-8228dfe0.svg" alt="CONTATTI" height="44"></a>
 
@@ -40,7 +40,7 @@ App · software desktop · piattaforme web · IA e automazione — dal concept a
 <a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/16-LinkedIn%20recommendations-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn recommendations"></a>
 <a href="https://apps.apple.com/de/developer/maximiliano-olmos-sanchez/id6777932448"><img src="https://img.shields.io/badge/5-apps%20on%20the%20App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117" alt="App Store"></a>
 <a href="#podcast"><img src="https://img.shields.io/badge/2-podcasts-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="Podcasts"></a>
-<a href="https://github.com/MAXIMILIANOGROSS?tab=followers"><img src="https://img.shields.io/github/followers/MAXIMILIANOGROSS?label=FOLLOW&style=for-the-badge&logo=github&color=a855f7&labelColor=0D1117" alt="Followers"></a>
+<a href="https://github.com/maximiliano-olmos-developer?tab=followers"><img src="https://img.shields.io/github/followers/maximiliano-olmos-developer?label=FOLLOW&style=for-the-badge&logo=github&color=a855f7&labelColor=0D1117" alt="Followers"></a>
 
 </div>
 
@@ -500,15 +500,15 @@ Prima e accanto al codice c'è la musica: le mie canzoni, i miei album e i miei 
 
 <br>
 
-- [`island-crew-downloads`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
-- [`virtual-office`](https://github.com/MAXIMILIANOGROSS/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
-- [`MyBrain`](https://github.com/MAXIMILIANOGROSS/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
-- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>Python · [`v1.2.2`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/releases/tag/v1.2.2) · 2026-11-29</sub>
-- [`islandcrewsuite`](https://github.com/MAXIMILIANOGROSS/islandcrewsuite) — suite marketing <sub>Python · 2026-11-29</sub>
-- [`islandcreativestudio`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
-- [`cabrasbeat`](https://github.com/MAXIMILIANOGROSS/cabrasbeat) — creador de musica <sub>Python · 2026-11-29</sub>
-- [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
-- [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
+- [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
+- [`virtual-office`](https://github.com/maximiliano-olmos-developer/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
+- [`MyBrain`](https://github.com/maximiliano-olmos-developer/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
+- [`meeting-booker-repo`](https://github.com/maximiliano-olmos-developer/meeting-booker-repo) <sub>Python · [`v1.2.2`](https://github.com/maximiliano-olmos-developer/meeting-booker-repo/releases/tag/v1.2.2) · 2026-11-29</sub>
+- [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — suite marketing <sub>Python · 2026-11-29</sub>
+- [`islandcreativestudio`](https://github.com/maximiliano-olmos-developer/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/maximiliano-olmos-developer/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
+- [`cabrasbeat`](https://github.com/maximiliano-olmos-developer/cabrasbeat) — creador de musica <sub>Python · 2026-11-29</sub>
+- [`carbon-is-android`](https://github.com/maximiliano-olmos-developer/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
+- [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) <sub>— · 2026-09-21</sub>
 
 <sub>Ultimo aggiornamento da GitHub Actions: 2026-11-29 16:41 UTC</sub>
 
@@ -522,10 +522,10 @@ Prima e accanto al codice c'è la musica: le mie canzoni, i miei album e i miei 
 <sub>Ogni repository ha un banner animato, un README tecnologico e pagine in 7 lingue.</sub>
 
 <table>
-<tr><td width="50%" valign="top"><img src="../assets/repos/islandcreativestudio.svg" alt="islandcreativestudio" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio"><b>islandcreativestudio →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/island-crew-ai-office.svg" alt="island-crew-ai-office" width="100%"><br><b>island-crew-ai-office</b> · <sub>codice privato</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="../assets/repos/virtual-office.svg" alt="virtual-office" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/virtual-office"><b>virtual-office →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/cabrasbeat.svg" alt="cabrasbeat" width="100%"><br><b>cabrasbeat</b> · <sub>codice privato</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="../assets/repos/island-crew-downloads.svg" alt="island-crew-downloads" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads"><b>island-crew-downloads →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/mybrain.svg" alt="MyBrain" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/MyBrain"><b>MyBrain →</b></a></td></tr>
-<tr><td width="50%" valign="top"><img src="../assets/repos/meeting-booker-repo.svg" alt="meeting-booker-repo" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/meeting-booker-repo"><b>meeting-booker-repo →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/island-crew-web.svg" alt="island-crew-web" width="100%"><br><b>island-crew-web</b> · <sub>codice privato</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/islandcreativestudio.svg" alt="islandcreativestudio" width="100%"><br><a href="https://github.com/maximiliano-olmos-developer/islandcreativestudio"><b>islandcreativestudio →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/island-crew-ai-office.svg" alt="island-crew-ai-office" width="100%"><br><b>island-crew-ai-office</b> · <sub>codice privato</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/virtual-office.svg" alt="virtual-office" width="100%"><br><a href="https://github.com/maximiliano-olmos-developer/virtual-office"><b>virtual-office →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/cabrasbeat.svg" alt="cabrasbeat" width="100%"><br><b>cabrasbeat</b> · <sub>codice privato</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/island-crew-downloads.svg" alt="island-crew-downloads" width="100%"><br><a href="https://github.com/maximiliano-olmos-developer/island-crew-downloads"><b>island-crew-downloads →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/mybrain.svg" alt="MyBrain" width="100%"><br><a href="https://github.com/maximiliano-olmos-developer/MyBrain"><b>MyBrain →</b></a></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/meeting-booker-repo.svg" alt="meeting-booker-repo" width="100%"><br><a href="https://github.com/maximiliano-olmos-developer/meeting-booker-repo"><b>meeting-booker-repo →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/island-crew-web.svg" alt="island-crew-web" width="100%"><br><b>island-crew-web</b> · <sub>codice privato</sub></td></tr>
 </table>
 
 </div>
@@ -537,9 +537,9 @@ Prima e accanto al codice c'è la musica: le mie canzoni, i miei album e i miei 
 
 
 - **ENODEUS** `SUITE SaaS` — Suite SaaS per aziende: digitalizza processi e ispezioni di qualità per 15 settori industriali. · [sito](https://enodeus.ch)
-- **MyBrain** `OPEN SOURCE · MIT` — Un secondo io: osserva dati reali, propone un'azione al giorno, attende l'approvazione, impara. · [repo](https://github.com/MAXIMILIANOGROSS/MyBrain)
-- **Virtual Office** `OPEN SOURCE` — Ufficio virtuale 3D con 43 agenti IA. Modello vuoto su Next.js + Supabase. · [repo](https://github.com/MAXIMILIANOGROSS/virtual-office)
-- **Island Crew Suite** `RELEASE` — Suite di marketing autoinstallante per Mac / Windows per ristoranti. Download pubblicati come release. · [repo](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
+- **MyBrain** `OPEN SOURCE · MIT` — Un secondo io: osserva dati reali, propone un'azione al giorno, attende l'approvazione, impara. · [repo](https://github.com/maximiliano-olmos-developer/MyBrain)
+- **Virtual Office** `OPEN SOURCE` — Ufficio virtuale 3D con 43 agenti IA. Modello vuoto su Next.js + Supabase. · [repo](https://github.com/maximiliano-olmos-developer/virtual-office)
+- **Island Crew Suite** `RELEASE` — Suite di marketing autoinstallante per Mac / Windows per ristoranti. Download pubblicati come release. · [repo](https://github.com/maximiliano-olmos-developer/island-crew-downloads)
 
 <details>
 <summary><b>🎧 Oltre il software</b></summary>
@@ -584,7 +584,7 @@ Access granted.
 Aperto a opportunità da remoto, collaborazioni software e progetti interessanti — Grecia / UE.
 
 <a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://github.com/MAXIMILIANOGROSS"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/maximiliano-olmos-developer"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://enodeus.ch"><img src="https://img.shields.io/badge/ENODEUS-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=black"></a>
 <a href="https://islandcrew.es"><img src="https://img.shields.io/badge/ISLANDCREW.ES-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00D4FF"></a>
 <a href="https://www.youtube.com/@IslandCrewYT"><img src="https://img.shields.io/badge/YOUTUBE-@IslandCrewYT-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>

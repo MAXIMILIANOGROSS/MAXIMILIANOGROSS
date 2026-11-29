@@ -7,7 +7,7 @@
 
 <img src="{{HERO}}" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
 
-<a href="https://github.com/MAXIMILIANOGROSS"><img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=%F0%9F%91%81%20PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views" height="42"></a>
+<a href="https://github.com/maximiliano-olmos-developer"><img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=%F0%9F%91%81%20PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views" height="42"></a>
 
 {{NAV}}
 
@@ -40,7 +40,7 @@
 <a href="{{LINKEDIN}}"><img src="https://img.shields.io/badge/{{NRECS}}-LinkedIn%20recommendations-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn recommendations"></a>
 <a href="https://apps.apple.com/de/developer/maximiliano-olmos-sanchez/id6777932448"><img src="https://img.shields.io/badge/{{NAPPS}}-apps%20on%20the%20App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117" alt="App Store"></a>
 <a href="#podcast"><img src="https://img.shields.io/badge/2-podcasts-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="Podcasts"></a>
-<a href="https://github.com/MAXIMILIANOGROSS?tab=followers"><img src="https://img.shields.io/github/followers/MAXIMILIANOGROSS?label=FOLLOW&style=for-the-badge&logo=github&color=a855f7&labelColor=0D1117" alt="Followers"></a>
+<a href="https://github.com/maximiliano-olmos-developer?tab=followers"><img src="https://img.shields.io/github/followers/maximiliano-olmos-developer?label=FOLLOW&style=for-the-badge&logo=github&color=a855f7&labelColor=0D1117" alt="Followers"></a>
 
 </div>
 
