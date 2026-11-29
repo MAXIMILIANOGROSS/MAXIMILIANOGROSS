@@ -684,8 +684,11 @@ def prune_assets():
 for _k, _v in _EX.items():
     GT[_k] = _v["B_GT"]; GL[_k] = _v["B_GL"]; DL[_k] = _v["B_DL"]; WH[_k] = _v["B_WH"]; TL[_k] = _v["B_TL"]
 
-REPO_STUDIO = [("islandcreativestudio", True), ("island-crew-ai-office", False), ("virtual-office", True), ("cabrasbeat", False),
-               ("island-crew-downloads", True), ("MyBrain", True), ("meeting-booker-repo", True), ("island-crew-web", False)]
+REPO_STUDIO = [("MyBrain", True), ("maximiliano-olmos-developer", True), ("swift-inspection-kit", True), ("islandcreativestudio", True), ("islandcrewsuite", True),
+               ("island-crew-ai-office", True), ("cabrasbeat", True), ("virtual-office", True), ("meeting-booker-repo", True), ("island-crew-downloads", True),
+               ("carbonuxis-ios", True), ("carbon-is-android", True), ("island-crew-legal", True),
+               ("island-crew-web", False), ("islandcrew", False), ("enodeus-ios", False), ("enodeus-website", False), ("enodeus-backend", False), ("enodeus-api", False),
+               ("-enodeus-v2", False), ("carbonuxis-android-", False), ("aguita", False), ("lebenslaufy", False), ("hydrata", False)]
 def studio_grid(T):
     cells = []
     for name, public in REPO_STUDIO:
