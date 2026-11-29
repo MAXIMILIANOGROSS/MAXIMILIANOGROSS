@@ -344,6 +344,78 @@ Czternaście rekomendacji na LinkedIn od przełożonych, członków zespołu i k
 
 </details>
 
+<a id="podcast"></a>
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>🎙️ Podcast · Calidad sin Fronteras</b></summary>
+
+<br>
+
+<div align="center">
+
+<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"><img src="assets/generated/podcast.svg" alt="Calidad sin Fronteras" width="100%"></a>
+
+Mój podcast na YouTube (po hiszpańsku) o prawdziwym przemyśle, inspekcji, kontroli jakości i technicznym rynku pracy w Europie: jak technik staje się kandydatem, którego chce się zatrudnić.
+
+<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"><img src="https://img.shields.io/badge/YouTube-Obejrzyj%20podcast-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube"></a>
+
+<details>
+<summary><b>Wszystkie odcinki</b></summary>
+
+| # | Odcinek |
+|---|---|
+| 00 | [Bienvenidos al podcast](https://www.youtube.com/watch?v=LqQU8lL9cVo&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 01 | [El sistema no perdona](https://www.youtube.com/watch?v=tbm2Au2-phM&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 02 | [El filtro invisible](https://www.youtube.com/watch?v=LBs03kVhX3E&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 03 | [Ser bueno no es suficiente](https://www.youtube.com/watch?v=bqtiGF-wUbY&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 04 | [El problema no es la experiencia, es la traducción](https://www.youtube.com/watch?v=DbxV1kdkcX8&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 05 | [El punto donde todo se decide](https://www.youtube.com/watch?v=8Ud7pJu8JDE&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 06 | [La realidad actual y quién soy dentro del sistema](https://www.youtube.com/watch?v=jfjj6CJAAYI&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 07 | [Europa no está cerrada. Está esperando bien posicionado.](https://www.youtube.com/watch?v=A-QR1WckAmU&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 08 | [Salir de América no es un sueño. Es una estrategia de vida](https://www.youtube.com/watch?v=Y5U0opL1qpg&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 09 | [El error que te elimina antes de empezar](https://www.youtube.com/watch?v=MEayM_h2Mgc&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 10 | [LinkedIn no es una red social, es un filtro](https://www.youtube.com/watch?v=VKhVHCa9CLw&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 11 | [Cómo piensa realmente un recruiter en Europa](https://www.youtube.com/watch?v=1dXsgEwB6Tk&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 12 | [El sistema completo: de técnico a perfil contratable en Europa](https://www.youtube.com/watch?v=qfnIHvXez5w&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+
+</details>
+
+</div>
+
+</details>
+
+<a id="art"></a>
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>🎸 Strona artystyczna · muzyka</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="assets/generated/vinyl.svg" alt="Maximiliano Olmos — music" width="100%">
+
+Przed kodem i obok niego jest muzyka: moje piosenki, albumy i teledyski, od 2006 roku do dziś.
+
+<p align="center"><b>Teledyski</b></p>
+
+<table><tr><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=I5BnKNEUgRc"><img src="assets/arte/video-hermetismo.jpg" alt="Hermetismo (Instrumental)" width="100%"></a><br><b>▶ Hermetismo (Instrumental)</b></td><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=8AjqDcd3RjM"><img src="assets/arte/video-recopilacion.jpg" alt="Recopilación · Official Music Video (full album)" width="100%"></a><br><b>▶ Recopilación · Official Music Video (full album)</b></td></tr></table>
+
+<sub>▶ Kliknij teledysk, aby odtworzyć go na YouTube.</sub>
+
+<p align="center"><b>Albumy</b></p>
+
+<table><tr><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/migrante-2024"><img src="assets/arte/disco-migrante.jpg" alt="MIGRANTE (2024)" width="100%"></a><br><sub><b>MIGRANTE (2024)</b></sub></td><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/alambrando-2025"><img src="assets/arte/disco-alambrando.jpg" alt="ALAMBRANDO (2025)" width="100%"></a><br><sub><b>ALAMBRANDO (2025)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/malabares-2026"><img src="assets/arte/disco-malabares.jpg" alt="MALABARES (2026)" width="100%"></a><br><sub><b>MALABARES (2026)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/les-therians"><img src="assets/arte/disco-les-therians.jpg" alt="LES THERIANS" width="100%"></a><br><sub><b>LES THERIANS</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/berlin-buskers-2023"><img src="assets/arte/disco-berlin-buskers.jpg" alt="BERLIN BUSKERS (2023)" width="100%"></a><br><sub><b>BERLIN BUSKERS (2023)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/unos-reggaes-2022"><img src="assets/arte/disco-unos-reggaes.jpg" alt="UNOS REGGAES (2022)" width="100%"></a><br><sub><b>UNOS REGGAES (2022)</b></sub></td></tr></table>
+
+<p align="center"><a href="https://www.youtube.com/@maximilianoarte"><img src="https://img.shields.io/badge/YouTube-@maximilianoarte-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube"></a> <a href="https://maximilianoolmos.bandcamp.com"><img src="https://img.shields.io/badge/Bandcamp-wszystkie%20albumy-1DA0C3?style=for-the-badge&logo=bandcamp&logoColor=white&labelColor=0D1117" alt="Bandcamp"></a></p>
+
+</div>
+
+</details>
+
 <a id="metrics"></a>
 <img src="assets/sections/pl/metrics.svg" alt="07 Verified metrics" width="100%">
 

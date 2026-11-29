@@ -14,7 +14,7 @@ for f in ROOT.glob("assets/**/*.svg"):
 for f in ROOT.glob("data/*.json"):
     try: json.loads(f.read_text(encoding="utf-8"))
     except Exception as e: errs.append(f"bad json {f.name}: {e}")
-if re.search(r"TODO|lorem|placeholder|\{\{", readme, re.I): errs.append("placeholder text in README")
+if re.search(r"\bTODO\b", readme) or re.search(r"lorem ipsum|\bplaceholder\b|\{\{", readme, re.I): errs.append("placeholder text in README")
 if "<script" in readme.lower() or "<iframe" in readme.lower(): errs.append("script/iframe in README")
 public = {r["name"] for r in json.loads((ROOT / "data/repos.json").read_text())["public_repos"]} if (ROOT / "data/repos.json").exists() else None
 owner = json.loads((ROOT / "data/projects.json").read_text())["owner"]

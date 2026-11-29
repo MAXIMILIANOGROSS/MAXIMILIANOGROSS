@@ -297,6 +297,38 @@ flowchart LR
 
 </details>
 
+<a id="podcast"></a>
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>{{t.pod_sum}}</b></summary>
+
+<br>
+
+<div align="center">
+
+{{PODCAST}}
+
+</div>
+
+</details>
+
+<a id="art"></a>
+<img src="assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>{{t.art_sum}}</b></summary>
+
+<br>
+
+<div align="center">
+
+{{ARTE}}
+
+</div>
+
+</details>
+
 <a id="metrics"></a>
 <img src="assets/sections/{{SD}}metrics.svg" alt="07 Verified metrics" width="100%">
 

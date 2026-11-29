@@ -6,7 +6,7 @@ from xml.sax.saxutils import escape as esc
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 import sys; sys.path.insert(0, str(ROOT / "scripts")); import anim, i18n, i18n_art
 from i18n_extra import E as _EX
-import i18n_recs, recs
+import i18n_recs, recs, arte
 P = json.loads((ROOT / "data/projects.json").read_text())
 try: R = json.loads((ROOT / "data/repos.json").read_text())
 except FileNotFoundError: R = {"generated": "", "public_repos": [], "languages": {}}
@@ -714,7 +714,7 @@ def main():
     snake = ""
     if (ROOT / "assets/generated/snake.svg").exists() and (ROOT / "assets/generated/snake-dark.svg").exists():
         snake = '<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg"><img alt="Contribution snake" src="assets/generated/snake.svg" width="100%"></picture>'
-    recs.build()
+    recs.build(); arte.build()
     for _l, _v in i18n_recs.R.items():
         if _l in i18n.T: i18n.T[_l].update(_v)
     tpl0 = (ROOT / "templates/README.tpl.md").read_text(encoding="utf-8")
@@ -742,7 +742,7 @@ def main():
         rtl = lg == "ar"
         out = tpl0
         for k, v in {"{{LANGBAR}}": " ".join(bar), "{{NAV}}": nav, "{{DIR_OPEN}}": '<div dir="rtl">' if rtl else "", "{{DIR_CLOSE}}": "</div>" if rtl else "", "{{SD}}": "" if lg == "en" else lg + "/", "{{HERO}}": HERO[lg], "{{CAREER}}": CAR[lg], "{{RADAR}}": RAD[lg], "{{TELE}}": TEL[lg], "{{GRAV}}": GRV[lg], **{"{{" + k + "}}": v for k, v in NAR[lg].items()}, "{{WORLDS}}": "<p align=\"center\"><sub><b>" + WH[lg] + "</b></sub></p>\n<table><tr><td width=\"50%\">" + WORLD_ROWS[0] + "</td><td width=\"50%\">" + WORLD_ROWS[1] + "</td></tr><tr><td>" + WORLD_ROWS[2] + "</td><td>" + WORLD_ROWS[3] + "</td></tr></table>", "{{DEVLOG}}": DLG[lg], "{{STANDARDS}}": STD[lg], "{{MAPPING}}": MAP[lg], "{{CSTATS}}": CST[lg], "{{ORBIT}}": ORB[lg], "{{BD}}": "assets/branding/" + ("" if lg == "en" else lg + "/"), "{{GD}}": "assets/generated/" + ("" if lg == "en" else lg + "/"),
-                     "{{GRID}}": grid, "{{STUDIO}}": studio_grid(T), "{{LAB}}": lab, "{{REPOS}}": repo_table(), "{{SNAKE}}": snake, "{{UPDATED}}": R.get("generated", "pending first workflow run"), "{{OWNER}}": P["owner"], "{{RECS_ALL}}": "<table>\n" + "".join(f'<tr><td><img src="assets/recommendations/rec-{i:02d}.jpg" alt="LinkedIn recommendation {i}" width="100%"></td></tr>\n' for i in range(1, 15)) + "</table>",
+                     "{{GRID}}": grid, "{{STUDIO}}": studio_grid(T), "{{LAB}}": lab, "{{REPOS}}": repo_table(), "{{SNAKE}}": snake, "{{UPDATED}}": R.get("generated", "pending first workflow run"), "{{OWNER}}": P["owner"], "{{PODCAST}}": arte.podcast_md(T), "{{ARTE}}": arte.arte_md(T), "{{RECS_ALL}}": "<table>\n" + "".join(f'<tr><td><img src="assets/recommendations/rec-{i:02d}.jpg" alt="LinkedIn recommendation {i}" width="100%"></td></tr>\n' for i in range(1, 15)) + "</table>",
                      "{{LINKEDIN}}": P["contact"]["linkedin"], "{{SITE}}": P["contact"]["site"]}.items(): out = out.replace(k, v)
         out = re.sub(r"\{\{t\.(\w+)\}\}", lambda m: T[m.group(1)], out)
         write(fname, out)
