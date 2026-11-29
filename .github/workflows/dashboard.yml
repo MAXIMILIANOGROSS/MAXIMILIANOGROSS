@@ -18,7 +18,7 @@ jobs:
       - name: Fetch real repo data
         env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
         run: python3 generator/scripts/fetch_data.py
-      - run: python3 generator/scripts/build.py
+      - run: pip install pillow && python3 generator/scripts/build.py
       - run: pip install pyyaml && python3 generator/scripts/validate.py
       - name: Commit if changed
         run: |
