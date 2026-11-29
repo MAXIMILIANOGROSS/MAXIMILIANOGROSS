@@ -5,7 +5,7 @@
 
 {{LANGBAR}}
 
-<img src="{{HERO}}" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
+<a href="#connect"><img src="{{HERO}}" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%"></a>
 
 <a href="https://github.com/maximiliano-olmos-developer"><img src="https://komarev.com/ghpvc/?username=MAXIMILIANOGROSS&label=%F0%9F%91%81%20PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" alt="Profile views" height="42"></a>
 

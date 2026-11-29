@@ -54,16 +54,16 @@ def logo(animated):
 LG = 'en'
 def Xt(): return i18n_art.X[LG]
 HOLA = {
- "en": "👋 Hi, I'm Maximiliano. Shall we build your idea together? I'm open to new opportunities in Europe, Asia, the Americas and Oceania — let's talk!",
- "es": "👋 Hola, soy Maximiliano. ¿Desarrollamos tu idea juntos? Estoy abierto a nuevas oportunidades en Europa, Asia, América y Oceanía. ¡Hablemos!",
- "de": "👋 Hallo, ich bin Maximiliano. Entwickeln wir deine Idee gemeinsam? Ich bin offen für neue Chancen in Europa, Asien, Amerika und Ozeanien. Lass uns reden!",
- "it": "👋 Ciao, sono Maximiliano. Sviluppiamo insieme la tua idea? Sono aperto a nuove opportunità in Europa, Asia, America e Oceania. Parliamone!",
- "fr": "👋 Salut, je suis Maximiliano. On développe ton idée ensemble ? Je suis ouvert à de nouvelles opportunités en Europe, Asie, Amériques et Océanie. Parlons-en !",
- "zh": "👋 你好，我是 Maximiliano。一起把你的想法做出来吧？我正在寻找欧洲、亚洲、美洲和大洋洲的新机会，欢迎联系我！",
- "ar": "👋 مرحبًا، أنا ماكسيميليانو. هل نطوّر فكرتك معًا؟ أنا منفتح على فرص جديدة في أوروبا وآسيا والأمريكتين وأوقيانوسيا. لنتحدث!",
- "pt": "👋 Olá, sou o Maximiliano. Desenvolvemos a tua ideia juntos? Estou aberto a novas oportunidades na Europa, Ásia, Américas e Oceânia. Vamos falar!",
- "pl": "👋 Cześć, jestem Maximiliano. Zrealizujemy razem twój pomysł? Jestem otwarty na nowe możliwości w Europie, Azji, obu Amerykach i Oceanii. Porozmawiajmy!",
- "ru": "👋 Привет, я Максимилиано. Воплотим твою идею вместе? Я открыт для новых возможностей в Европе, Азии, Америке и Океании. Давай поговорим!",
+ "en": "👋 Hi, I'm Maximiliano. Got an idea or a project? Let's build it together: apps, desktop software, web platforms and AI. Companies and clients: I'm open to new opportunities in Europe, Asia, the Americas and Oceania.  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
+ "es": "👋 Hola, soy Maximiliano. ¿Tienes una idea o un proyecto? ¡La desarrollamos juntos!: apps, software de escritorio, webs e IA. Empresas y clientes: estoy abierto a nuevas oportunidades en Europa, Asia, América y Oceanía.  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
+ "de": "👋 Hallo, ich bin Maximiliano. Du hast eine Idee oder ein Projekt? Lass es uns gemeinsam umsetzen: Apps, Desktop-Software, Webplattformen und KI. Unternehmen und Kunden: Ich bin offen für neue Chancen in Europa, Asien, Amerika und Ozeanien.  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
+ "it": "👋 Ciao, sono Maximiliano. Hai un'idea o un progetto? Sviluppiamolo insieme: app, software desktop, piattaforme web e IA. Aziende e clienti: sono aperto a nuove opportunità in Europa, Asia, America e Oceania.  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
+ "fr": "👋 Salut, je suis Maximiliano. Tu as une idée ou un projet ? Développons-le ensemble : apps, logiciels de bureau, plateformes web et IA. Entreprises et clients : je suis ouvert à de nouvelles opportunités en Europe, Asie, Amériques et Océanie.  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
+ "zh": "👋 你好，我是 Maximiliano。你有想法或项目吗？我们一起把它做出来：应用、桌面软件、网站平台和 AI。企业与客户：我正在寻找欧洲、亚洲、美洲和大洋洲的新机会。  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
+ "ar": "👋 مرحبًا، أنا ماكسيميليانو. لديك فكرة أو مشروع؟ لنطوّره معًا: تطبيقات وبرامج مكتبية ومنصات ويب وذكاء اصطناعي. للشركات والعملاء: أنا منفتح على فرص جديدة في أوروبا وآسيا والأمريكتين وأوقيانوسيا.  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
+ "pt": "👋 Olá, sou o Maximiliano. Tens uma ideia ou um projeto? Vamos desenvolvê-lo juntos: apps, software de secretária, plataformas web e IA. Empresas e clientes: estou aberto a novas oportunidades na Europa, Ásia, Américas e Oceânia.  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
+ "pl": "👋 Cześć, jestem Maximiliano. Masz pomysł albo projekt? Zrealizujmy go razem: aplikacje, oprogramowanie desktopowe, platformy webowe i AI. Firmy i klienci: jestem otwarty na nowe możliwości w Europie, Azji, obu Amerykach i Oceanii.  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
+ "ru": "👋 Привет, я Максимилиано. Есть идея или проект? Давай создадим его вместе: приложения, десктопные программы, веб-платформы и ИИ. Компаниям и клиентам: я открыт для новых возможностей в Европе, Азии, Америке и Океании.  📲 WhatsApp +34 613 19 12 71 · ✉️ maximilianolmos89@gmail.com",
 }
 
 
@@ -118,7 +118,7 @@ def hero():
     o.append(f'<text x="{x0}" y="56" font-family="{MONO}" font-size="17" fill="{C["green"]}">@{P["owner"].lower()}<tspan fill="{C["cyan"]}"> ▍<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>')
     o.append(f'<clipPath id="mq"><rect x="{x0}" y="70" width="{cw}" height="42"/></clipPath><rect x="{x0}" y="70" width="{cw}" height="42" rx="8" fill="#0b1726" stroke="{C["cyan"]}" stroke-opacity=".35"/>')
     tw = int(len(hola) * 13.2) + 120
-    o.append(f'<g clip-path="url(#mq)"><g><animateTransform attributeName="transform" type="translate" from="{cw} 0" to="{-tw} 0" dur="{max(14, len(hola) // 6)}s" repeatCount="indefinite"/>'
+    o.append(f'<g clip-path="url(#mq)"><g><animateTransform attributeName="transform" type="translate" from="{cw} 0" to="{-tw} 0" dur="{max(18, len(hola) // 7)}s" repeatCount="indefinite"/>'
              f'<text x="{x0}" y="98" font-family="{SANS}" font-weight="700" font-size="22" fill="{C["txt"]}">{esc(hola)}</text></g></g>')
     o.append(f'<text x="{x0}" y="190" font-family="{SANS}" font-weight="800" font-size="86" fill="{C["txt"]}" letter-spacing="-1" filter="url(#glow)">MAXIMILIANO</text>')
     o.append(f'<text x="{x0}" y="278" font-family="{SANS}" font-weight="800" font-size="86" fill="url(#ac)" letter-spacing="-1">OLMOS</text>')
