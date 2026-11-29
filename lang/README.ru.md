@@ -472,11 +472,11 @@ flowchart LR
 - **Virtual Office** `OPEN SOURCE` — 3D-офис с 43 ИИ-агентами. Пустой шаблон на Next.js + Supabase. · [репо](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `РЕЛИЗ` — Самоустанавливающийся маркетинговый пакет для ресторанов на Mac / Windows. Загрузки в releases. · [репо](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/gravity-n-9ab3b7ae.svg"><img src="../assets/generated/ru/gravity-355f541e.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/gravity-n-9ab3b7ae.svg"><img src="../assets/generated/ru/gravity-95511cbb.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/devlog-n-fd952cfd.svg"><img src="../assets/generated/ru/devlog-9b1ff108.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/devlog-n-fd952cfd.svg"><img src="../assets/generated/ru/devlog-18df0361.svg" alt="Development log" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-88410a4b.svg"><img src="../assets/generated/ru/telemetry-265bbdff.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-88410a4b.svg"><img src="../assets/generated/ru/telemetry-c642b692.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 Не только код</b></summary>

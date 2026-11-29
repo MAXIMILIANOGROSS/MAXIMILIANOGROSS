@@ -472,11 +472,11 @@ flowchart LR
 - **Virtual Office** `مفتوح المصدر` — مكتب افتراضي ثلاثي الأبعاد بـ 43 وكيل ذكاء اصطناعي. قالب فارغ على Next.js + Supabase. · [المستودع](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `إصدار` — حزمة تسويق ذاتية التثبيت لنظامي Mac وWindows للمطاعم. التنزيلات منشورة كإصدارات. · [المستودع](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/gravity-n-c8acf6b2.svg"><img src="../assets/generated/ar/gravity-8b559dab.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/gravity-n-c8acf6b2.svg"><img src="../assets/generated/ar/gravity-7a7e36e5.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/devlog-n-5aa12c91.svg"><img src="../assets/generated/ar/devlog-aa61a33a.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/devlog-n-5aa12c91.svg"><img src="../assets/generated/ar/devlog-90530158.svg" alt="Development log" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/telemetry-n-9fbbb9d0.svg"><img src="../assets/generated/ar/telemetry-377db708.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/telemetry-n-9fbbb9d0.svg"><img src="../assets/generated/ar/telemetry-551d5aba.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 ما وراء البرمجيات</b></summary>

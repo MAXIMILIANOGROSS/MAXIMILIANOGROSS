@@ -472,11 +472,11 @@ flowchart LR
 - **Virtual Office** `开源` — 拥有 43 个 AI 智能体的 3D 虚拟办公室。基于 Next.js + Supabase 的空白模板。 · [仓库](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `发行版` — 面向餐厅的 Mac / Windows 自安装营销套件。下载以 release 形式发布。 · [仓库](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/gravity-n-f40e6ff8.svg"><img src="../assets/generated/zh/gravity-f671bd03.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/gravity-n-f40e6ff8.svg"><img src="../assets/generated/zh/gravity-46581deb.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/devlog-n-c88a838f.svg"><img src="../assets/generated/zh/devlog-a9807fff.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/devlog-n-c88a838f.svg"><img src="../assets/generated/zh/devlog-a405d241.svg" alt="Development log" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/telemetry-n-0edd0875.svg"><img src="../assets/generated/zh/telemetry-20dd564d.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/telemetry-n-0edd0875.svg"><img src="../assets/generated/zh/telemetry-5ba5665c.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 软件之外</b></summary>

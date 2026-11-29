@@ -472,11 +472,11 @@ Avant et à côté du code, il y a la musique : mes chansons, albums et clips, d
 - **Virtual Office** `OPEN SOURCE` — Bureau virtuel 3D avec 43 agents IA. Modèle vierge sur Next.js + Supabase. · [dépôt](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `VERSION` — Suite marketing auto-installable Mac / Windows pour restaurants. Téléchargements publiés en releases. · [dépôt](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/fr/gravity-n-cfa1fdaf.svg"><img src="../assets/generated/fr/gravity-52779626.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/fr/gravity-n-cfa1fdaf.svg"><img src="../assets/generated/fr/gravity-9480e156.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/fr/devlog-n-7093227f.svg"><img src="../assets/generated/fr/devlog-6246870f.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/fr/devlog-n-7093227f.svg"><img src="../assets/generated/fr/devlog-2c479322.svg" alt="Development log" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/fr/telemetry-n-9d88b479.svg"><img src="../assets/generated/fr/telemetry-43c8cf61.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/fr/telemetry-n-9d88b479.svg"><img src="../assets/generated/fr/telemetry-90d505e1.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 Au-delà du logiciel</b></summary>

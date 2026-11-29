@@ -752,4 +752,132 @@ def main():
             out = re.sub(r'\]\((assets/)', r'](../\1', out)
         write(fname, out)
     print("built", len(i18n.LANGS), "languages")
+# ===== Versión 2 de los paneles: luces, color y movimiento (sustituye a telemetry/gravity/devlog de escritorio) =====
+NEON = ["#00d4ff", "#a855f7", "#f472b6", "#fbbf24", "#34d399", "#60a5fa", "#fb7185", "#22d3ee"]
+def _fx(W, H, uid):
+    """Fondo vivo: aurora que se desplaza, estrellas que parpadean, barrido de luz y borde con gradiente animado."""
+    import random as _r; rr = _r.Random(uid)
+    stars = "".join(f'<circle cx="{rr.uniform(0, W):.0f}" cy="{rr.uniform(0, H):.0f}" r="{rr.choice([0.8, 1, 1.4]):.1f}" fill="#fff"><animate attributeName="opacity" values="0.1;{rr.uniform(.5, 1):.2f};0.1" dur="{rr.uniform(2, 5):.1f}s" begin="{rr.uniform(0, 4):.1f}s" repeatCount="indefinite"/></circle>' for _ in range(70))
+    blobs = "".join(f'<circle cx="{x}" cy="{y}" r="{r_}" fill="{c}" opacity=".22" filter="url(#bl{uid})"><animate attributeName="cx" values="{x};{x + dx};{x}" dur="{d}s" repeatCount="indefinite"/><animate attributeName="cy" values="{y};{y + dy};{y}" dur="{d * 1.3:.0f}s" repeatCount="indefinite"/></circle>'
+                    for x, y, r_, c, dx, dy, d in [(W * .15, H * .3, 160, "#7c3aed", 180, 40, 14), (W * .8, H * .25, 180, "#00d4ff", -200, 60, 17), (W * .55, H * .85, 150, "#f472b6", 120, -50, 19), (W * .3, H * .9, 120, "#fbbf24", 160, -30, 23)])
+    defs = (f'<defs><filter id="bl{uid}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>'
+            f'<filter id="gw{uid}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+            f'<linearGradient id="rb{uid}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00d4ff"/><stop offset=".33" stop-color="#a855f7"/><stop offset=".66" stop-color="#f472b6"/><stop offset="1" stop-color="#fbbf24"/>'
+            f'<animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/></linearGradient>'
+            f'<linearGradient id="sw{uid}" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#9eeaff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
+            f'<clipPath id="cl{uid}"><rect width="{W}" height="{H}" rx="16"/></clipPath></defs>')
+    bg = (f'<rect width="{W}" height="{H}" rx="16" fill="#050816"/><g clip-path="url(#cl{uid})">{blobs}<rect width="{W}" height="{H}" fill="url(#grid)" opacity=".35"/>{stars}'
+          f'<rect x="-300" y="0" width="300" height="{H}" fill="url(#sw{uid})"><animate attributeName="x" values="-300;{W};{W}" keyTimes="0;.6;1" dur="7s" repeatCount="indefinite"/></rect></g>')
+    border = f'<rect x="1.5" y="1.5" width="{W - 3}" height="{H - 3}" rx="15" fill="none" stroke="url(#rb{uid})" stroke-width="3" filter="url(#gw{uid})"/>'
+    return defs + bg, border
+def _title(x, y, txt, uid, size=16):
+    return (f'<text x="{x}" y="{y}" font-family="{MONO}" font-weight="800" font-size="{size}" fill="url(#rb{uid})" letter-spacing="3" filter="url(#gw{uid})">{esc(txt)}</text>')
+def _hc(name): import hashlib; return NEON[int(hashlib.md5(name.encode()).hexdigest()[:4], 16) % len(NEON)]
+
+def telemetry(lg):
+    W, H = 1200, 360; t = TL[lg]; repos = R.get("public_repos", []); u = "tl"
+    wk = [sum((r.get("weekly") or [0]*12)[i] for r in repos) for i in range(12)]
+    mx = max(wk + [1]); now = _dt.datetime.now(_dt.timezone.utc)
+    active = sum(1 for r in repos if (now - _dt.datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00"))).days <= 30)
+    rels = sum(1 for r in repos if r.get("release"))
+    langs = list(R.get("languages", {}).items())[:4]; tot = sum(R.get("languages", {}).values()) or 1
+    bg, border = _fx(W, H, u); o = [bg, _title(30, 42, t[0], u),
+         f'<circle cx="{W-34}" cy="36" r="6" fill="#34d399" filter="url(#gw{u})"><animate attributeName="r" values="4;8;4" dur="1.6s" repeatCount="indefinite"/></circle><text x="{W-50}" y="41" text-anchor="end" font-family="{MONO}" font-size="12" fill="#9fb6cc">{esc(t[5])} · {esc(R.get("generated",""))}</text>',
+         f'<text x="30" y="84" font-family="{MONO}" font-size="12" fill="#9fb6cc" letter-spacing="2">{esc(t[1])}</text>']
+    o.append('<defs>' + "".join(f'<linearGradient id="bg{i}" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="{NEON[i % 8]}" stop-opacity=".35"/><stop offset="1" stop-color="{NEON[(i + 1) % 8]}"/></linearGradient>' for i in range(12)) + '</defs>')
+    bw, gap, x0, base, ch = 38, 14, 34, 300, 160; pts = []
+    for i, v in enumerate(wk):
+        h = max(4, v / mx * ch) if v else 4; x = x0 + i * (bw + gap); pts.append((x + bw / 2, base - h))
+        o.append(f'<rect x="{x}" y="{base - ch}" width="{bw}" height="{ch}" rx="6" fill="#ffffff" opacity=".03"/>')
+        o.append(f'<rect x="{x}" y="{base-h:.0f}" width="{bw}" height="{h:.0f}" rx="6" fill="url(#bg{i})" filter="url(#gw{u})" opacity="{1 if v else .35}">'
+                 f'<animate attributeName="height" values="0;{h:.0f};{h:.0f};{h*.86:.0f};{h:.0f}" keyTimes="0;.15;.6;.8;1" dur="5s" begin="{i*0.1:.1f}s" repeatCount="indefinite"/>'
+                 f'<animate attributeName="y" values="{base};{base-h:.0f};{base-h:.0f};{base-h*.86 - (base - base):.0f};{base-h:.0f}" keyTimes="0;.15;.6;.8;1" dur="5s" begin="{i*0.1:.1f}s" repeatCount="indefinite"/></rect>')
+        if v: o.append(f'<text x="{x+bw/2}" y="{base-h-10:.0f}" text-anchor="middle" font-family="{MONO}" font-weight="800" font-size="14" fill="#fff" filter="url(#gw{u})">{v}</text>')
+    path = "M" + " L".join(f"{a:.0f} {b:.0f}" for a, b in pts)
+    o.append(f'<path d="{path}" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="8 6" opacity=".9" filter="url(#gw{u})"><animate attributeName="stroke-dashoffset" values="0;-140" dur="3s" repeatCount="indefinite"/></path>'
+             f'<circle r="6" fill="#fff" filter="url(#gw{u})"><animateMotion dur="6s" repeatCount="indefinite" path="{path}"/></circle>')
+    o.append(f'<line x1="30" y1="{base+4}" x2="{x0+12*(bw+gap)-gap+4}" y2="{base+4}" stroke="url(#rb{u})" stroke-width="2"/>')
+    kx = 760
+    for j, (lab, val, col) in enumerate([(t[2], active, "#34d399"), (t[3], rels, "#fbbf24")]):
+        x = kx + j * 210
+        o.append(f'<rect x="{x}" y="72" width="190" height="108" rx="14" fill="#0b1220" opacity=".85"/>'
+                 f'<rect x="{x}" y="72" width="190" height="108" rx="14" fill="none" stroke="{col}" stroke-width="2.5" stroke-dasharray="60 20" filter="url(#gw{u})"><animate attributeName="stroke-dashoffset" values="0;-320" dur="4s" repeatCount="indefinite"/></rect>'
+                 f'<text x="{x+18}" y="130" font-family="{SANS}" font-weight="900" font-size="50" fill="{col}" filter="url(#gw{u})">{val}<animate attributeName="opacity" values="1;.6;1" dur="2.4s" repeatCount="indefinite"/></text>'
+                 f'<text x="{x+18}" y="160" font-family="{MONO}" font-size="11" fill="#cfe6f7" letter-spacing="1.2">{esc(lab)}</text>')
+    o.append(f'<text x="{kx}" y="218" font-family="{MONO}" font-size="12" fill="#9fb6cc" letter-spacing="2">{esc(t[4])}</text>')
+    for j, (n, v) in enumerate(langs):
+        y = 236 + j * 26; pct = v / tot; w = max(6, pct * 260); c = NEON[j * 2 % 8]
+        o.append(f'<text x="{kx}" y="{y+11}" font-family="{MONO}" font-size="12" fill="#eaf6ff">{esc(n)}</text><rect x="{kx+110}" y="{y}" width="260" height="13" rx="6.5" fill="#1b2a3d"/>'
+                 f'<rect x="{kx+110}" y="{y}" width="{w:.0f}" height="13" rx="6.5" fill="{c}" filter="url(#gw{u})"><animate attributeName="width" values="0;{w:.0f};{w:.0f}" keyTimes="0;.3;1" dur="6s" begin="{j*0.3:.1f}s" repeatCount="indefinite"/></rect>'
+                 f'<rect x="{kx+110}" y="{y}" width="30" height="13" rx="6.5" fill="#fff" opacity=".45"><animate attributeName="x" values="{kx+110};{kx+110+max(0, w-30):.0f};{kx+110}" dur="2.5s" begin="{j*0.4:.1f}s" repeatCount="indefinite"/></rect>'
+                 f'<text x="{kx+382}" y="{y+11}" font-family="{MONO}" font-size="12" fill="{c}" font-weight="700">{pct*100:.0f}%</text>')
+    o.append(border)
+    return svg(W, H, "".join(o), t[0])
+
+def gravity(lg):
+    import hashlib
+    W, H = 1200, 600; cx, cy = 600, 305; u = "gv"; repos = R.get("public_repos", []); now = _dt.datetime.now(_dt.timezone.utc)
+    alll = list(R.get("languages", {}).keys()); col = {k: NEON[i % len(NEON)] for i, k in enumerate(alll)}
+    bg, border = _fx(W, H, u); o = [bg, _title(30, 40, GT[lg], u, 15)]
+    days = [max(0, (now - _dt.datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00"))).days) for r in repos]
+    dmax = max(days + [1]); n = max(1, len(repos))
+    # sol central con rayos que giran
+    rays = "".join(f'<line x1="0" y1="-44" x2="0" y2="-74" stroke="{NEON[k % 8]}" stroke-width="3" stroke-linecap="round" transform="rotate({k*30})" opacity=".8"/>' for k in range(12))
+    o.append(f'<g transform="translate({cx},{cy})"><g>{rays}<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></g>'
+             f'<circle r="60" fill="url(#rb{u})" opacity=".25" filter="url(#bl{u})"/><circle r="34" fill="url(#rb{u})" filter="url(#gw{u})"><animate attributeName="r" values="31;38;31" dur="3s" repeatCount="indefinite"/></circle>'
+             f'<circle r="34" fill="none" stroke="#fff" stroke-opacity=".6"><animate attributeName="r" values="34;90" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" repeatCount="indefinite"/></circle>'
+             f'<text y="6" text-anchor="middle" font-family="{MONO}" font-weight="900" font-size="16" fill="#050816">MG</text></g>')
+    # cometas
+    for k, (y0, d) in enumerate([(90, 7), (480, 11), (200, 15)]):
+        o.append(f'<g opacity=".9"><line x1="0" y1="0" x2="-90" y2="-18" stroke="url(#rb{u})" stroke-width="2" stroke-linecap="round"/><circle r="3" fill="#fff" filter="url(#gw{u})"/>'
+                 f'<animateMotion dur="{d}s" begin="{k*2}s" repeatCount="indefinite" path="M-100 {y0} L{W+120} {y0+90}"/></g>')
+    for i, r in enumerate(sorted(range(n), key=lambda k: days[k])):
+        p = repos[r]; seed = int(hashlib.md5(p["name"].encode()).hexdigest()[:6], 16)
+        ring = 80 + (days[r] / dmax) ** .6 * 160; rx, ry = ring * 1.85, ring
+        wk = sum(p.get("weekly") or [0]); pr = 9 + min(wk, 40) ** .5 * 2.2
+        lg_ = list((p.get("langs") or {}).items()); pc = col.get(lg_[0][0], "#00d4ff") if lg_ else _hc(p["name"])
+        dur = 70 + ring * .5 + i * 9; start = (i / n + (seed % 100) / 400) % 1
+        th = start * 2 * math.pi; ax, ay = cx + rx * math.cos(th), cy + ry * math.sin(th); bx, by_ = cx - rx * math.cos(th), cy - ry * math.sin(th)
+        orbit = f"M{ax:.1f} {ay:.1f} A{rx:.0f} {ry:.0f} 0 1 1 {bx:.1f} {by_:.1f} A{rx:.0f} {ry:.0f} 0 1 1 {ax:.1f} {ay:.1f}"
+        o.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx:.0f}" ry="{ry:.0f}" fill="none" stroke="{pc}" stroke-opacity=".28" stroke-width="1.4" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-140" dur="{6 + i}s" repeatCount="indefinite"/></ellipse>')
+        sat = "".join(f'<circle cx="{(pr+10+k*7):.0f}" cy="0" r="3" fill="{col.get(nm, "#999")}" filter="url(#gw{u})"/>' for k, (nm, v) in enumerate(lg_[:4]))
+        o.append(f'<a href="{esc(p["url"])}"><g><animateMotion dur="{dur:.0f}s" repeatCount="indefinite" path="{orbit}"/>'
+                 f'<circle r="{pr+12:.0f}" fill="{pc}" opacity=".18" filter="url(#gw{u})"><animate attributeName="r" values="{pr+8:.0f};{pr+16:.0f};{pr+8:.0f}" dur="{2.5 + i % 3}s" repeatCount="indefinite"/></circle>'
+                 f'<circle r="{pr:.1f}" fill="#0b1626" stroke="{pc}" stroke-width="2.5" filter="url(#gw{u})"/><circle r="{pr*.5:.1f}" fill="{pc}"/>'
+                 f'<g>{sat}<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="{5+i}s" repeatCount="indefinite"/></g>'
+                 f'<text y="{pr+22:.0f}" text-anchor="middle" font-family="{MONO}" font-size="13" font-weight="800" fill="#ffffff" stroke="#050816" stroke-width="4" paint-order="stroke">{esc(p["name"])}</text></g></a>')
+    x = 30
+    for t in GL[lg]:
+        o.append(f'<text x="{x}" y="{H-22}" font-family="{MONO}" font-size="12" fill="#9fb6cc">{esc(t)}</text>'); x += 300
+    for k, (nm, c_) in enumerate(list(col.items())[:4]):
+        o.append(f'<circle cx="{W-30-k*100}" cy="{H-26}" r="5" fill="{c_}" filter="url(#gw{u})"/><text x="{W-42-k*100}" y="{H-22}" text-anchor="end" font-family="{MONO}" font-size="11" fill="#cfe6f7">{esc(nm)}</text>')
+    o.append(border)
+    return svg(W, H, "".join(o), GT[lg])
+
+def devlog(lg):
+    ev = []
+    for r in R.get("public_repos", []):
+        for c in r.get("recent") or []: ev.append((c["date"], "c", r["name"], c["msg"], c["url"]))
+        if r.get("release"): ev.append((r["release"]["date"], "r", r["name"], r["release"]["name"][:90], r["release"]["url"]))
+    ev = sorted(set(ev), reverse=True)[:7]; t = DL[lg]; W = 1200; H = 96 + 48 * max(1, len(ev)); u = "dl"
+    bg, border = _fx(W, H, u); o = [bg, _title(30, 42, t[0], u, 15)]
+    o.append(f'<line x1="44" y1="70" x2="44" y2="{H-26}" stroke="url(#rb{u})" stroke-width="3" filter="url(#gw{u})"/>')
+    for k in range(3):
+        o.append(f'<circle r="5" fill="#fff" filter="url(#gw{u})"><animateMotion dur="4s" begin="{k*1.33:.2f}s" repeatCount="indefinite" path="M44 70 V{H-26}"/></circle>')
+    T = 12.0
+    for i, (d, k, n, m, url) in enumerate(ev):
+        y = 100 + i * 48; col = "#fbbf24" if k == "r" else _hc(n); b0 = i * 0.25
+        o.append(f'<g opacity="0"><animate attributeName="opacity" values="0;1;1;1" keyTimes="0;.06;.9;1" dur="{T}s" begin="{b0:.2f}s" repeatCount="indefinite"/>'
+                 f'<animateTransform attributeName="transform" type="translate" values="40 0;0 0;0 0" keyTimes="0;.06;1" dur="{T}s" begin="{b0:.2f}s" repeatCount="indefinite"/><a href="{esc(url)}">'
+                 f'<rect x="64" y="{y-19}" width="{W-94}" height="38" rx="10" fill="{col}" opacity=".06"/>'
+                 f'<rect x="64" y="{y-19}" width="0" height="38" rx="10" fill="{col}" opacity=".18"><animate attributeName="width" values="0;{W-94};{W-94};0" keyTimes="0;.12;.2;.3" dur="{T}s" begin="{b0 + 0.3:.2f}s" repeatCount="indefinite"/></rect>'
+                 f'<circle cx="44" cy="{y}" r="8" fill="{col}" filter="url(#gw{u})"><animate attributeName="r" values="6;10;6" dur="2s" begin="{i*0.3:.1f}s" repeatCount="indefinite"/></circle>'
+                 f'<text x="80" y="{y+5}" font-family="{MONO}" font-size="12" fill="#9fb6cc">{esc(d[:10])}</text>'
+                 f'<rect x="172" y="{y-12}" width="86" height="24" rx="7" fill="{col}" opacity=".18"/><rect x="172" y="{y-12}" width="86" height="24" rx="7" fill="none" stroke="{col}" filter="url(#gw{u})"/>'
+                 f'<text x="215" y="{y+5}" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="800" fill="{col}">{esc(t[2] if k == "r" else t[1])}</text>'
+                 f'<text x="276" y="{y+5}" font-family="{MONO}" font-size="14" font-weight="800" fill="{col}" filter="url(#gw{u})">{esc(n)}</text>'
+                 f'<text x="520" y="{y+5}" font-family="{MONO}" font-size="13" fill="#e6f1ff">{esc(m if len(m) <= 72 else m[:71] + "…")}</text></a></g>')
+    o.append(border)
+    return svg(W, H, "".join(o), t[0])
+
 main(); prune_assets()
