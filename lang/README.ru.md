@@ -429,7 +429,7 @@ flowchart LR
 
 <img src="../assets/generated/ru/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-bb89670d.svg"><img src="../assets/generated/ru/telemetry-27872587.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-bb89670d.svg"><img src="../assets/generated/ru/telemetry-6816efd5.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -449,7 +449,7 @@ flowchart LR
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Последнее обновление через GitHub Actions: 2026-11-29 04:39 UTC</sub>
+<sub>Последнее обновление через GitHub Actions: 2026-11-29 04:41 UTC</sub>
 
 </details>
 
