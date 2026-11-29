@@ -137,7 +137,7 @@ Unabhängig, dokumentiert, ausgeliefert. Ich lerne, indem ich echte Produkte bau
 
 <img src="../assets/generated/de/radar-9338eff5.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/gravity-n-48016110.svg"><img src="../assets/generated/de/gravity-674b534a.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/gravity-n-1ca8211d.svg"><img src="../assets/generated/de/gravity-d80e45ec.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@ Unabhängig, dokumentiert, ausgeliefert. Ich lerne, indem ich echte Produkte bau
 
 <img src="../assets/generated/de/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/devlog-n-e1b99489.svg"><img src="../assets/generated/de/devlog-bf80eb9a.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/devlog-n-f14c7aae.svg"><img src="../assets/generated/de/devlog-1586f828.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Vor und neben dem Code gibt es Musik: meine Songs, Alben und Videos, von 2006 bi
 
 <img src="../assets/generated/de/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/telemetry-n-e3d8f006.svg"><img src="../assets/generated/de/telemetry-1e9d2d75.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/telemetry-n-f20ec493.svg"><img src="../assets/generated/de/telemetry-12f7692b.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -500,16 +500,17 @@ Vor und neben dem Code gibt es Musik: meine Songs, Alben und Videos, von 2006 bi
 
 <br>
 
-- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>Python · 2026-11-29</sub>
-- [`islandcreativestudio`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
 - [`island-crew-downloads`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
 - [`virtual-office`](https://github.com/MAXIMILIANOGROSS/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
 - [`MyBrain`](https://github.com/MAXIMILIANOGROSS/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
+- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>Python · [`v1.2.2`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/releases/tag/v1.2.2) · 2026-11-29</sub>
 - [`islandcrewsuite`](https://github.com/MAXIMILIANOGROSS/islandcrewsuite) — suite marketing <sub>Python · 2026-11-29</sub>
+- [`islandcreativestudio`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
+- [`cabrasbeat`](https://github.com/MAXIMILIANOGROSS/cabrasbeat) — creador de musica <sub>Python · 2026-11-29</sub>
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Zuletzt aktualisiert durch GitHub Actions: 2026-11-29 14:00 UTC</sub>
+<sub>Zuletzt aktualisiert durch GitHub Actions: 2026-11-29 16:41 UTC</sub>
 
 </details>
 

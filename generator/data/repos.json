@@ -1,108 +1,6 @@
 {
- "generated": "2026-11-29 14:00 UTC",
+ "generated": "2026-11-29 16:41 UTC",
  "public_repos": [
-  {
-   "name": "meeting-booker-repo",
-   "description": "",
-   "language": "Python",
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    6,
-    8,
-    0,
-    0,
-    0,
-    6
-   ],
-   "recent": [
-    {
-     "msg": "README: vídeo en el centro",
-     "date": "2026-11-29T03:58:20Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/95a0f6740342cb4282e6cb1022e32e98612a2c6c"
-    },
-    {
-     "msg": "README: vídeo animado de Booker (giro 360° y poses)",
-     "date": "2026-11-29T03:43:08Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/9a6136b8f781d368fbe701124d56958a4a405f1d"
-    },
-    {
-     "msg": "README rediseñado: banner animado, navegación, estadísticas, funciones, flujo, capturas re",
-     "date": "2026-11-29T03:41:21Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/a441af5f73bfbad79c6b6917da223c79e61b3f41"
-    }
-   ],
-   "langs": {
-    "Python": 145628,
-    "JavaScript": 89412,
-    "HTML": 54585
-   },
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-11-29T13:26:55Z",
-   "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo",
-   "license": "",
-   "release": null
-  },
-  {
-   "name": "islandcreativestudio",
-   "description": "Conector to After Effects 2025",
-   "language": "JavaScript",
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4
-   ],
-   "recent": [
-    {
-     "msg": "README: vídeo en el centro",
-     "date": "2026-11-29T03:58:50Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio/commit/1a958f5b2baa61c333a44210be434ec8cc3e09ae"
-    },
-    {
-     "msg": "README: vídeo animado del proyecto",
-     "date": "2026-11-29T03:54:12Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio/commit/3320497f9d2f740660c2271205addd356fc5ba71"
-    },
-    {
-     "msg": "README: banner animado en 7 idiomas (EN · ES · DE · PT · ZH · PL · RU) y páginas por idiom",
-     "date": "2026-11-29T02:04:37Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio/commit/3bb6fc1f3e29242f1df0654525abc7ba97ed0398"
-    }
-   ],
-   "langs": {
-    "JavaScript": 131351,
-    "Python": 95824,
-    "CSS": 9403,
-    "HTML": 8437,
-    "PowerShell": 753,
-    "Shell": 567
-   },
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-11-29T03:58:51Z",
-   "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio",
-   "license": "NOASSERTION",
-   "release": {
-    "tag": "v0.1.0",
-    "name": "Island Creative Studio 0.1.0",
-    "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0",
-    "date": "2026-11-29T00:42:05Z"
-   }
-  },
   {
    "name": "island-crew-downloads",
    "description": "island-crew-downloads",
@@ -119,23 +17,23 @@
     0,
     0,
     0,
-    4
+    7
    ],
    "recent": [
     {
-     "msg": "README: vídeo en el centro",
-     "date": "2026-11-29T03:58:38Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/commit/7ad2e012eda151215d2387ee7ac67ad0dfafbc33"
+     "msg": "Descargas: Windows funcionando y Cabra Beats confirmado en Mac",
+     "date": "2026-11-29T16:37:40Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/commit/b0156d323805dfdb9f18e3f655e891de1b121102"
     },
     {
-     "msg": "README: vídeo animado del proyecto",
-     "date": "2026-11-29T03:53:57Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/commit/4ea9394dc9ea5bcf09d0b2a600ebad50f12b1a15"
+     "msg": "README: contador de visitas",
+     "date": "2026-11-29T16:36:35Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/commit/87622cea6d562046c84afea4939bded07e57861a"
     },
     {
-     "msg": "README: banner animado en 7 idiomas (EN · ES · DE · PT · ZH · PL · RU) y páginas por idiom",
-     "date": "2026-11-29T02:04:43Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/commit/a8a24acb57931692f5e87aadef7e83bcccac7b0b"
+     "msg": "README: fotos de la Crew (las cabras de Island Crew) en los 7 idiomas",
+     "date": "2026-11-29T15:39:45Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/commit/0b5cb702560edc125d2904412b4f5b7baf262f5c"
     }
    ],
    "langs": {
@@ -144,7 +42,7 @@
    },
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-11-29T03:58:39Z",
+   "pushed_at": "2026-11-29T16:37:42Z",
    "url": "https://github.com/MAXIMILIANOGROSS/island-crew-downloads",
    "license": "NOASSERTION",
    "release": {
@@ -170,9 +68,14 @@
     0,
     0,
     0,
-    5
+    6
    ],
    "recent": [
+    {
+     "msg": "README: contador de visitas",
+     "date": "2026-11-29T16:36:51Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/virtual-office/commit/92ba32a2da23a20eff960b9b7239d264b5db682a"
+    },
     {
      "msg": "README: vídeo en el centro",
      "date": "2026-11-29T03:58:27Z",
@@ -182,11 +85,6 @@
      "msg": "README: vídeo animado del proyecto",
      "date": "2026-11-29T03:53:45Z",
      "url": "https://github.com/MAXIMILIANOGROSS/virtual-office/commit/03551788b30458914381595b57a43791a4c4cf8b"
-    },
-    {
-     "msg": "README completo también en alemán, portugués, chino, polaco y ruso",
-     "date": "2026-11-29T03:34:04Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/virtual-office/commit/9657fa9ad8a821fe809ea84ce5bc710c7f6fe523"
     }
    ],
    "langs": {
@@ -198,7 +96,7 @@
    },
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-11-29T03:58:29Z",
+   "pushed_at": "2026-11-29T16:36:52Z",
    "url": "https://github.com/MAXIMILIANOGROSS/virtual-office",
    "license": "NOASSERTION",
    "release": null
@@ -219,9 +117,14 @@
     0,
     0,
     0,
-    6
+    7
    ],
    "recent": [
+    {
+     "msg": "README: contador de visitas",
+     "date": "2026-11-29T16:36:49Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/MyBrain/commit/ff04e940c3ee1c23a0fe7212ec04a0efd4cd398d"
+    },
     {
      "msg": "README: vídeo en el centro",
      "date": "2026-11-29T03:58:23Z",
@@ -231,11 +134,6 @@
      "msg": "README: vídeo animado del proyecto",
      "date": "2026-11-29T03:54:27Z",
      "url": "https://github.com/MAXIMILIANOGROSS/MyBrain/commit/cde33743e87a862f05b95cd6d3c6fc3318e1a0b1"
-    },
-    {
-     "msg": "README: vídeo animado del proyecto",
-     "date": "2026-11-29T03:53:41Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/MyBrain/commit/9f4de31fa11afb6a6954e2145181ea12f883d24b"
     }
    ],
    "langs": {
@@ -245,10 +143,63 @@
    },
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-11-29T03:58:25Z",
+   "pushed_at": "2026-11-29T16:36:50Z",
    "url": "https://github.com/MAXIMILIANOGROSS/MyBrain",
    "license": "MIT",
    "release": null
+  },
+  {
+   "name": "meeting-booker-repo",
+   "description": "",
+   "language": "Python",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    8,
+    0,
+    0,
+    0,
+    15
+   ],
+   "recent": [
+    {
+     "msg": "README: contador de visitas",
+     "date": "2026-11-29T16:36:47Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/e3713de47527f3dbd8c36749be5a257d018e5047"
+    },
+    {
+     "msg": "Ollama compartido: misma carpeta de modelos que la Puerta IA",
+     "date": "2026-11-29T14:50:28Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/260947ca5df0631a6f4a2685f4d6373333544ed4"
+    },
+    {
+     "msg": "Versión 1.2.2: app de escritorio con icono propio y arranque con Ollama",
+     "date": "2026-11-29T14:34:00Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/commit/94f53d05def1936e20db6499edbf78b4206959f7"
+    }
+   ],
+   "langs": {
+    "Python": 148183,
+    "JavaScript": 99660,
+    "HTML": 60448,
+    "Shell": 3266
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-29T16:36:48Z",
+   "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo",
+   "license": "",
+   "release": {
+    "tag": "v1.2.2",
+    "name": "v1.2.2",
+    "url": "https://github.com/MAXIMILIANOGROSS/meeting-booker-repo/releases/tag/v1.2.2",
+    "date": "2026-11-29T14:36:19Z"
+   }
   },
   {
    "name": "islandcrewsuite",
@@ -266,30 +217,30 @@
     0,
     11,
     0,
-    3
+    9
    ],
    "recent": [
     {
-     "msg": "README: vídeo en el centro",
-     "date": "2026-11-29T03:58:15Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/islandcrewsuite/commit/12147afbe923e925f75dddd09cd17e58a04abf8c"
+     "msg": "README: contador de visitas",
+     "date": "2026-11-29T16:36:43Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/islandcrewsuite/commit/a2e8b2dcd9caeeb1db3310b69734f9d61bde4fd0"
     },
     {
-     "msg": "README: vídeo animado del proyecto",
-     "date": "2026-11-29T03:53:26Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/islandcrewsuite/commit/3eb3235d1f06a03656bd5aa54be4bab3002f58a4"
+     "msg": "Cabra Beats: Ollama para clientes con modelos en disco externo; el lanzador comprueba que ",
+     "date": "2026-11-29T16:32:09Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/islandcrewsuite/commit/0d9546b9d561f2d7bf40263cfc20d5210c8dad2f"
     },
     {
-     "msg": "README: diseño tecnológico completo en 7 idiomas con banner animado de Cabra Beats, captur",
-     "date": "2026-11-29T03:26:26Z",
-     "url": "https://github.com/MAXIMILIANOGROSS/islandcrewsuite/commit/ed6b642ad7361295484c4513a23563824c6ba523"
+     "msg": "Cabra Beats al día en la Suite: Puerta IA, arranque nativo con Pillow comprobado, botones ",
+     "date": "2026-11-29T16:31:20Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/islandcrewsuite/commit/835c8ab9204af444908cc27e0ed99dff2ebbab2d"
     }
    ],
    "langs": {
-    "Python": 1100872,
+    "Python": 1105026,
     "JavaScript": 225831,
-    "HTML": 203484,
-    "Shell": 36552,
+    "HTML": 203827,
+    "Shell": 46134,
     "Swift": 18953,
     "PLpgSQL": 16926,
     "PowerShell": 4537,
@@ -298,8 +249,111 @@
    },
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-11-29T03:58:16Z",
+   "pushed_at": "2026-11-29T16:36:45Z",
    "url": "https://github.com/MAXIMILIANOGROSS/islandcrewsuite",
+   "license": "",
+   "release": null
+  },
+  {
+   "name": "islandcreativestudio",
+   "description": "Conector to After Effects 2025",
+   "language": "JavaScript",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "recent": [
+    {
+     "msg": "README: contador de visitas",
+     "date": "2026-11-29T16:36:39Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio/commit/36a5de0fa508d216f2f32a566f16c8a1ad985686"
+    },
+    {
+     "msg": "README: fotos de la Crew (las cabras de Island Crew) en los 7 idiomas",
+     "date": "2026-11-29T15:39:55Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio/commit/ffab7b7d648388407f27d46e7242d0d162f662c3"
+    },
+    {
+     "msg": "README: vídeo en el centro",
+     "date": "2026-11-29T03:58:50Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio/commit/1a958f5b2baa61c333a44210be434ec8cc3e09ae"
+    }
+   ],
+   "langs": {
+    "JavaScript": 131351,
+    "Python": 95824,
+    "CSS": 9403,
+    "HTML": 8437,
+    "PowerShell": 753,
+    "Shell": 567
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-29T16:36:41Z",
+   "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio",
+   "license": "NOASSERTION",
+   "release": {
+    "tag": "v0.1.0",
+    "name": "Island Creative Studio 0.1.0",
+    "url": "https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0",
+    "date": "2026-11-29T00:42:05Z"
+   }
+  },
+  {
+   "name": "cabrasbeat",
+   "description": "creador de musica",
+   "language": "Python",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    30,
+    0,
+    9
+   ],
+   "recent": [
+    {
+     "msg": "README: contador de visitas",
+     "date": "2026-11-29T16:36:21Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/cabrasbeat/commit/37d1d53172eb220dc82eda583b6c1dad296a70f0"
+    },
+    {
+     "msg": "Letras: Ollama para equipos con modelos en disco externo",
+     "date": "2026-11-29T16:32:11Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/cabrasbeat/commit/4e56bea59bf8a58cb49f735a34973be8db45a8ef"
+    },
+    {
+     "msg": "Cabra Beats al día: Puerta IA (un solo Ollama para todas las apps), arranque nativo en Mac",
+     "date": "2026-11-29T16:29:02Z",
+     "url": "https://github.com/MAXIMILIANOGROSS/cabrasbeat/commit/21f31a059a3bd4d40991319d3d5f156f47301016"
+    }
+   ],
+   "langs": {
+    "Python": 363165,
+    "HTML": 109902,
+    "Shell": 15445,
+    "Swift": 6873
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-29T16:36:23Z",
+   "url": "https://github.com/MAXIMILIANOGROSS/cabrasbeat",
    "license": "",
    "release": null
   },
@@ -375,13 +429,13 @@
   }
  ],
  "languages": {
-  "Python": 1636138,
+  "Python": 2006012,
   "TypeScript": 690888,
-  "JavaScript": 457227,
-  "HTML": 275900,
+  "JavaScript": 467475,
+  "HTML": 392008,
   "PLpgSQL": 81614,
-  "Shell": 37119,
-  "Swift": 18953,
+  "Shell": 65412,
+  "Swift": 25826,
   "CSS": 9665,
   "PowerShell": 5290,
   "Batchfile": 363
