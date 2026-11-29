@@ -441,7 +441,7 @@ flowchart LR
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Последнее обновление через GitHub Actions: 2026-11-29 04:34 UTC</sub>
+<sub>Последнее обновление через GitHub Actions: 2026-11-29 04:39 UTC</sub>
 
 </details>
 
@@ -476,7 +476,7 @@ flowchart LR
 
 <picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/devlog-n-78e04f7d.svg"><img src="../assets/generated/ru/devlog-b521c77d.svg" alt="Development log" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-bb89670d.svg"><img src="../assets/generated/ru/telemetry-bbe7d9f9.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-bb89670d.svg"><img src="../assets/generated/ru/telemetry-27872587.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 Не только код</b></summary>

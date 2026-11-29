@@ -441,7 +441,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Atualizado pela última vez pelo GitHub Actions: 2026-11-29 04:34 UTC</sub>
+<sub>Atualizado pela última vez pelo GitHub Actions: 2026-11-29 04:39 UTC</sub>
 
 </details>
 
@@ -476,7 +476,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 
 <picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/devlog-n-776448a7.svg"><img src="../assets/generated/pt/devlog-201bc5af.svg" alt="Development log" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-ba384ac4.svg"><img src="../assets/generated/pt/telemetry-cf9ef322.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-ba384ac4.svg"><img src="../assets/generated/pt/telemetry-5b6ce8a8.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 Além do software</b></summary>
