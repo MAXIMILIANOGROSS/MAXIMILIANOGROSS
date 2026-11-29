@@ -254,8 +254,8 @@ def stats():
 
 def footer(lg="en"):
     W, H = 1600, 120; ft = i18n.FT[lg]
-    b = (f'<rect width="{W}" height="{H}" fill="url(#bg)"/><rect width="{W}" height="{H}" fill="url(#grid)"/><rect width="{W}" height="4" fill="url(#ac)"/><rect y="0" width="260" height="4" fill="#7cecff"><animate attributeName="x" from="-260" to="{W}" dur="5s" repeatCount="indefinite"/></rect>'
-         f'<text x="{W/2}" y="62" text-anchor="middle" font-family="{SANS}" font-weight="800" font-size="30" fill="url(#ac)" letter-spacing="{8 if lg in ("en","es","it","fr","de") and len(ft[0])<36 else 4}" textLength="{min(1200, max(520, len(ft[0])*22))}" lengthAdjust="spacingAndGlyphs">{esc(ft[0])}</text>'
+    b = (f'<defs><linearGradient id="acf" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="{W-300}" y2="0"><stop offset="0" stop-color="#00d4ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect width="{W}" height="{H}" fill="url(#bg)"/><rect width="{W}" height="{H}" fill="url(#grid)"/><rect width="{W}" height="4" fill="url(#ac)"/><rect y="0" width="260" height="4" fill="#7cecff"><animate attributeName="x" from="-260" to="{W}" dur="5s" repeatCount="indefinite"/></rect>'
+         f'<text x="{W/2}" y="62" text-anchor="middle" font-family="{SANS}" font-weight="800" font-size="30" fill="url(#acf)" letter-spacing="6">{esc(ft[0])}</text>'
          f'<text x="{W/2}" y="92" text-anchor="middle" font-family="{MONO}" font-size="14" fill="{C["mute"]}" letter-spacing="3">MAXIMILIANO OLMOS SÁNCHEZ — {esc(ft[1])}</text>')
     return svg(W, H, b, "footer")
 
