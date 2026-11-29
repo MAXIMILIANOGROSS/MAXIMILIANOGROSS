@@ -316,10 +316,10 @@ I CND sono il mio mestiere dal 2007: saldature, motori di aeromobili e strutture
 
 </div>
 
-Quattordici raccomandazioni su LinkedIn da supervisori, colleghi e clienti con cui ho lavorato nei CND, nell'aerospaziale e nel QA/QC — in Argentina, Spagna e Svizzera, in spagnolo, inglese, tedesco e cinese.
+Sedici raccomandazioni su LinkedIn da supervisori, colleghi, clienti e recruiter con cui ho lavorato nei CND, nell'aerospaziale e nel QA/QC — in Argentina, Spagna e Svizzera, in spagnolo, inglese, tedesco e cinese.
 
 <details>
-<summary><b>Vedi tutte le 14 raccomandazioni</b></summary>
+<summary><b>Vedi tutte le 16 raccomandazioni</b></summary>
 
 <br>
 
@@ -338,6 +338,8 @@ Quattordici raccomandazioni su LinkedIn da supervisori, colleghi e clienti con c
 <tr><td><img src="../assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-15.jpg" alt="LinkedIn recommendation 15" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-16.jpg" alt="LinkedIn recommendation 16" width="100%"></td></tr>
 </table>
 
 </details>

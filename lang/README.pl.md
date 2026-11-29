@@ -316,10 +316,10 @@ NDT to mój zawód od 2007 roku: spoiny, silniki lotnicze i konstrukcje rakiet w
 
 </div>
 
-Czternaście rekomendacji na LinkedIn od przełożonych, członków zespołu i klientów, z którymi pracowałem w badaniach nieniszczących, lotnictwie i QA/QC — w Argentynie, Hiszpanii i Szwajcarii, po hiszpańsku, angielsku, niemiecku i chińsku.
+Szesnaście rekomendacji na LinkedIn od przełożonych, członków zespołu, klientów i rekruterów, z którymi pracowałem w badaniach nieniszczących, lotnictwie i QA/QC — w Argentynie, Hiszpanii i Szwajcarii, po hiszpańsku, angielsku, niemiecku i chińsku.
 
 <details>
-<summary><b>Zobacz wszystkie 14 rekomendacji</b></summary>
+<summary><b>Zobacz wszystkie 16 rekomendacji</b></summary>
 
 <br>
 
@@ -338,6 +338,8 @@ Czternaście rekomendacji na LinkedIn od przełożonych, członków zespołu i k
 <tr><td><img src="../assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-15.jpg" alt="LinkedIn recommendation 15" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-16.jpg" alt="LinkedIn recommendation 16" width="100%"></td></tr>
 </table>
 
 </details>

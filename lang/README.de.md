@@ -316,10 +316,10 @@ Die ZfP ist seit 2007 mein Handwerk: Schweißnähte, Flugzeugtriebwerke und Rake
 
 </div>
 
-Vierzehn LinkedIn-Empfehlungen von Vorgesetzten, Teamkollegen und Kunden aus meiner Arbeit in ZfP, Luft- und Raumfahrt und QA/QC — in Argentinien, Spanien und der Schweiz, auf Spanisch, Englisch, Deutsch und Chinesisch.
+Sechzehn LinkedIn-Empfehlungen von Vorgesetzten, Teamkollegen, Kunden und Recruitern aus meiner Arbeit in ZfP, Luft- und Raumfahrt und QA/QC — in Argentinien, Spanien und der Schweiz, auf Spanisch, Englisch, Deutsch und Chinesisch.
 
 <details>
-<summary><b>Alle 14 Empfehlungen ansehen</b></summary>
+<summary><b>Alle 16 Empfehlungen ansehen</b></summary>
 
 <br>
 
@@ -338,6 +338,8 @@ Vierzehn LinkedIn-Empfehlungen von Vorgesetzten, Teamkollegen und Kunden aus mei
 <tr><td><img src="../assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-15.jpg" alt="LinkedIn recommendation 15" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-16.jpg" alt="LinkedIn recommendation 16" width="100%"></td></tr>
 </table>
 
 </details>

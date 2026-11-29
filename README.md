@@ -316,10 +316,10 @@ NDT has been my craft since 2007: welds, aircraft engines and rocket structures,
 
 </div>
 
-Fourteen recommendations on LinkedIn from supervisors, teammates and clients I worked with in NDT, aerospace and QA/QC — in Argentina, Spain and Switzerland, in Spanish, English, German and Chinese.
+Sixteen recommendations on LinkedIn from supervisors, teammates, clients and recruiters I worked with in NDT, aerospace and QA/QC — in Argentina, Spain and Switzerland, in Spanish, English, German and Chinese.
 
 <details>
-<summary><b>See all 14 recommendations</b></summary>
+<summary><b>See all 16 recommendations</b></summary>
 
 <br>
 
@@ -338,6 +338,8 @@ Fourteen recommendations on LinkedIn from supervisors, teammates and clients I w
 <tr><td><img src="assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
 <tr><td><img src="assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
 <tr><td><img src="assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-15.jpg" alt="LinkedIn recommendation 15" width="100%"></td></tr>
+<tr><td><img src="assets/recommendations/rec-16.jpg" alt="LinkedIn recommendation 16" width="100%"></td></tr>
 </table>
 
 </details>

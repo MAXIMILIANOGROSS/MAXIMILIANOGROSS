@@ -316,10 +316,10 @@ flowchart LR
 
 </div>
 
-أربع عشرة توصية على LinkedIn من مشرفين وزملاء فريق وعملاء عملت معهم في الفحص غير الإتلافي والطيران والفضاء وضمان الجودة — في الأرجنتين وإسبانيا وسويسرا، بالإسبانية والإنجليزية والألمانية والصينية.
+ست عشرة توصية على LinkedIn من مشرفين وزملاء فريق وعملاء ومسؤولي توظيف عملت معهم في الفحص غير الإتلافي والطيران والفضاء وضمان الجودة — في الأرجنتين وإسبانيا وسويسرا، بالإسبانية والإنجليزية والألمانية والصينية.
 
 <details>
-<summary><b>عرض جميع التوصيات الأربع عشرة</b></summary>
+<summary><b>عرض جميع التوصيات الست عشرة</b></summary>
 
 <br>
 
@@ -338,6 +338,8 @@ flowchart LR
 <tr><td><img src="../assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-15.jpg" alt="LinkedIn recommendation 15" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-16.jpg" alt="LinkedIn recommendation 16" width="100%"></td></tr>
 </table>
 
 </details>

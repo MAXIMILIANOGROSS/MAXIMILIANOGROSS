@@ -316,10 +316,10 @@ O END é o meu ofício desde 2007: soldaduras, motores de aviões e estruturas d
 
 </div>
 
-Catorze recomendações no LinkedIn de supervisores, colegas de equipa e clientes com quem trabalhei em END, aeroespacial e QA/QC — na Argentina, em Espanha e na Suíça, em espanhol, inglês, alemão e chinês.
+Dezasseis recomendações no LinkedIn de supervisores, colegas de equipa, clientes e recrutadores com quem trabalhei em END, aeroespacial e QA/QC — na Argentina, em Espanha e na Suíça, em espanhol, inglês, alemão e chinês.
 
 <details>
-<summary><b>Ver as 14 recomendações</b></summary>
+<summary><b>Ver as 16 recomendações</b></summary>
 
 <br>
 
@@ -338,6 +338,8 @@ Catorze recomendações no LinkedIn de supervisores, colegas de equipa e cliente
 <tr><td><img src="../assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-15.jpg" alt="LinkedIn recommendation 15" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-16.jpg" alt="LinkedIn recommendation 16" width="100%"></td></tr>
 </table>
 
 </details>

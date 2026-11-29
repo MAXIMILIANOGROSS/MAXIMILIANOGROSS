@@ -316,10 +316,10 @@ flowchart LR
 
 </div>
 
-来自 LinkedIn 的 14 条推荐，推荐人是我在无损检测、航空航天和 QA/QC 领域共事过的主管、同事和客户——分布在阿根廷、西班牙和瑞士，语言包括西班牙语、英语、德语和中文。
+来自 LinkedIn 的 16 条推荐，推荐人是我在无损检测、航空航天和 QA/QC 领域共事过的主管、同事、客户和招聘顾问——分布在阿根廷、西班牙和瑞士，语言包括西班牙语、英语、德语和中文。
 
 <details>
-<summary><b>查看全部 14 条推荐</b></summary>
+<summary><b>查看全部 16 条推荐</b></summary>
 
 <br>
 
@@ -338,6 +338,8 @@ flowchart LR
 <tr><td><img src="../assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-15.jpg" alt="LinkedIn recommendation 15" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-16.jpg" alt="LinkedIn recommendation 16" width="100%"></td></tr>
 </table>
 
 </details>

@@ -316,10 +316,10 @@ flowchart LR
 
 </div>
 
-Четырнадцать рекомендаций в LinkedIn от руководителей, коллег по команде и клиентов, с которыми я работал в неразрушающем контроле, аэрокосмической отрасли и QA/QC — в Аргентине, Испании и Швейцарии, на испанском, английском, немецком и китайском.
+Шестнадцать рекомендаций в LinkedIn от руководителей, коллег по команде, клиентов и рекрутеров, с которыми я работал в неразрушающем контроле, аэрокосмической отрасли и QA/QC — в Аргентине, Испании и Швейцарии, на испанском, английском, немецком и китайском.
 
 <details>
-<summary><b>Все 14 рекомендаций</b></summary>
+<summary><b>Все 16 рекомендаций</b></summary>
 
 <br>
 
@@ -338,6 +338,8 @@ flowchart LR
 <tr><td><img src="../assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
 <tr><td><img src="../assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-15.jpg" alt="LinkedIn recommendation 15" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-16.jpg" alt="LinkedIn recommendation 16" width="100%"></td></tr>
 </table>
 
 </details>
