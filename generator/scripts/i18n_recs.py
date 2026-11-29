@@ -36,3 +36,18 @@ A = {
    art_sum="🎸 Творческая сторона · музыка", art_p="До кода и рядом с ним — музыка: мои песни, альбомы и клипы с 2006 года до сегодняшнего дня.", art_vid="Видео", art_note="▶ Нажми на видео, чтобы посмотреть его на YouTube.", art_disc="Альбомы", art_bc="все альбомы"),
 }
 for _l in R: R[_l].update(A[_l])
+
+# Segundo podcast: LinkedIn sin Filtros
+P2 = {
+ "en": ("🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros", "My second podcast (in Spanish), with no filters: how the modern job market really works, how LinkedIn's algorithm and recruiters think, and how to sell your experience."),
+ "es": ("🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros", "Mi segundo podcast, sin maquillaje: cómo funciona de verdad el mercado laboral moderno, cómo piensan el algoritmo de LinkedIn y los reclutadores y cómo vender tu experiencia."),
+ "de": ("🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros", "Mein zweiter Podcast (auf Spanisch), ungeschminkt: wie der moderne Arbeitsmarkt wirklich funktioniert, wie LinkedIns Algorithmus und Recruiter denken und wie du deine Erfahrung verkaufst."),
+ "it": ("🎙️ Podcast · Calidad sin Fronteras · LinkedIn sin Filtros", "Il mio secondo podcast (in spagnolo), senza filtri: come funziona davvero il mercato del lavoro moderno, come ragionano l'algoritmo di LinkedIn e i recruiter e come vendere la tua esperienza."),
+ "fr": ("🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros", "Mon deuxième podcast (en espagnol), sans filtre : comment fonctionne vraiment le marché du travail moderne, comment pensent l'algorithme de LinkedIn et les recruteurs, et comment vendre ton expérience."),
+ "zh": ("🎙️ 播客 · Calidad sin Fronteras · LinkedIn sin Filtros", "我的第二个西班牙语播客，毫无粉饰：现代就业市场的真实运作方式、LinkedIn 算法和招聘者如何思考，以及如何推销你的经验。"),
+ "ar": ("🎙️ بودكاست · Calidad sin Fronteras · LinkedIn sin Filtros", "بودكاستي الثاني (بالإسبانية) بلا تجميل: كيف يعمل سوق العمل الحديث فعلًا، وكيف تفكر خوارزمية LinkedIn ومسؤولو التوظيف، وكيف تسوّق خبرتك."),
+ "pt": ("🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros", "O meu segundo podcast (em espanhol), sem filtros: como funciona realmente o mercado de trabalho moderno, como pensam o algoritmo do LinkedIn e os recrutadores e como vender a tua experiência."),
+ "pl": ("🎙️ Podcasty · Calidad sin Fronteras · LinkedIn sin Filtros", "Mój drugi podcast (po hiszpańsku), bez upiększeń: jak naprawdę działa nowoczesny rynek pracy, jak myślą algorytm LinkedIna i rekruterzy oraz jak sprzedać swoje doświadczenie."),
+ "ru": ("🎙️ Подкасты · Calidad sin Fronteras · LinkedIn sin Filtros", "Мой второй подкаст (на испанском), без прикрас: как на самом деле работает современный рынок труда, как думают алгоритм LinkedIn и рекрутеры и как продать свой опыт."),
+}
+for _l in R: R[_l]["pod_sum"], R[_l]["pod2_p"] = P2[_l]

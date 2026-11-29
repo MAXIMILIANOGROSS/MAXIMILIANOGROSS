@@ -195,8 +195,23 @@ Niezależnie, udokumentowane, dostarczone. Uczę się, tworząc prawdziwe produk
 
 ```mermaid
 flowchart LR
-    A([IDEA]) --> B[RESEARCH] --> C[DESIGN] --> D[ARCHITECTURE] --> E[DEVELOP] --> F[TEST / QA] --> G[DEPLOY] --> H([ITERATE])
-    H -. feedback .-> A
+    A(["✦ IDEA"]) ==> B["⌕ RESEARCH"] ==> C["◐ DESIGN"] ==> D["▦ ARCHITECTURE"] ==> E["⌘ DEVELOP"] ==> F["✓ TEST / QA"] ==> G["⇪ DEPLOY"] ==> H(["↻ ITERATE"])
+    H -. "🔁 feedback · users · data" .-> A
+    classDef c1 fill:#062a3a,stroke:#00d4ff,stroke-width:3px,color:#e6fbff
+    classDef c2 fill:#2a0f45,stroke:#a855f7,stroke-width:3px,color:#f3e8ff
+    classDef c3 fill:#3a0d26,stroke:#f472b6,stroke-width:3px,color:#ffe4f1
+    classDef c4 fill:#3a2a05,stroke:#fbbf24,stroke-width:3px,color:#fff7db
+    classDef c5 fill:#06301f,stroke:#34d399,stroke-width:3px,color:#e3fff3
+    class A,B c1
+    class C,D c2
+    class E,F c3
+    class G c4
+    class H c5
+    linkStyle 0,1 stroke:#00d4ff,stroke-width:3px
+    linkStyle 2,3 stroke:#a855f7,stroke-width:3px
+    linkStyle 4,5 stroke:#f472b6,stroke-width:3px
+    linkStyle 6 stroke:#fbbf24,stroke-width:3px
+    linkStyle 7 stroke:#34d399,stroke-width:2px
 ```
 
 </details>
@@ -354,20 +369,20 @@ Szesnaście rekomendacji na LinkedIn od przełożonych, członków zespołu, kli
 <img src="../assets/generated/pulse.svg" alt="" width="100%">
 
 <details open>
-<summary><b>🎙️ Podcast · Calidad sin Fronteras</b></summary>
+<summary><b>🎙️ Podcasty · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
 
 <br>
 
 <div align="center">
 
-<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"><img src="../assets/generated/podcast.svg" alt="Calidad sin Fronteras" width="100%"></a>
+<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"><img src="../assets/generated/podcast.svg" alt="Calidad Sin Fronteras" width="100%"></a>
 
 Mój podcast na YouTube (po hiszpańsku) o prawdziwym przemyśle, inspekcji, kontroli jakości i technicznym rynku pracy w Europie: jak technik staje się kandydatem, którego chce się zatrudnić.
 
 <a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"><img src="https://img.shields.io/badge/YouTube-Obejrzyj%20podcast-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube"></a>
 
 <details>
-<summary><b>Wszystkie odcinki</b></summary>
+<summary><b>Wszystkie odcinki · Calidad Sin Fronteras</b></summary>
 
 | # | Odcinek |
 |---|---|
@@ -384,6 +399,35 @@ Mój podcast na YouTube (po hiszpańsku) o prawdziwym przemyśle, inspekcji, kon
 | 10 | [LinkedIn no es una red social, es un filtro](https://www.youtube.com/watch?v=VKhVHCa9CLw&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
 | 11 | [Cómo piensa realmente un recruiter en Europa](https://www.youtube.com/watch?v=1dXsgEwB6Tk&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
 | 12 | [El sistema completo: de técnico a perfil contratable en Europa](https://www.youtube.com/watch?v=qfnIHvXez5w&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+
+</details>
+
+<br>
+
+<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f"><img src="../assets/generated/podcast-linkedin.svg" alt="Linkedin Sin Filtros" width="100%"></a>
+
+Mój drugi podcast (po hiszpańsku), bez upiększeń: jak naprawdę działa nowoczesny rynek pracy, jak myślą algorytm LinkedIna i rekruterzy oraz jak sprzedać swoje doświadczenie.
+
+<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f"><img src="https://img.shields.io/badge/YouTube-Obejrzyj%20podcast-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube"></a>
+
+<details>
+<summary><b>Wszystkie odcinki · Linkedin Sin Filtros</b></summary>
+
+| # | Odcinek |
+|---|---|
+| 00 | [Bienvenidos al podcast](https://www.youtube.com/watch?v=s_7gWyY3V4Y&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 01 | [No estás compitiendo contra personas](https://www.youtube.com/watch?v=uTpLWKt75jM&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 02 | [RRHH no es tu enemigo](https://www.youtube.com/watch?v=8zvSU3BcF-c&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 03 | [El algoritmo de LinkedIn](https://www.youtube.com/watch?v=Z932p98EEPU&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 04 | [El error del CV en LinkedIn](https://www.youtube.com/watch?v=SsHoqOBbo6M&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 05 | [Cómo piensa un recruiter](https://www.youtube.com/watch?v=RyZgOcynlKw&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 06 | [No eres tu perfil](https://www.youtube.com/watch?v=XD_4y-tMzAc&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 07 | [LinkedIn como máquina de oportunidades](https://www.youtube.com/watch?v=UFb7yjU502g&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 08 | [El perfil invisible](https://www.youtube.com/watch?v=BoyYYE2Xlc0&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 09 | [Estás cobrando menos de lo que vales… y es tu culpa](https://www.youtube.com/watch?v=beENuJ0eI-E&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 10 | [Reclutadores: cómo piensan realmente y cómo usarlos a tu favor](https://www.youtube.com/watch?v=f-fUVYm18wo&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 11 | [Tu experiencia no vale nada… si no sabes venderla](https://www.youtube.com/watch?v=-LEvWfDCcZQ&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
+| 12 | [El error de querer trabajo estable en 2026](https://www.youtube.com/watch?v=Pqx5ViGtJ6g&list=PLLTu__I_3vco_ksX0S0vi3epy0k3z0Q3f) |
 
 </details>
 

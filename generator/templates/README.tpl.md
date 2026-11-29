@@ -168,8 +168,23 @@
 
 ```mermaid
 flowchart LR
-    A([IDEA]) --> B[RESEARCH] --> C[DESIGN] --> D[ARCHITECTURE] --> E[DEVELOP] --> F[TEST / QA] --> G[DEPLOY] --> H([ITERATE])
-    H -. feedback .-> A
+    A(["✦ IDEA"]) ==> B["⌕ RESEARCH"] ==> C["◐ DESIGN"] ==> D["▦ ARCHITECTURE"] ==> E["⌘ DEVELOP"] ==> F["✓ TEST / QA"] ==> G["⇪ DEPLOY"] ==> H(["↻ ITERATE"])
+    H -. "🔁 feedback · users · data" .-> A
+    classDef c1 fill:#062a3a,stroke:#00d4ff,stroke-width:3px,color:#e6fbff
+    classDef c2 fill:#2a0f45,stroke:#a855f7,stroke-width:3px,color:#f3e8ff
+    classDef c3 fill:#3a0d26,stroke:#f472b6,stroke-width:3px,color:#ffe4f1
+    classDef c4 fill:#3a2a05,stroke:#fbbf24,stroke-width:3px,color:#fff7db
+    classDef c5 fill:#06301f,stroke:#34d399,stroke-width:3px,color:#e3fff3
+    class A,B c1
+    class C,D c2
+    class E,F c3
+    class G c4
+    class H c5
+    linkStyle 0,1 stroke:#00d4ff,stroke-width:3px
+    linkStyle 2,3 stroke:#a855f7,stroke-width:3px
+    linkStyle 4,5 stroke:#f472b6,stroke-width:3px
+    linkStyle 6 stroke:#fbbf24,stroke-width:3px
+    linkStyle 7 stroke:#34d399,stroke-width:2px
 ```
 
 </details>

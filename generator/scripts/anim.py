@@ -20,24 +20,38 @@ def ticker(items):
     return wrap(W, H, b, "Live status ticker")
 
 def pipeline(subs=None):
-    W, H = 1200, 270; st = list(zip(["IDEA", "RESEARCH", "DESIGN", "ARCHITECTURE", "DEVELOP", "TEST / QA", "DEPLOY", "ITERATE"], subs or ["problem", "market", "UX", "stack", "build", "verify", "ship", "improve"]))
-    o = [f'<rect width="{W}" height="{H}" rx="14" fill="{PANEL}" stroke="{LINE}" stroke-width="2"/><rect width="{W}" height="{H}" rx="14" fill="url(#grid)" opacity=".6"/>']
-    y = 105; x0, x1 = 75, 1125
-    o.append(f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="{LINE}" stroke-width="3"/><line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="url(#ac)" stroke-width="3" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" from="0" to="-44" dur="1.2s" repeatCount="indefinite"/></line>')
+    """Pipeline vivo: cada etapa con su color neón, se enciende en secuencia con onda expansiva, varias chispas recorren la línea y el bucle de feedback devuelve partículas al inicio."""
+    W, H = 1200, 300; NE = ["#00d4ff", "#22d3ee", "#a855f7", "#c084fc", "#f472b6", "#fb7185", "#fbbf24", "#34d399"]
+    st = list(zip(["IDEA", "RESEARCH", "DESIGN", "ARCHITECTURE", "DEVELOP", "TEST / QA", "DEPLOY", "ITERATE"], subs or ["problem", "market", "UX", "stack", "build", "verify", "ship", "improve"]))
+    ico = ["✦", "⌕", "◐", "▦", "⌘", "✓", "⇪", "↻"]
+    D = 9.6; y = 118; x0, x1 = 75, 1125
+    o = ['<defs><filter id="pg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+         '<linearGradient id="pl" x1="0" x2="1">' + "".join(f'<stop offset="{i/7:.3f}" stop-color="{c}"/>' for i, c in enumerate(NE)) + '</linearGradient></defs>',
+         f'<rect width="{W}" height="{H}" rx="14" fill="#050816"/><rect width="{W}" height="{H}" rx="14" fill="url(#grid)" opacity=".45"/>']
+    o.append(f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="url(#pl)" stroke-width="4" opacity=".35"/>'
+             f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="url(#pl)" stroke-width="4" stroke-dasharray="14 16" filter="url(#pg)"><animate attributeName="stroke-dashoffset" from="0" to="-60" dur="1s" repeatCount="indefinite"/></line>')
     for i, (n, sub) in enumerate(st):
-        cx = x0 + i * 150; f = i * 150 / 1050
-        a, c = max(f - .035, 0), min(f + .09, .999)
-        o.append(f'<rect x="{cx-62}" y="{y-32}" width="124" height="64" rx="12" fill="#0b1220" stroke="{LINE}" stroke-width="2"/>'
-                 f'<rect x="{cx-62}" y="{y-32}" width="124" height="64" rx="12" fill="{CY}" opacity="0"><animate attributeName="opacity" values="0;0;.28;0;0" keyTimes="0;{a:.3f};{f:.3f};{c:.3f};1" dur="8s" repeatCount="indefinite"/></rect>'
-                 f'<rect x="{cx-62}" y="{y-32}" width="124" height="64" rx="12" fill="none" stroke="{CY}" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;{a:.3f};{f:.3f};{c:.3f};1" dur="8s" repeatCount="indefinite"/></rect>'
-                 f'<text x="{cx}" y="{y+5}" text-anchor="middle" font-family="{SANS}" font-weight="800" font-size="{14 if len(n)>9 else 16}" fill="{TXT}">{esc(n)}</text>'
-                 f'<text x="{cx}" y="{y+56}" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{MUTE}" letter-spacing="2">{esc(sub)}</text>'
-                 f'<text x="{cx-52}" y="{y-40}" font-family="{MONO}" font-size="11" fill="{CY}">0{i+1}</text>')
-    o.append(f'<circle r="7" fill="{CY}"><animateMotion path="M{x0} {y} L{x1} {y}" dur="8s" repeatCount="indefinite"/></circle>'
-             f'<circle r="16" fill="{CY}" opacity=".25"><animateMotion path="M{x0} {y} L{x1} {y}" dur="8s" repeatCount="indefinite"/></circle>')
-    fb = f"M{x1} {y+90} C{x1} {y+150} {x0} {y+150} {x0} {y+90}"
-    o.append(f'<path d="{fb}" fill="none" stroke="{VIO}" stroke-width="2" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="0" to="28" dur="1.5s" repeatCount="indefinite"/></path>'
-             f'<text x="{W/2}" y="{y+160}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="#a78bfa" letter-spacing="3">FEEDBACK LOOP · USERS · DATA · NEXT VERSION</text>')
+        cx = x0 + i * 150; f = i * 150 / 1050; c = NE[i]
+        a_, b_ = max(f - .03, 0), min(f + .1, .999)
+        k = f"keyTimes=\"0;{a_:.3f};{f:.3f};{b_:.3f};1\" dur=\"{D}s\" repeatCount=\"indefinite\""
+        o.append(f'<g>'
+                 f'<circle cx="{cx}" cy="{y}" r="40" fill="none" stroke="{c}" stroke-width="2" opacity="0"><animate attributeName="r" values="40;40;40;95;95" {k}/><animate attributeName="opacity" values="0;0;.9;0;0" {k}/></circle>'
+                 f'<rect x="{cx-62}" y="{y-34}" width="124" height="68" rx="14" fill="#0b1220" stroke="{c}" stroke-opacity=".45" stroke-width="2"/>'
+                 f'<rect x="{cx-62}" y="{y-34}" width="124" height="68" rx="14" fill="{c}" opacity="0"><animate attributeName="opacity" values="0;0;.35;.08;.08" {k}/></rect>'
+                 f'<rect x="{cx-62}" y="{y-34}" width="124" height="68" rx="14" fill="none" stroke="{c}" stroke-width="3" filter="url(#pg)" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;.5;.25" {k}/></rect>'
+                 f'<text x="{cx}" y="{y-8}" text-anchor="middle" font-family="{SANS}" font-size="18" fill="{c}" filter="url(#pg)">{ico[i]}<animate attributeName="font-size" values="18;18;26;18;18" {k}/></text>'
+                 f'<text x="{cx}" y="{y+20}" text-anchor="middle" font-family="{SANS}" font-weight="800" font-size="{13 if len(n)>9 else 15}" fill="{TXT}">{esc(n)}</text>'
+                 f'<text x="{cx}" y="{y+60}" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{c}" letter-spacing="2">{esc(sub)}</text>'
+                 f'<text x="{cx-54}" y="{y-44}" font-family="{MONO}" font-weight="700" font-size="11" fill="{c}">0{i+1}</text>'
+                 f'<rect x="{cx-50}" y="{y+68}" width="100" height="3" rx="1.5" fill="#1b2a3d"/><rect x="{cx-50}" y="{y+68}" width="0" height="3" rx="1.5" fill="{c}"><animate attributeName="width" values="0;0;100;100;0" keyTimes="0;{a_:.3f};{b_:.3f};.98;1" dur="{D}s" repeatCount="indefinite"/></rect></g>')
+    for j, (r, op, dl) in enumerate([(8, 1, 0), (5, .8, D / 3), (5, .8, 2 * D / 3)]):
+        o.append(f'<circle r="{r}" fill="#fff" opacity="{op}" filter="url(#pg)"><animateMotion path="M{x0} {y} L{x1} {y}" dur="{D}s" begin="{dl:.2f}s" repeatCount="indefinite"/><animate attributeName="fill" values="{";".join(NE)}" dur="{D}s" begin="{dl:.2f}s" repeatCount="indefinite"/></circle>')
+    o.append(f'<circle r="22" fill="#00d4ff" opacity=".22" filter="url(#pg)"><animateMotion path="M{x0} {y} L{x1} {y}" dur="{D}s" repeatCount="indefinite"/><animate attributeName="fill" values="{";".join(NE)}" dur="{D}s" repeatCount="indefinite"/></circle>')
+    fb = f"M{x1} {y+82} C{x1} {y+165} {x0} {y+165} {x0} {y+82}"
+    o.append(f'<path d="{fb}" fill="none" stroke="url(#pl)" stroke-width="2.5" stroke-dasharray="6 8" filter="url(#pg)"><animate attributeName="stroke-dashoffset" from="0" to="28" dur="1.2s" repeatCount="indefinite"/></path>')
+    for j in range(4):
+        o.append(f'<circle r="4" fill="{NE[(j*2) % 8]}" filter="url(#pg)"><animateMotion path="{fb}" dur="4s" begin="{j}s" repeatCount="indefinite"/></circle>')
+    o.append(f'<text x="{W/2}" y="{y+172}" text-anchor="middle" font-family="{MONO}" font-weight="700" font-size="13" fill="#c084fc" letter-spacing="3">FEEDBACK LOOP · USERS · DATA · NEXT VERSION<animate attributeName="fill" values="#c084fc;#22d3ee;#fbbf24;#c084fc" dur="6s" repeatCount="indefinite"/></text>')
     return wrap(W, H, "".join(o), "Engineering pipeline: idea, research, design, architecture, develop, test, deploy, iterate")
 
 def orbit(sub="ONLY WHAT SHIPS", cap="Technologies that appear in my actual repositories — inner ring: languages · middle: frameworks · outer: services & tools"):
