@@ -429,7 +429,7 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 
 <img src="assets/generated/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/telemetry-n-ded724bb.svg"><img src="assets/generated/telemetry-30b35dc3.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="assets/generated/telemetry-n-ded724bb.svg"><img src="assets/generated/telemetry-b3d0f3ff.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg"><img alt="Contribution snake" src="assets/generated/snake.svg" width="100%"></picture>
 
@@ -449,7 +449,7 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 - [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>Last refreshed by GitHub Actions: 2026-11-29 04:41 UTC</sub>
+<sub>Last refreshed by GitHub Actions: 2026-11-29 04:46 UTC</sub>
 
 </details>
 
