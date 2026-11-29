@@ -13,26 +13,52 @@ def b64(p):
     if bb: im = im.crop((max(0, bb[0] - 10), max(0, bb[1] - 10), min(im.width, bb[2] + 10), min(im.height, bb[3] + 10)))
     s = min((CW - 70) / im.width, (CH - 50) / im.height, 1.4); size = (int(im.width * s), int(im.height * s))
     buf = io.BytesIO(); im.save(buf, "JPEG", quality=80, optimize=True)  # resolución original: nítido al hacer zoom
-    return size, base64.b64encode(buf.getvalue()).decode()
+    # zonas de lectura: cabecera (foto + nombre) y comentario, separadas por la primera franja blanca
+    g = im.convert("L"); px = g.load(); Wd, Hd = g.size
+    dark = [sum(1 for x in range(0, Wd, 3) if px[x, y] < 200) for y in range(Hd)]
+    hdr = None; run = 0
+    for y in range(40, Hd):
+        run = run + 1 if dark[y] == 0 else 0
+        if run >= 10: hdr = y - run + 1; break
+    hdr = hdr or int(Hd * 0.45)
+    cnt = [sum(1 for y in range(0, hdr, 2) if px[x, y] < 200) for x in range(Wd)]
+    cols = [x for x in range(int(Wd * 0.97)) if cnt[x] >= 3]
+    hx = max(cols) if cols else Wd
+    # la foto: primer bloque de columnas con contenido a la izquierda
+    ax0 = next((x for x in range(Wd) if cnt[x] >= 6), 0); ax1 = ax0
+    while ax1 < Wd - 1 and (cnt[ax1 + 1] >= 3 or cnt[min(Wd - 1, ax1 + 4)] >= 3): ax1 += 1
+    acx = (ax0 + ax1) / 2; av = max(40, ax1 - ax0)
+    z = {k: v * s for k, v in dict(hdr=hdr, hx=hx, av=av, acx=acx, nx=ax1 + 8).items()}
+    return size, base64.b64encode(buf.getvalue()).decode(), z
 
 
 def build():
     """Cada recomendación: vista completa → la cámara hace zoom y lee de izquierda a derecha, franja a franja → vuelve a la vista completa."""
-    Z = 1.9; EASE = "0.45 0 0.25 1"
+    EASE = "0.45 0 0.25 1"
     slides_d = [b64(p) for p in SRC]; plans = []; t = 0.0
-    for (w, h), data in slides_d:
+    for (w, h), data, z in slides_d:
         x0, y0 = CX + (CW - w) / 2, CY + (CH - h) / 2; ov = (x0, y0, 1.0)
-        vw, vh = CW / Z, CH / Z
-        nb = max(1, -(-int(h - 20) // int(vh * 0.85)))
-        qys = [((h - vh) / 2) if h <= vh else min(h - vh, i * (h - vh) / max(1, nb - 1)) for i in range(nb)] if nb > 1 else [(h - vh) / 2 if h <= vh else 0]
-        if h > vh and nb == 1: nb = 2; qys = [0, h - vh]
+        def cam(qx, qy, k): return (CX - k * qx, CY - k * qy, k)
+        def cen(px_, py_, k): return cam(px_ - CW / k / 2, py_ - CH / k / 2, k)
+        hdr, hx, av, acx, nx = z["hdr"], z["hx"], z["av"], z["acx"], z["nx"]
+        ev = [(t, ov, 0), (t + 0.4, ov, 1), (t + 1.4, ov, 1)]; c = t + 1.4
+        # 1) la foto de la persona
+        Zp = min(3.2, CH / (av * 1.5)); c += 1.0; ev.append((c, cen(acx, hdr / 2, Zp), 1)); c += 1.5; ev.append((c, cen(acx, hdr / 2, Zp), 1))
+        # 2) el nombre, el cargo y la fecha, de izquierda a derecha
+        Zn = min(2.4, CH / (hdr * 1.15)); vwn = CW / Zn
+        c += 0.9; ev.append((c, cam(nx - 14, hdr / 2 - CH / Zn / 2, Zn), 1))
+        if hx - nx > vwn - 20: c += max(1.8, (hx - nx - vwn + 30) * 0.006 * Zn); ev.append((c, cam(hx - vwn + 16, hdr / 2 - CH / Zn / 2, Zn), 1))
+        c += 0.6; ev.append((ev[-1][0] + 0.6, ev[-1][1], 1)); c = ev[-1][0]
+        # 3) el comentario, franja a franja, de izquierda a derecha
+        Zc = 1.9; vw, vh = CW / Zc, CH / Zc; top, bot = hdr, h; body = bot - top
+        qys = [top + (body - vh) / 2] if body <= vh else [top + i * (body - vh) / max(1, -(-int(body) // int(vh * 0.85)) - 1) for i in range(-(-int(body) // int(vh * 0.85)))]
+        if body > vh and len(qys) == 1: qys = [top, bot - vh]
         qx_end = max(0, w - vw + 10)
-        def cam(qx, qy): return (CX - Z * qx, CY - Z * qy, Z)
-        ev = [(t, ov, 0), (t + 0.4, ov, 1), (t + 1.6, ov, 1)]; c = t + 1.6
         for i, qy in enumerate(qys):
-            c += 0.9 if i == 0 else 0.7; ev.append((c, cam(-8, qy), 1))
-            c += max(2.6, 0.0045 * w * Z); ev.append((c, cam(qx_end, qy), 1))
-        c += 0.9; ev.append((c, ov, 1)); c += 0.6; ev.append((c, ov, 1)); c += 0.4; ev.append((c, ov, 0))
+            c += 0.9 if i == 0 else 0.7; ev.append((c, cam(-8, qy, Zc), 1))
+            c += max(2.8, 0.0035 * w * Zc); ev.append((c, cam(qx_end, qy, Zc), 1))
+        # 4) se aleja
+        c += 1.0; ev.append((c, ov, 1)); c += 0.7; ev.append((c, ov, 1)); c += 0.4; ev.append((c, ov, 0))
         plans.append((w, h, data, ev)); t = c
     T = t; slides = []; dots = []; n = len(plans)
     for i, (w, h, data, ev) in enumerate(plans):
