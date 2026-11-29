@@ -33,7 +33,7 @@ Apps · Desktop-Software · Webplattformen · KI & Automatisierung — vom Konze
 
 <div align="center">
 
-<a href="#recommendations"><img src="../assets/generated/de/achievements-b5ff2e3f.svg" alt="Highlights" width="100%"></a>
+<a href="#recommendations"><img src="../assets/generated/de/achievements-f3a6c755.svg" alt="Highlights" width="100%"></a>
 
 <a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/16-LinkedIn%20recommendations-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn recommendations"></a>
 <a href="#products"><img src="https://img.shields.io/badge/5-apps%20on%20the%20App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=0D1117" alt="App Store"></a>

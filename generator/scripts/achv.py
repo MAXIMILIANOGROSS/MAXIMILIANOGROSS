@@ -57,6 +57,6 @@ def svg(lg, n_recs=16, n_albums=6, n_pods=2):
             vv = "0;0;1;1;0;0"
             o.append(f'<text x="{x + 20}" y="{y + 86}" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="900" font-size="58" fill="{col}" opacity="0">{sv}{suf if last else ""}'
                      f'<animate attributeName="opacity" values="{vv}" keyTimes="{kt}" dur="{T}s" begin="{b:.2f}s" repeatCount="indefinite"/></text>')
-        o.append(f'<text x="{x + 20}" y="{y + 122}" font-family="ui-monospace,Menlo,monospace" font-weight="700" font-size="{min(13, 232 / (len(labs[i]) * 0.62)):.1f}" fill="#eaf6ff" letter-spacing="1">{esc(labs[i])}</text>'
-                 f'<text x="{x + 20}" y="{y + 146}" font-family="ui-monospace,Menlo,monospace" font-size="{min(12, 232 / (len(subs[i]) * 0.62)):.1f}" fill="{col}">{esc(subs[i])}</text></g>')
+        o.append(f'<text x="{x + 20}" y="{y + 122}" font-family="ui-monospace,Menlo,monospace" font-weight="700" font-size="{min(13, 232 / (len(labs[i]) * 0.74)):.1f}" fill="#eaf6ff" letter-spacing="1">{esc(labs[i])}</text>'
+                 f'<text x="{x + 20}" y="{y + 146}" font-family="ui-monospace,Menlo,monospace" font-size="{min(12, 232 / (len(subs[i]) * 0.66)):.1f}" fill="{col}">{esc(subs[i])}</text></g>')
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{esc(head)}">{"".join(o)}</svg>'
