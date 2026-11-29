@@ -489,7 +489,7 @@ flowchart LR
 
 <img src="../assets/generated/zh/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/telemetry-n-68d687ac.svg"><img src="../assets/generated/zh/telemetry-56db48bd.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/telemetry-n-68d687ac.svg"><img src="../assets/generated/zh/telemetry-b486ecc8.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -512,7 +512,7 @@ flowchart LR
 - [`carbon-is-android`](https://github.com/maximiliano-olmos-developer/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) <sub>— · 2026-09-21</sub>
 
-<sub>GitHub Actions 最近更新： 2026-11-29 21:17 UTC</sub>
+<sub>GitHub Actions 最近更新： 2026-11-29 21:18 UTC</sub>
 
 </details>
 
