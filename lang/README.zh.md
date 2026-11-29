@@ -1,0 +1,534 @@
+<!-- GENERATED FILE: edit templates/README.tpl.md, scripts/i18n.py and data/*.json, then run `python3 scripts/build.py`. -->
+<div align="center">
+
+<p>🌐 <a href="../README.md"><img src="https://img.shields.io/badge/English-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="English"></a> <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Español"></a> <a href="README.de.md"><img src="https://img.shields.io/badge/Deutsch-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Deutsch"></a> <a href="README.it.md"><img src="https://img.shields.io/badge/Italiano-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Italiano"></a> <a href="README.fr.md"><img src="https://img.shields.io/badge/Fran%C3%A7ais-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Français"></a> <a href="README.zh.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-00D4FF?style=flat-square&labelColor=0D1117&logoColor=black" alt="中文"></a> <a href="README.ar.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="العربية"></a> <a href="README.pt.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Português"></a> <a href="README.pl.md"><img src="https://img.shields.io/badge/Polski-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Polski"></a> <a href="README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Русский"></a> </p>
+
+<img src="../assets/branding/zh/hero-e2440647.svg" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
+
+<a href="#about"><img src="../assets/generated/zh/nav-about-0df3c9fa.svg" alt="关于我" height="44"></a>&nbsp;<a href="#products"><img src="../assets/generated/zh/nav-products-2494aec2.svg" alt="产品" height="44"></a>&nbsp;<a href="#radar"><img src="../assets/generated/zh/nav-radar-716afc4d.svg" alt="雷达" height="44"></a>&nbsp;<a href="#building"><img src="../assets/generated/zh/nav-building-c1abe3e2.svg" alt="在建项目" height="44"></a>&nbsp;<a href="#career"><img src="../assets/generated/zh/nav-career-2f1716e5.svg" alt="履历" height="44"></a>&nbsp;<a href="#metrics"><img src="../assets/generated/zh/nav-metrics-18ed16f6.svg" alt="指标" height="44"></a>&nbsp;<a href="#connect"><img src="../assets/generated/zh/nav-connect-1f1f9433.svg" alt="联系" height="44"></a>
+
+**我把想法变成软件。**<br>
+应用 · 桌面软件 · 网络平台 · AI 与自动化 —— 从概念到上线。
+
+<sub><i>我检测过焊缝、飞机发动机和火箭。现在，我检测代码。</i></sub>
+
+<br><br>
+<img src="../assets/generated/zh/ticker.svg" alt="Live status ticker" width="100%">
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+</div>
+
+
+
+<a id="about"></a>
+<img src="../assets/sections/zh/about.svg" alt="01 About" width="100%">
+
+<div align="center">
+
+<img src="../assets/branding/photo-about.jpg" alt="Maximiliano Olmos Sánchez" width="200">
+
+</div>
+
+我是独立软件开发者和产品构建者。我交付的不是零散功能，而是**完整的产品**：创意、界面、应用、后端、集成、测试、文档和发布。
+
+我的背景是航空航天级质量：2007 年起从事无损检测，经历 **PLD Space**（Miura 1）、**Bureau Veritas** 审核和 **SR Technics** —— 因此我以*零容忍*的态度做事：可追溯、可验证、结果可复现。
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**我构建什么**
+
+- 移动应用（iOS · Android）
+- 桌面软件（macOS · Windows）
+- 网络平台
+- AI 工具与语音智能体
+- 自动化与软件生态系统
+
+</td>
+<td width="50%" valign="top">
+
+**我的工作方式**
+
+`思考 → 设计 → 构建 → 测试 → 部署 → 改进`
+
+独立、有文档、能交付。我通过打造真实的产品来学习。
+
+</td>
+</tr>
+</table>
+
+<details open>
+<summary><b>🌐 Island Crew 生态系统 —— 人才、AI 办公室、餐厅、学院、媒体</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
+
+<sub>服务加那利群岛的人、企业与创新的一体化生态 —— Maxi OS 统筹由 60 个智能体、16 个部门组成的 AI 办公室。</sub>
+
+</div>
+
+</details>
+
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<a id="products"></a>
+<img src="../assets/sections/zh/products.svg" alt="02 Product lab" width="100%">
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../assets/projects/zh/enodeus.svg" alt="ENODEUS — PUBLISHED" width="100%"><br><a href="https://enodeus.ch"><b>打开 Enodeus →</b></a></td>
+<td width="50%" valign="top"><img src="../assets/projects/zh/island-crew.svg" alt="ISLAND CREW — PUBLISHED" width="100%"><br><a href="https://islandcrew.es"><b>打开 Island Crew →</b></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../assets/projects/zh/lebenslaufy.svg" alt="LEBENSLAUFY — PUBLISHED" width="100%"><br><a href="https://lebenslaufy.com"><b>打开 Lebenslaufy →</b></a></td>
+<td width="50%" valign="top"><img src="../assets/projects/zh/tomagua.svg" alt="TOMAGUA — PUBLISHED" width="100%"><br><sub>私有代码</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../assets/projects/zh/carbonuxis.svg" alt="CARBONUXIS — PUBLISHED" width="100%"><br><sub>私有代码</sub></td>
+<td width="50%" valign="top"><img src="../assets/projects/zh/carta-viva.svg" alt="CARTA VIVA — FINISHED" width="100%"><br><sub>私有代码</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../assets/projects/zh/ai-office.svg" alt="ISLAND CREW IA · CALL CENTER — BUILDING" width="100%"><br><sub>私有代码</sub></td>
+</tr>
+</table>
+
+<p align="center"><sub><b>产品世界 · 在线网站真实截图</b></sub></p>
+<table><tr><td width="50%"><a href="https://enodeus.ch"><img src="../assets/products/world-enodeus-c86d3a4f.svg" alt="ENODEUS" width="100%"></a></td><td width="50%"><a href="https://islandcrew.es"><img src="../assets/products/world-islandcrew-b9e3cdad.svg" alt="ISLAND CREW" width="100%"></a></td></tr><tr><td><a href="https://enodeus.ch"><img src="../assets/products/world-carbonuxis-2dbc994f.svg" alt="CARBONUXIS" width="100%"></a></td><td><a href="https://lebenslaufy.com"><img src="../assets/products/world-lebenslaufy-4c142fe9.svg" alt="LEBENSLAUFY" width="100%"></a></td></tr></table>
+
+<details open>
+<summary><b>📱 App Store 上 —— 我已发布的 iPhone 和 iPad 应用</b></summary>
+
+<br>
+
+<img src="../assets/screenshots/appstore.png" alt="App Store developer page: Island Crew, TOMAGUA, CARBONUXIS, Lebenslaufy, ENODEUS" width="720">
+
+</details>
+
+<sub>状态标签是真实的：它们来自 <code>data/projects.json</code>。“私有代码”表示产品存在，但源代码未公开。</sub>
+
+</div>
+
+<a id="radar"></a>
+<img src="../assets/sections/zh/radar.svg" alt="03 Project radar" width="100%">
+
+<div align="center">
+
+<img src="../assets/generated/zh/radar-3f787105.svg" alt="Project radar" width="100%">
+
+</div>
+
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<a id="building"></a>
+<img src="../assets/sections/zh/building.svg" alt="04 Currently building" width="100%">
+
+<div align="center">
+
+<img src="../assets/generated/zh/terminal.svg" alt="System status terminal (visual only)" width="100%">
+
+</div>
+
+**Island Crew IA — 呼叫中心软件与硬件。** 带 AI 语音前台的电话总机：接听来电、预约、起草需经店主批准的客户邮件，并通过仪表盘汇报。提供 macOS 和 Windows 安装程序。
+
+<details>
+<summary><b>📸 总机图库 —— 界面、硬件概念与宣传</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/screenshots/centralita-ui.jpg" alt="Island Crew AI Office: switchboard interface" width="100%">
+<img src="../assets/screenshots/centralita-ui-alt.jpg" alt="Island Crew AI Office: alternative layout" width="100%">
+
+<table>
+<tr>
+<td width="50%"><img src="../assets/screenshots/call-center-hardware.jpg" alt="Island Crew AI Call Center hardware concept" width="100%"></td>
+<td width="50%"><img src="../assets/screenshots/centralita-promo-en.jpg" alt="Island Crew Centralita promo (English)" width="100%"></td>
+</tr>
+<tr>
+<td colspan="2"><img src="../assets/screenshots/centralita-promo-es.jpg" alt="Island Crew Centralita promo (Spanish)" width="100%"></td>
+</tr>
+</table>
+
+<sub>硬件和宣传图为设计概念；界面是可运行的真实软件。</sub>
+
+</div>
+
+</details>
+
+<details>
+<summary><b>⚡ 探索方向与路线图</b></summary>
+
+<br>
+
+| 领域 | 方向 |
+|---|---|
+| 移动端 | 持续迭代已发布的应用；Carbonuxis Android 处于 QA 测试 |
+| 桌面 | 可下载的跨平台软件，一键安装 |
+| AI | 实用、真实的集成：语音智能体、摘要、日程 |
+| 自动化 | 消除重复工作，关键事项由人批准 |
+| 基础设施 | 可靠性、架构、发布自动化 |
+
+</details>
+
+<a id="pipeline"></a>
+<img src="../assets/sections/zh/pipeline.svg" alt="05 Engineering pipeline" width="100%">
+
+<div align="center">
+
+<img src="../assets/generated/zh/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
+
+</div>
+
+<details>
+<summary><b>▸ 流程图（Mermaid）</b></summary>
+
+```mermaid
+flowchart LR
+    A([IDEA]) --> B[RESEARCH] --> C[DESIGN] --> D[ARCHITECTURE] --> E[DEVELOP] --> F[TEST / QA] --> G[DEPLOY] --> H([ITERATE])
+    H -. feedback .-> A
+```
+
+</details>
+
+<details>
+<summary><b>▸ 工程原则</b></summary>
+
+<br>
+
+- **验证，而非假设。** 每个结论都先测试，再宣布完成。
+- **可追溯。** 源自无损检测领域：每个输出都能追溯到来源。
+- **人在回路。** 自动化提出建议；店主批准对外发出的内容。
+- **小步发布，真实交付。** 一个可用的版本胜过完美的计划。
+
+</details>
+
+<a id="stack"></a>
+<img src="../assets/sections/zh/stack.svg" alt="06 Tech stack" width="100%">
+
+<div align="center">
+
+<img src="../assets/generated/zh/orbit-7cc7526e.svg" alt="Technology orbit" width="100%">
+
+</div>
+
+<details>
+<summary><b>▸ 技术栈图标</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=swift,kotlin,python,ts,js,html&theme=dark" alt="Languages"><br>
+<img src="https://skillicons.dev/icons?i=fastapi,nextjs,firebase,supabase,sqlite,vercel&theme=dark" alt="Frameworks and services"><br>
+<img src="https://skillicons.dev/icons?i=git,github,xcode,androidstudio,vscode&theme=dark" alt="Tools">
+
+</div>
+
+</details>
+
+<div align="center">
+
+<sub>仅列出我真实仓库中出现的技术。</sub>
+
+</div>
+
+<a id="career"></a>
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>🧬 从无损检测员到软件构建者 —— 我的路径</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/generated/zh/journey-8b45bd34.svg" alt="Career journey from NDT inspector to software builder" width="100%">
+
+<br>
+
+<img src="../assets/generated/zh/cstats-440880f9.svg" alt="Career numbers: 19+ years in NDT, 300+ aircraft inspections, Miura 1, iOS app live" width="100%">
+
+</div>
+
+自 2007 年起，无损检测就是我的本行：焊缝、飞机发动机和火箭结构，足迹遍及阿根廷、西班牙和瑞士。在 **PLD Space**，我参与了西班牙首枚本土制造火箭 **Miura 1**，并成为第一位对其进行射线检测的阿根廷射线检测员。在 **SR Technics**，我对关键飞机部件完成了 **300 多次检测**。大约一年前，我开始转向软件：自学 Swift 和 SwiftUI，并发布了 **ENODEUS** —— 一款原生 iOS 应用，把我过去手工完成的检测工作自动化。同样的纪律，全新的材料。
+
+- 在航空航天、能源和制造业实操 VT、PT、MT、RT 和 UT
+- 依据 EASA、EN 4179、ISO 9001 和 ASME 要求工作：报告、不合格项、根因分析、审核
+- 现在：Swift、SwiftUI、Firebase 与 App Store 合规 —— 交付真实产品的习惯
+
+<div align="center">
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/standards-n-ab5c1dcb.svg"><img src="../assets/generated/zh/standards-4528c15b.svg" alt="标准与资质" width="100%"></picture>
+
+<br><br>
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/mapping-n-820424f0.svg"><img src="../assets/generated/zh/mapping-0ef77c10.svg" alt="What NDT methods taught me about code" width="100%"></picture>
+
+</div>
+
+<sub>PT = 渗透检测 · MT = 磁粉检测 · VT = 目视检测 · RT = 射线检测</sub>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="33%"><img src="../assets/screenshots/sr-1.jpg" alt="Fluorescent penetrant inspection of an engine component at SR Technics" width="100%"></td>
+<td width="33%"><img src="../assets/screenshots/sr-2.jpg" alt="At SR Technics Zürich with a jet engine" width="100%"></td>
+<td width="33%"><img src="../assets/screenshots/sr-3.jpg" alt="SR Technics FPI inspection line" width="100%"></td>
+</tr>
+</table>
+
+<sub>SR Technics，苏黎世：发动机部件的荧光渗透检测、发动机车间和 FPI 检测线。</sub>
+
+<table>
+<tr>
+<td width="25%"><img src="../assets/screenshots/pld-1.jpg" alt="Inspecting a rocket tank section at PLD Space" width="100%"></td>
+<td width="25%"><img src="../assets/screenshots/pld-2.jpg" alt="At the PLD Space workshop" width="100%"></td>
+<td width="25%"><img src="../assets/screenshots/pld-3.jpg" alt="Rocket launch" width="100%"></td>
+<td width="25%"><img src="../assets/screenshots/pld-4.jpg" alt="Rocket lifting off the launch rail" width="100%"></td>
+</tr>
+</table>
+
+<sub>我在 PLD Space 期间的照片：检查储箱段、车间和一次火箭发射。</sub>
+
+</div>
+
+</details>
+
+<a id="recommendations"></a>
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>⭐ 推荐 · 前同事怎么说</b></summary>
+
+<br>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="../assets/generated/recommendations.svg" alt="LinkedIn recommendations carousel" width="100%"></a>
+
+</div>
+
+来自 LinkedIn 的 14 条推荐，推荐人是我在无损检测、航空航天和 QA/QC 领域共事过的主管、同事和客户——分布在阿根廷、西班牙和瑞士，语言包括西班牙语、英语、德语和中文。
+
+<details>
+<summary><b>查看全部 14 条推荐</b></summary>
+
+<br>
+
+<table>
+<tr><td><img src="../assets/recommendations/rec-01.jpg" alt="LinkedIn recommendation 1" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-02.jpg" alt="LinkedIn recommendation 2" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-03.jpg" alt="LinkedIn recommendation 3" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-04.jpg" alt="LinkedIn recommendation 4" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-05.jpg" alt="LinkedIn recommendation 5" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-06.jpg" alt="LinkedIn recommendation 6" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-07.jpg" alt="LinkedIn recommendation 7" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-08.jpg" alt="LinkedIn recommendation 8" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-09.jpg" alt="LinkedIn recommendation 9" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-10.jpg" alt="LinkedIn recommendation 10" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-11.jpg" alt="LinkedIn recommendation 11" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+</table>
+
+</details>
+
+</details>
+
+<a id="podcast"></a>
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>🎙️ 播客 · Calidad sin Fronteras</b></summary>
+
+<br>
+
+<div align="center">
+
+<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"><img src="../assets/generated/podcast.svg" alt="Calidad sin Fronteras" width="100%"></a>
+
+我在 YouTube 上的西班牙语播客，讲真实的工业、检测、质量控制以及欧洲的技术岗位就业市场：技术人员如何成为可被录用的人选。
+
+<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"><img src="https://img.shields.io/badge/YouTube-观看播客-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube"></a>
+
+<details>
+<summary><b>全部剧集</b></summary>
+
+| # | 剧集 |
+|---|---|
+| 00 | [Bienvenidos al podcast](https://www.youtube.com/watch?v=LqQU8lL9cVo&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 01 | [El sistema no perdona](https://www.youtube.com/watch?v=tbm2Au2-phM&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 02 | [El filtro invisible](https://www.youtube.com/watch?v=LBs03kVhX3E&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 03 | [Ser bueno no es suficiente](https://www.youtube.com/watch?v=bqtiGF-wUbY&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 04 | [El problema no es la experiencia, es la traducción](https://www.youtube.com/watch?v=DbxV1kdkcX8&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 05 | [El punto donde todo se decide](https://www.youtube.com/watch?v=8Ud7pJu8JDE&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 06 | [La realidad actual y quién soy dentro del sistema](https://www.youtube.com/watch?v=jfjj6CJAAYI&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 07 | [Europa no está cerrada. Está esperando bien posicionado.](https://www.youtube.com/watch?v=A-QR1WckAmU&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 08 | [Salir de América no es un sueño. Es una estrategia de vida](https://www.youtube.com/watch?v=Y5U0opL1qpg&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 09 | [El error que te elimina antes de empezar](https://www.youtube.com/watch?v=MEayM_h2Mgc&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 10 | [LinkedIn no es una red social, es un filtro](https://www.youtube.com/watch?v=VKhVHCa9CLw&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 11 | [Cómo piensa realmente un recruiter en Europa](https://www.youtube.com/watch?v=1dXsgEwB6Tk&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 12 | [El sistema completo: de técnico a perfil contratable en Europa](https://www.youtube.com/watch?v=qfnIHvXez5w&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+
+</details>
+
+</div>
+
+</details>
+
+<a id="art"></a>
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>🎸 艺术的一面 · 音乐</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/generated/vinyl.svg" alt="Maximiliano Olmos — music" width="100%">
+
+在代码之前、也与代码并行的，是音乐：我从 2006 年至今的歌曲、专辑和视频。
+
+<p align="center"><b>视频</b></p>
+
+<table><tr><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=I5BnKNEUgRc"><img src="../assets/arte/video-hermetismo.jpg" alt="Hermetismo (Instrumental)" width="100%"></a><br><b>▶ Hermetismo (Instrumental)</b></td><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=8AjqDcd3RjM"><img src="../assets/arte/video-recopilacion.jpg" alt="Recopilación · Official Music Video (full album)" width="100%"></a><br><b>▶ Recopilación · Official Music Video (full album)</b></td></tr></table>
+
+<sub>▶ 点击视频即可在 YouTube 上播放。</sub>
+
+<p align="center"><b>专辑</b></p>
+
+<table><tr><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/migrante-2024"><img src="../assets/arte/disco-migrante.jpg" alt="MIGRANTE (2024)" width="100%"></a><br><sub><b>MIGRANTE (2024)</b></sub></td><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/alambrando-2025"><img src="../assets/arte/disco-alambrando.jpg" alt="ALAMBRANDO (2025)" width="100%"></a><br><sub><b>ALAMBRANDO (2025)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/malabares-2026"><img src="../assets/arte/disco-malabares.jpg" alt="MALABARES (2026)" width="100%"></a><br><sub><b>MALABARES (2026)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/les-therians"><img src="../assets/arte/disco-les-therians.jpg" alt="LES THERIANS" width="100%"></a><br><sub><b>LES THERIANS</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/berlin-buskers-2023"><img src="../assets/arte/disco-berlin-buskers.jpg" alt="BERLIN BUSKERS (2023)" width="100%"></a><br><sub><b>BERLIN BUSKERS (2023)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/unos-reggaes-2022"><img src="../assets/arte/disco-unos-reggaes.jpg" alt="UNOS REGGAES (2022)" width="100%"></a><br><sub><b>UNOS REGGAES (2022)</b></sub></td></tr></table>
+
+<p align="center"><a href="https://www.youtube.com/@maximilianoarte"><img src="https://img.shields.io/badge/YouTube-@maximilianoarte-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube"></a> <a href="https://maximilianoolmos.bandcamp.com"><img src="https://img.shields.io/badge/Bandcamp-全部专辑-1DA0C3?style=for-the-badge&logo=bandcamp&logoColor=white&labelColor=0D1117" alt="Bandcamp"></a></p>
+
+</div>
+
+</details>
+
+<a id="metrics"></a>
+<img src="../assets/sections/zh/metrics.svg" alt="07 Verified metrics" width="100%">
+
+<div align="center">
+
+<img src="../assets/generated/zh/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
+
+</div>
+
+<details>
+<summary><b>📦 公开仓库（自动生成）</b></summary>
+
+<br>
+
+- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>JavaScript · 2026-11-29</sub>
+- [`MyBrain`](https://github.com/MAXIMILIANOGROSS/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
+- [`island-crew-downloads`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
+- [`virtual-office`](https://github.com/MAXIMILIANOGROSS/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
+- [`islandcreativestudio`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
+- [`islandcrewsuite`](https://github.com/MAXIMILIANOGROSS/islandcrewsuite) — suite marketing <sub>Python · 2026-11-15</sub>
+- [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
+- [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
+
+<sub>GitHub Actions 最近更新： 2026-11-29 03:07 UTC</sub>
+
+</details>
+
+<a id="studio"></a>
+<img src="../assets/sections/zh/studio.svg" alt="08 Repo Studio" width="100%">
+
+<div align="center">
+
+<sub>每个仓库都有动态横幅、科技风 README 以及 7 种语言的页面。</sub>
+
+<table>
+<tr><td width="50%" valign="top"><img src="../assets/repos/islandcreativestudio.svg" alt="islandcreativestudio" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio"><b>islandcreativestudio →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/island-crew-ai-office.svg" alt="island-crew-ai-office" width="100%"><br><b>island-crew-ai-office</b> · <sub>私有代码</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/virtual-office.svg" alt="virtual-office" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/virtual-office"><b>virtual-office →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/cabrasbeat.svg" alt="cabrasbeat" width="100%"><br><b>cabrasbeat</b> · <sub>私有代码</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/island-crew-downloads.svg" alt="island-crew-downloads" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads"><b>island-crew-downloads →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/mybrain.svg" alt="MyBrain" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/MyBrain"><b>MyBrain →</b></a></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/meeting-booker-repo.svg" alt="meeting-booker-repo" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/meeting-booker-repo"><b>meeting-booker-repo →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/island-crew-web.svg" alt="island-crew-web" width="100%"><br><b>island-crew-web</b> · <sub>私有代码</sub></td></tr>
+</table>
+
+</div>
+
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<a id="lab"></a>
+<img src="../assets/sections/zh/lab.svg" alt="08 Open source and labs" width="100%">
+
+
+- **ENODEUS** `SaaS 套件` — 面向企业的 SaaS 套件：为 15 个工业领域的流程与质量检测实现数字化。 · [网站](https://enodeus.ch)
+- **MyBrain** `开源 · MIT` — 第二个自己：观察真实数据，每天提出一项行动，等待批准并持续学习。 · [仓库](https://github.com/MAXIMILIANOGROSS/MyBrain)
+- **Virtual Office** `开源` — 拥有 43 个 AI 智能体的 3D 虚拟办公室。基于 Next.js + Supabase 的空白模板。 · [仓库](https://github.com/MAXIMILIANOGROSS/virtual-office)
+- **Island Crew Suite** `发行版` — 面向餐厅的 Mac / Windows 自安装营销套件。下载以 release 形式发布。 · [仓库](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/gravity-n-f40e6ff8.svg"><img src="../assets/generated/zh/gravity-f671bd03.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/devlog-n-c88a838f.svg"><img src="../assets/generated/zh/devlog-a9807fff.svg" alt="Development log" width="100%"></picture>
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/telemetry-n-0edd0875.svg"><img src="../assets/generated/zh/telemetry-20dd564d.svg" alt="Development telemetry" width="100%"></picture>
+
+<details>
+<summary><b>🎧 软件之外</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/screenshots/cabra-beats.jpg" alt="Cabra Beats DJ goat in the studio" width="48%"> <img src="../assets/screenshots/dj-goat.png" alt="DJ goat" width="22%"> <img src="../assets/screenshots/mascot.png" alt="Island Crew call-center goat" width="22%">
+
+</div>
+
+音乐制作、声音设计、视觉概念与品牌 —— 包括 **Cabra Beats**，一款面向企业广告歌和歌曲的 AI 辅助音乐创作工具。技术思维与创造力结合。
+
+<a href="https://www.youtube.com/@IslandCrewYT"><img src="https://img.shields.io/badge/CABRA_BEATS_·_YOUTUBE-@IslandCrewYT-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a> <sub>自动化频道 —— 由 Cabra Beats 发布的歌曲和广告歌。</sub>
+
+</details>
+
+<details>
+<summary><code>sudo reveal_more</code></summary>
+
+<br>
+
+```text
+[sudo] password for maximiliano: ********
+Access granted.
+
+> This profile is generated by its own scripts (scripts/build.py).
+> Every number above is pulled from the GitHub API — or it isn't shown.
+> Fun fact: the radar sweeps once every 12 seconds. Nobody asked, it just felt right.
+> The next build is already running. Check back soon.
+```
+
+</details>
+
+<a id="connect"></a>
+<img src="../assets/sections/zh/connect.svg" alt="09 Connect" width="100%">
+
+<div align="center">
+
+**想一起做点有意义的事吗？**<br>
+欢迎远程工作机会、软件合作和有趣的项目 —— 希腊 / 欧盟。
+
+<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://github.com/MAXIMILIANOGROSS"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://enodeus.ch"><img src="https://img.shields.io/badge/ENODEUS-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=black"></a>
+<a href="https://islandcrew.es"><img src="https://img.shields.io/badge/ISLANDCREW.ES-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00D4FF"></a>
+<a href="https://www.youtube.com/@IslandCrewYT"><img src="https://img.shields.io/badge/YOUTUBE-@IslandCrewYT-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+<a href="https://lebenslaufy.com"><img src="https://img.shields.io/badge/LEBENSLAUFY.COM-D32F2F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+
+<img src="../assets/branding/zh/footer.svg" alt="Think. Build. Ship. Evolve." width="100%">
+
+</div>
+
+

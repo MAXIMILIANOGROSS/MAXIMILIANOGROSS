@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Fetch REAL public repository data from the GitHub API -> data/repos.json (no invented numbers)."""
 import json, os, subprocess, sys, urllib.request, datetime, pathlib
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-OWNER = json.loads((ROOT / "data/projects.json").read_text())["owner"]
+ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
+OWNER = json.loads((ROOT / "generator/data/projects.json").read_text())["owner"]
 
 def token():
     t = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -53,6 +53,6 @@ def main():
                     "release": ({"tag": rel["tag_name"], "name": rel["name"], "url": rel["html_url"], "date": rel["published_at"]} if rel else None)})
     data = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
             "public_repos": out, "languages": dict(sorted(langs.items(), key=lambda kv: -kv[1]))}
-    (ROOT / "data/repos.json").write_text(json.dumps(data, indent=1, ensure_ascii=False))
+    (ROOT / "generator/data/repos.json").write_text(json.dumps(data, indent=1, ensure_ascii=False))
     print(f"{len(out)} public repos, {len(langs)} languages")
 main()

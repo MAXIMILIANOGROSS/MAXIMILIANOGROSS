@@ -3,12 +3,12 @@ import re
 """Generates every SVG asset + README.md from data/*.json. No external services needed for assets."""
 import json, math, pathlib, textwrap, datetime, random
 from xml.sax.saxutils import escape as esc
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-import sys; sys.path.insert(0, str(ROOT / "scripts")); import anim, i18n, i18n_art
+ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
+import sys; sys.path.insert(0, str(ROOT / "generator/scripts")); import anim, i18n, i18n_art
 from i18n_extra import E as _EX
 import i18n_recs, recs, arte
-P = json.loads((ROOT / "data/projects.json").read_text())
-try: R = json.loads((ROOT / "data/repos.json").read_text())
+P = json.loads((ROOT / "generator/data/projects.json").read_text())
+try: R = json.loads((ROOT / "generator/data/repos.json").read_text())
 except FileNotFoundError: R = {"generated": "", "public_repos": [], "languages": {}}
 MONO = "'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace"
 SANS = "'Segoe UI',Helvetica,Arial,sans-serif"
@@ -20,7 +20,7 @@ DEFS = f'''<defs>
 <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="{C['line']}" stroke-width="1" opacity=".5"/></pattern>
 </defs>'''
 import json as _json, datetime as _dt
-METRICS = _json.loads((ROOT / "data/metrics.json").read_text(encoding="utf-8"))
+METRICS = _json.loads((ROOT / "generator/data/metrics.json").read_text(encoding="utf-8"))
 
 def svg(w, h, body, label):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{esc(label)}">{DEFS}{body}</svg>'
@@ -336,7 +336,7 @@ def journey(lg):
     title, nt, st, roles, places, sw1, sw2, miura, srx = i18n.J[lg]; st = i18n.IND[lg]
     W, H = 1200, 450
     X = lambda y: 70 + (y - 2007) / 19.95 * 1060
-    _cj = _json.loads((ROOT / "data/career.json").read_text(encoding="utf-8"))
+    _cj = _json.loads((ROOT / "generator/data/career.json").read_text(encoding="utf-8"))
     _extra = {"miura": miura, "sr": srx}
     segs = [(s["name"], s["start"], s["end"], places[s["place"]], s["methods"], roles[s["role"]], C.get(s["color"], s["color"]), s["row"], _extra.get(s.get("extra"))) for s in _cj["stages"]]
     o = [f'<defs><filter id="jg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><defs><clipPath id="jc"><rect width="{W}" height="{H}" rx="14"/></clipPath></defs><g clip-path="url(#jc)">',
@@ -717,7 +717,7 @@ def main():
     recs.build(); arte.build()
     for _l, _v in i18n_recs.R.items():
         if _l in i18n.T: i18n.T[_l].update(_v)
-    tpl0 = (ROOT / "templates/README.tpl.md").read_text(encoding="utf-8")
+    tpl0 = (ROOT / "generator/templates/README.tpl.md").read_text(encoding="utf-8")
     for lg, short, fname in i18n.LANGS:
         T = i18n.T[lg]; pd = "" if lg == "en" else lg + "/"
         cards = [P["projects"][i:i+2] for i in range(0, len(P["projects"]), 2)]
@@ -745,6 +745,11 @@ def main():
                      "{{GRID}}": grid, "{{STUDIO}}": studio_grid(T), "{{LAB}}": lab, "{{REPOS}}": repo_table(), "{{SNAKE}}": snake, "{{UPDATED}}": R.get("generated", "pending first workflow run"), "{{OWNER}}": P["owner"], "{{PODCAST}}": arte.podcast_md(T), "{{ARTE}}": arte.arte_md(T), "{{RECS_ALL}}": "<table>\n" + "".join(f'<tr><td><img src="assets/recommendations/rec-{i:02d}.jpg" alt="LinkedIn recommendation {i}" width="100%"></td></tr>\n' for i in range(1, 15)) + "</table>",
                      "{{LINKEDIN}}": P["contact"]["linkedin"], "{{SITE}}": P["contact"]["site"]}.items(): out = out.replace(k, v)
         out = re.sub(r"\{\{t\.(\w+)\}\}", lambda m: T[m.group(1)], out)
+        if "/" in fname:  # traducciones en lang/: rutas relativas un nivel arriba
+            out = re.sub(r'((?:src|srcset|href)=")(assets/)', r'\1../\2', out)
+            out = re.sub(r'(srcset="[^"]*?), (assets/)', r'\1, ../\2', out)
+            out = out.replace('href="README.md"', 'href="../README.md"').replace('href="lang/', 'href="')
+            out = re.sub(r'\]\((assets/)', r'](../\1', out)
         write(fname, out)
     print("built", len(i18n.LANGS), "languages")
 main(); prune_assets()

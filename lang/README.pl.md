@@ -1,0 +1,534 @@
+<!-- GENERATED FILE: edit templates/README.tpl.md, scripts/i18n.py and data/*.json, then run `python3 scripts/build.py`. -->
+<div align="center">
+
+<p>🌐 <a href="../README.md"><img src="https://img.shields.io/badge/English-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="English"></a> <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Español"></a> <a href="README.de.md"><img src="https://img.shields.io/badge/Deutsch-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Deutsch"></a> <a href="README.it.md"><img src="https://img.shields.io/badge/Italiano-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Italiano"></a> <a href="README.fr.md"><img src="https://img.shields.io/badge/Fran%C3%A7ais-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Français"></a> <a href="README.zh.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="中文"></a> <a href="README.ar.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="العربية"></a> <a href="README.pt.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Português"></a> <a href="README.pl.md"><img src="https://img.shields.io/badge/Polski-00D4FF?style=flat-square&labelColor=0D1117&logoColor=black" alt="Polski"></a> <a href="README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Русский"></a> </p>
+
+<img src="../assets/branding/pl/hero-e49f9027.svg" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
+
+<a href="#about"><img src="../assets/generated/pl/nav-about-ce130a1e.svg" alt="O MNIE" height="44"></a>&nbsp;<a href="#products"><img src="../assets/generated/pl/nav-products-553adbe2.svg" alt="PRODUKTY" height="44"></a>&nbsp;<a href="#radar"><img src="../assets/generated/pl/nav-radar-f5d9c80f.svg" alt="RADAR" height="44"></a>&nbsp;<a href="#building"><img src="../assets/generated/pl/nav-building-70d42145.svg" alt="W BUDOWIE" height="44"></a>&nbsp;<a href="#career"><img src="../assets/generated/pl/nav-career-83686b16.svg" alt="KARIERA" height="44"></a>&nbsp;<a href="#metrics"><img src="../assets/generated/pl/nav-metrics-a524c1c0.svg" alt="METRYKI" height="44"></a>&nbsp;<a href="#connect"><img src="../assets/generated/pl/nav-connect-5bd3f515.svg" alt="KONTAKT" height="44"></a>
+
+**Zamieniam pomysły w oprogramowanie.**<br>
+Aplikacje · oprogramowanie desktopowe · platformy webowe · AI i automatyzacja — od koncepcji do wdrożenia.
+
+<sub><i>Badałem spoiny, silniki lotnicze i rakiety. Teraz badam kod.</i></sub>
+
+<br><br>
+<img src="../assets/generated/pl/ticker.svg" alt="Live status ticker" width="100%">
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+</div>
+
+
+
+<a id="about"></a>
+<img src="../assets/sections/pl/about.svg" alt="01 About" width="100%">
+
+<div align="center">
+
+<img src="../assets/branding/photo-about.jpg" alt="Maximiliano Olmos Sánchez" width="200">
+
+</div>
+
+Jestem niezależnym programistą i twórcą produktów. Nie dostarczam pojedynczych funkcji — dostarczam **kompletne produkty**: pomysł, interfejs, aplikację, backend, integracje, testy, dokumentację i wydanie.
+
+Pochodzę z jakości na poziomie lotniczym: NDT od 2007 roku, **PLD Space** (Miura 1), audyty **Bureau Veritas** i **SR Technics** — dlatego buduję z nastawieniem *zero tolerancji*: identyfikowalność, weryfikacja, powtarzalne wyniki.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**CO BUDUJĘ**
+
+- Aplikacje mobilne (iOS · Android)
+- Oprogramowanie desktopowe (macOS · Windows)
+- Platformy webowe
+- Narzędzia AI i agenci głosowi
+- Automatyzacja i ekosystemy oprogramowania
+
+</td>
+<td width="50%" valign="top">
+
+**JAK PRACUJĘ**
+
+`Myśl → Projektuj → Buduj → Testuj → Wdrażaj → Ulepszaj`
+
+Niezależnie, udokumentowane, dostarczone. Uczę się, tworząc prawdziwe produkty.
+
+</td>
+</tr>
+</table>
+
+<details open>
+<summary><b>🌐 Ekosystem Island Crew — talenty, biuro AI, restauracje, akademia, media</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
+
+<sub>Jeden ekosystem dla ludzi, biznesu i innowacji na Wyspach Kanaryjskich — Maxi OS koordynuje Biuro AI z 60 agentami w 16 działach.</sub>
+
+</div>
+
+</details>
+
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<a id="products"></a>
+<img src="../assets/sections/pl/products.svg" alt="02 Product lab" width="100%">
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../assets/projects/pl/enodeus.svg" alt="ENODEUS — PUBLISHED" width="100%"><br><a href="https://enodeus.ch"><b>Otwórz Enodeus →</b></a></td>
+<td width="50%" valign="top"><img src="../assets/projects/pl/island-crew.svg" alt="ISLAND CREW — PUBLISHED" width="100%"><br><a href="https://islandcrew.es"><b>Otwórz Island Crew →</b></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../assets/projects/pl/lebenslaufy.svg" alt="LEBENSLAUFY — PUBLISHED" width="100%"><br><a href="https://lebenslaufy.com"><b>Otwórz Lebenslaufy →</b></a></td>
+<td width="50%" valign="top"><img src="../assets/projects/pl/tomagua.svg" alt="TOMAGUA — PUBLISHED" width="100%"><br><sub>kod prywatny</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../assets/projects/pl/carbonuxis.svg" alt="CARBONUXIS — PUBLISHED" width="100%"><br><sub>kod prywatny</sub></td>
+<td width="50%" valign="top"><img src="../assets/projects/pl/carta-viva.svg" alt="CARTA VIVA — FINISHED" width="100%"><br><sub>kod prywatny</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../assets/projects/pl/ai-office.svg" alt="ISLAND CREW IA · CALL CENTER — BUILDING" width="100%"><br><sub>kod prywatny</sub></td>
+</tr>
+</table>
+
+<p align="center"><sub><b>ŚWIATY PRODUKTÓW · PRAWDZIWE ZRZUTY DZIAŁAJĄCYCH STRON</b></sub></p>
+<table><tr><td width="50%"><a href="https://enodeus.ch"><img src="../assets/products/world-enodeus-c86d3a4f.svg" alt="ENODEUS" width="100%"></a></td><td width="50%"><a href="https://islandcrew.es"><img src="../assets/products/world-islandcrew-b9e3cdad.svg" alt="ISLAND CREW" width="100%"></a></td></tr><tr><td><a href="https://enodeus.ch"><img src="../assets/products/world-carbonuxis-2dbc994f.svg" alt="CARBONUXIS" width="100%"></a></td><td><a href="https://lebenslaufy.com"><img src="../assets/products/world-lebenslaufy-4c142fe9.svg" alt="LEBENSLAUFY" width="100%"></a></td></tr></table>
+
+<details open>
+<summary><b>📱 W App Store — moje opublikowane aplikacje na iPhone i iPad</b></summary>
+
+<br>
+
+<img src="../assets/screenshots/appstore.png" alt="App Store developer page: Island Crew, TOMAGUA, CARBONUXIS, Lebenslaufy, ENODEUS" width="720">
+
+</details>
+
+<sub>Statusy są uczciwe: pochodzą z <code>data/projects.json</code>. „Kod prywatny” oznacza, że produkt istnieje, ale kod nie jest publiczny.</sub>
+
+</div>
+
+<a id="radar"></a>
+<img src="../assets/sections/pl/radar.svg" alt="03 Project radar" width="100%">
+
+<div align="center">
+
+<img src="../assets/generated/pl/radar-ad4cab2d.svg" alt="Project radar" width="100%">
+
+</div>
+
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<a id="building"></a>
+<img src="../assets/sections/pl/building.svg" alt="04 Currently building" width="100%">
+
+<div align="center">
+
+<img src="../assets/generated/pl/terminal.svg" alt="System status terminal (visual only)" width="100%">
+
+</div>
+
+**Island Crew IA — Call Center Software & Hardware.** Centrala telefoniczna z głosową recepcjonistką AI: odbiera połączenia, umawia wizyty, przygotowuje e-maile do klientów zatwierdzane przez właściciela i raportuje na pulpitach. Instalatory dla macOS i Windows.
+
+<details>
+<summary><b>📸 Galeria call center — interfejs, koncepcja sprzętu i marketing</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/screenshots/centralita-ui.jpg" alt="Island Crew AI Office: switchboard interface" width="100%">
+<img src="../assets/screenshots/centralita-ui-alt.jpg" alt="Island Crew AI Office: alternative layout" width="100%">
+
+<table>
+<tr>
+<td width="50%"><img src="../assets/screenshots/call-center-hardware.jpg" alt="Island Crew AI Call Center hardware concept" width="100%"></td>
+<td width="50%"><img src="../assets/screenshots/centralita-promo-en.jpg" alt="Island Crew Centralita promo (English)" width="100%"></td>
+</tr>
+<tr>
+<td colspan="2"><img src="../assets/screenshots/centralita-promo-es.jpg" alt="Island Crew Centralita promo (Spanish)" width="100%"></td>
+</tr>
+</table>
+
+<sub>Obrazy sprzętu i marketingu to koncepcje projektowe; interfejs to działające oprogramowanie.</sub>
+
+</div>
+
+</details>
+
+<details>
+<summary><b>⚡ Obszary eksploracji i plan rozwoju</b></summary>
+
+<br>
+
+| Obszar | Kierunek |
+|---|---|
+| Mobile | Rozwój opublikowanych aplikacji; Carbonuxis Android w testach QA |
+| Desktop | Wieloplatformowe oprogramowanie z instalatorami na jedno kliknięcie |
+| AI | Użyteczne, realne integracje: agenci głosowi, podsumowania, terminarze |
+| Automatyzacja | Usuwać powtarzalną pracę, a to, co ważne, zatwierdza człowiek |
+| Infrastruktura | Niezawodność, architektura, automatyzacja wydań |
+
+</details>
+
+<a id="pipeline"></a>
+<img src="../assets/sections/pl/pipeline.svg" alt="05 Engineering pipeline" width="100%">
+
+<div align="center">
+
+<img src="../assets/generated/pl/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
+
+</div>
+
+<details>
+<summary><b>▸ Proces jako diagram (Mermaid)</b></summary>
+
+```mermaid
+flowchart LR
+    A([IDEA]) --> B[RESEARCH] --> C[DESIGN] --> D[ARCHITECTURE] --> E[DEVELOP] --> F[TEST / QA] --> G[DEPLOY] --> H([ITERATE])
+    H -. feedback .-> A
+```
+
+</details>
+
+<details>
+<summary><b>▸ Zasady inżynierskie</b></summary>
+
+<br>
+
+- **Weryfikuj, nie zakładaj.** Każde twierdzenie jest testowane, zanim uznam je za gotowe.
+- **Identyfikowalność.** Ze świata NDT: każdy wynik można prześledzić do źródła.
+- **Człowiek w pętli.** Automatyzacja proponuje; właściciel zatwierdza, co wychodzi.
+- **Wydawaj małe, wydawaj prawdziwe.** Działające wydanie jest lepsze niż idealny plan.
+
+</details>
+
+<a id="stack"></a>
+<img src="../assets/sections/pl/stack.svg" alt="06 Tech stack" width="100%">
+
+<div align="center">
+
+<img src="../assets/generated/pl/orbit-d9979cfa.svg" alt="Technology orbit" width="100%">
+
+</div>
+
+<details>
+<summary><b>▸ Stos jako ikony</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=swift,kotlin,python,ts,js,html&theme=dark" alt="Languages"><br>
+<img src="https://skillicons.dev/icons?i=fastapi,nextjs,firebase,supabase,sqlite,vercel&theme=dark" alt="Frameworks and services"><br>
+<img src="https://skillicons.dev/icons?i=git,github,xcode,androidstudio,vscode&theme=dark" alt="Tools">
+
+</div>
+
+</details>
+
+<div align="center">
+
+<sub>Tylko technologie, które występują w moich prawdziwych repozytoriach.</sub>
+
+</div>
+
+<a id="career"></a>
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>🧬 Od inspektora NDT do twórcy oprogramowania — moja droga</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/generated/pl/journey-8e72028c.svg" alt="Career journey from NDT inspector to software builder" width="100%">
+
+<br>
+
+<img src="../assets/generated/pl/cstats-0fd07d63.svg" alt="Career numbers: 19+ years in NDT, 300+ aircraft inspections, Miura 1, iOS app live" width="100%">
+
+</div>
+
+NDT to mój zawód od 2007 roku: spoiny, silniki lotnicze i konstrukcje rakiet w Argentynie, Hiszpanii i Szwajcarii. W **PLD Space** pracowałem przy **Miura 1** — pierwszej rakiecie zbudowanej w Hiszpanii — i jako pierwszy argentyński radiograf wykonywałem na niej badania radiograficzne. W **SR Technics** przeprowadziłem **ponad 300 inspekcji krytycznych elementów samolotów**. Około rok temu zacząłem przejście do oprogramowania: sam nauczyłem się Swift i SwiftUI i wydałem **ENODEUS**, natywną aplikację iOS, która automatyzuje pracę inspekcyjną, którą kiedyś wykonywałem ręcznie. Ta sama dyscyplina, nowy materiał.
+
+- Praktyczne VT, PT, MT, RT i UT w lotnictwie, energetyce i przemyśle
+- Praca według wymagań EASA, EN 4179, ISO 9001 i ASME: raporty, niezgodności, analiza przyczyn, audyty
+- Teraz: Swift, SwiftUI, Firebase i zgodność z App Store — nawyki wydawania prawdziwego produktu
+
+<div align="center">
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/standards-n-fd78e06a.svg"><img src="../assets/generated/pl/standards-be2eee39.svg" alt="Normy i uprawnienia" width="100%"></picture>
+
+<br><br>
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/mapping-n-2d95139b.svg"><img src="../assets/generated/pl/mapping-cd40c63d.svg" alt="What NDT methods taught me about code" width="100%"></picture>
+
+</div>
+
+<sub>PT = penetracyjne · MT = magnetyczno-proszkowe · VT = wizualne · RT = radiografia</sub>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="33%"><img src="../assets/screenshots/sr-1.jpg" alt="Fluorescent penetrant inspection of an engine component at SR Technics" width="100%"></td>
+<td width="33%"><img src="../assets/screenshots/sr-2.jpg" alt="At SR Technics Zürich with a jet engine" width="100%"></td>
+<td width="33%"><img src="../assets/screenshots/sr-3.jpg" alt="SR Technics FPI inspection line" width="100%"></td>
+</tr>
+</table>
+
+<sub>SR Technics, Zurych: badanie penetracyjne fluorescencyjne elementu silnika, hala silników i linia FPI.</sub>
+
+<table>
+<tr>
+<td width="25%"><img src="../assets/screenshots/pld-1.jpg" alt="Inspecting a rocket tank section at PLD Space" width="100%"></td>
+<td width="25%"><img src="../assets/screenshots/pld-2.jpg" alt="At the PLD Space workshop" width="100%"></td>
+<td width="25%"><img src="../assets/screenshots/pld-3.jpg" alt="Rocket launch" width="100%"></td>
+<td width="25%"><img src="../assets/screenshots/pld-4.jpg" alt="Rocket lifting off the launch rail" width="100%"></td>
+</tr>
+</table>
+
+<sub>Zdjęcia z PLD Space: kontrola sekcji zbiornika, warsztat i start rakiety.</sub>
+
+</div>
+
+</details>
+
+<a id="recommendations"></a>
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>⭐ Rekomendacje · co mówią moi byli współpracownicy</b></summary>
+
+<br>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="../assets/generated/recommendations.svg" alt="LinkedIn recommendations carousel" width="100%"></a>
+
+</div>
+
+Czternaście rekomendacji na LinkedIn od przełożonych, członków zespołu i klientów, z którymi pracowałem w badaniach nieniszczących, lotnictwie i QA/QC — w Argentynie, Hiszpanii i Szwajcarii, po hiszpańsku, angielsku, niemiecku i chińsku.
+
+<details>
+<summary><b>Zobacz wszystkie 14 rekomendacji</b></summary>
+
+<br>
+
+<table>
+<tr><td><img src="../assets/recommendations/rec-01.jpg" alt="LinkedIn recommendation 1" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-02.jpg" alt="LinkedIn recommendation 2" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-03.jpg" alt="LinkedIn recommendation 3" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-04.jpg" alt="LinkedIn recommendation 4" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-05.jpg" alt="LinkedIn recommendation 5" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-06.jpg" alt="LinkedIn recommendation 6" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-07.jpg" alt="LinkedIn recommendation 7" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-08.jpg" alt="LinkedIn recommendation 8" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-09.jpg" alt="LinkedIn recommendation 9" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-10.jpg" alt="LinkedIn recommendation 10" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-11.jpg" alt="LinkedIn recommendation 11" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+</table>
+
+</details>
+
+</details>
+
+<a id="podcast"></a>
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>🎙️ Podcast · Calidad sin Fronteras</b></summary>
+
+<br>
+
+<div align="center">
+
+<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"><img src="../assets/generated/podcast.svg" alt="Calidad sin Fronteras" width="100%"></a>
+
+Mój podcast na YouTube (po hiszpańsku) o prawdziwym przemyśle, inspekcji, kontroli jakości i technicznym rynku pracy w Europie: jak technik staje się kandydatem, którego chce się zatrudnić.
+
+<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"><img src="https://img.shields.io/badge/YouTube-Obejrzyj%20podcast-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube"></a>
+
+<details>
+<summary><b>Wszystkie odcinki</b></summary>
+
+| # | Odcinek |
+|---|---|
+| 00 | [Bienvenidos al podcast](https://www.youtube.com/watch?v=LqQU8lL9cVo&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 01 | [El sistema no perdona](https://www.youtube.com/watch?v=tbm2Au2-phM&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 02 | [El filtro invisible](https://www.youtube.com/watch?v=LBs03kVhX3E&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 03 | [Ser bueno no es suficiente](https://www.youtube.com/watch?v=bqtiGF-wUbY&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 04 | [El problema no es la experiencia, es la traducción](https://www.youtube.com/watch?v=DbxV1kdkcX8&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 05 | [El punto donde todo se decide](https://www.youtube.com/watch?v=8Ud7pJu8JDE&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 06 | [La realidad actual y quién soy dentro del sistema](https://www.youtube.com/watch?v=jfjj6CJAAYI&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 07 | [Europa no está cerrada. Está esperando bien posicionado.](https://www.youtube.com/watch?v=A-QR1WckAmU&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 08 | [Salir de América no es un sueño. Es una estrategia de vida](https://www.youtube.com/watch?v=Y5U0opL1qpg&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 09 | [El error que te elimina antes de empezar](https://www.youtube.com/watch?v=MEayM_h2Mgc&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 10 | [LinkedIn no es una red social, es un filtro](https://www.youtube.com/watch?v=VKhVHCa9CLw&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 11 | [Cómo piensa realmente un recruiter en Europa](https://www.youtube.com/watch?v=1dXsgEwB6Tk&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+| 12 | [El sistema completo: de técnico a perfil contratable en Europa](https://www.youtube.com/watch?v=qfnIHvXez5w&list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o) |
+
+</details>
+
+</div>
+
+</details>
+
+<a id="art"></a>
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<details open>
+<summary><b>🎸 Strona artystyczna · muzyka</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/generated/vinyl.svg" alt="Maximiliano Olmos — music" width="100%">
+
+Przed kodem i obok niego jest muzyka: moje piosenki, albumy i teledyski, od 2006 roku do dziś.
+
+<p align="center"><b>Teledyski</b></p>
+
+<table><tr><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=I5BnKNEUgRc"><img src="../assets/arte/video-hermetismo.jpg" alt="Hermetismo (Instrumental)" width="100%"></a><br><b>▶ Hermetismo (Instrumental)</b></td><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=8AjqDcd3RjM"><img src="../assets/arte/video-recopilacion.jpg" alt="Recopilación · Official Music Video (full album)" width="100%"></a><br><b>▶ Recopilación · Official Music Video (full album)</b></td></tr></table>
+
+<sub>▶ Kliknij teledysk, aby odtworzyć go na YouTube.</sub>
+
+<p align="center"><b>Albumy</b></p>
+
+<table><tr><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/migrante-2024"><img src="../assets/arte/disco-migrante.jpg" alt="MIGRANTE (2024)" width="100%"></a><br><sub><b>MIGRANTE (2024)</b></sub></td><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/alambrando-2025"><img src="../assets/arte/disco-alambrando.jpg" alt="ALAMBRANDO (2025)" width="100%"></a><br><sub><b>ALAMBRANDO (2025)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/malabares-2026"><img src="../assets/arte/disco-malabares.jpg" alt="MALABARES (2026)" width="100%"></a><br><sub><b>MALABARES (2026)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/les-therians"><img src="../assets/arte/disco-les-therians.jpg" alt="LES THERIANS" width="100%"></a><br><sub><b>LES THERIANS</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/berlin-buskers-2023"><img src="../assets/arte/disco-berlin-buskers.jpg" alt="BERLIN BUSKERS (2023)" width="100%"></a><br><sub><b>BERLIN BUSKERS (2023)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/unos-reggaes-2022"><img src="../assets/arte/disco-unos-reggaes.jpg" alt="UNOS REGGAES (2022)" width="100%"></a><br><sub><b>UNOS REGGAES (2022)</b></sub></td></tr></table>
+
+<p align="center"><a href="https://www.youtube.com/@maximilianoarte"><img src="https://img.shields.io/badge/YouTube-@maximilianoarte-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube"></a> <a href="https://maximilianoolmos.bandcamp.com"><img src="https://img.shields.io/badge/Bandcamp-wszystkie%20albumy-1DA0C3?style=for-the-badge&logo=bandcamp&logoColor=white&labelColor=0D1117" alt="Bandcamp"></a></p>
+
+</div>
+
+</details>
+
+<a id="metrics"></a>
+<img src="../assets/sections/pl/metrics.svg" alt="07 Verified metrics" width="100%">
+
+<div align="center">
+
+<img src="../assets/generated/pl/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
+
+</div>
+
+<details>
+<summary><b>📦 Publiczne repozytoria (generowane automatycznie)</b></summary>
+
+<br>
+
+- [`meeting-booker-repo`](https://github.com/MAXIMILIANOGROSS/meeting-booker-repo) <sub>JavaScript · 2026-11-29</sub>
+- [`MyBrain`](https://github.com/MAXIMILIANOGROSS/MyBrain) — Your second self: observes real data, proposes one action a day, waits for your approval, and learns. Free, MIT <sub>Python · 2026-11-29</sub>
+- [`island-crew-downloads`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads) <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
+- [`virtual-office`](https://github.com/MAXIMILIANOGROSS/virtual-office) — Oficina virtual 3D con 43 agentes de IA. Plantilla en blanco, Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
+- [`islandcreativestudio`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio) — Conector to After Effects 2025 <sub>JavaScript · [`v0.1.0`](https://github.com/MAXIMILIANOGROSS/islandcreativestudio/releases/tag/v0.1.0) · 2026-11-29</sub>
+- [`islandcrewsuite`](https://github.com/MAXIMILIANOGROSS/islandcrewsuite) — suite marketing <sub>Python · 2026-11-15</sub>
+- [`carbon-is-android`](https://github.com/MAXIMILIANOGROSS/carbon-is-android) — carbonáis para android <sub>— · 2026-09-24</sub>
+- [`island-crew-legal`](https://github.com/MAXIMILIANOGROSS/island-crew-legal) <sub>— · 2026-09-21</sub>
+
+<sub>Ostatnio odświeżone przez GitHub Actions: 2026-11-29 03:07 UTC</sub>
+
+</details>
+
+<a id="studio"></a>
+<img src="../assets/sections/pl/studio.svg" alt="08 Repo Studio" width="100%">
+
+<div align="center">
+
+<sub>Każde repozytorium ma animowany baner, techniczne README i strony w 7 językach.</sub>
+
+<table>
+<tr><td width="50%" valign="top"><img src="../assets/repos/islandcreativestudio.svg" alt="islandcreativestudio" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio"><b>islandcreativestudio →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/island-crew-ai-office.svg" alt="island-crew-ai-office" width="100%"><br><b>island-crew-ai-office</b> · <sub>kod prywatny</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/virtual-office.svg" alt="virtual-office" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/virtual-office"><b>virtual-office →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/cabrasbeat.svg" alt="cabrasbeat" width="100%"><br><b>cabrasbeat</b> · <sub>kod prywatny</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/island-crew-downloads.svg" alt="island-crew-downloads" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads"><b>island-crew-downloads →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/mybrain.svg" alt="MyBrain" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/MyBrain"><b>MyBrain →</b></a></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/meeting-booker-repo.svg" alt="meeting-booker-repo" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/meeting-booker-repo"><b>meeting-booker-repo →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/island-crew-web.svg" alt="island-crew-web" width="100%"><br><b>island-crew-web</b> · <sub>kod prywatny</sub></td></tr>
+</table>
+
+</div>
+
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
+
+<a id="lab"></a>
+<img src="../assets/sections/pl/lab.svg" alt="08 Open source and labs" width="100%">
+
+
+- **ENODEUS** `PAKIET SaaS` — Pakiet SaaS dla firm: cyfryzuje procesy i kontrole jakości w 15 branżach. · [strona](https://enodeus.ch)
+- **MyBrain** `OPEN SOURCE · MIT` — Drugie ja: obserwuje prawdziwe dane, proponuje jedno działanie dziennie, czeka na zgodę i się uczy. · [repo](https://github.com/MAXIMILIANOGROSS/MyBrain)
+- **Virtual Office** `OPEN SOURCE` — Wirtualne biuro 3D z 43 agentami AI. Pusty szablon na Next.js + Supabase. · [repo](https://github.com/MAXIMILIANOGROSS/virtual-office)
+- **Island Crew Suite** `RELEASE` — Samoinstalujący się pakiet marketingowy dla restauracji na Mac / Windows. Pliki do pobrania jako releases. · [repo](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/gravity-n-0a05780b.svg"><img src="../assets/generated/pl/gravity-9f1f565d.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/devlog-n-8bb29dae.svg"><img src="../assets/generated/pl/devlog-cfd2c6e2.svg" alt="Development log" width="100%"></picture>
+
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/telemetry-n-1a09a503.svg"><img src="../assets/generated/pl/telemetry-947c3ebe.svg" alt="Development telemetry" width="100%"></picture>
+
+<details>
+<summary><b>🎧 Poza oprogramowaniem</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="../assets/screenshots/cabra-beats.jpg" alt="Cabra Beats DJ goat in the studio" width="48%"> <img src="../assets/screenshots/dj-goat.png" alt="DJ goat" width="22%"> <img src="../assets/screenshots/mascot.png" alt="Island Crew call-center goat" width="22%">
+
+</div>
+
+Produkcja muzyczna, sound design, koncepcje wizualne i branding — w tym **Cabra Beats**, narzędzie AI do tworzenia dżingli i piosenek dla firm. Techniczne myślenie połączone z kreatywnością.
+
+<a href="https://www.youtube.com/@IslandCrewYT"><img src="https://img.shields.io/badge/CABRA_BEATS_·_YOUTUBE-@IslandCrewYT-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a> <sub>Automatyczny kanał — piosenki i dżingle publikowane przez Cabra Beats.</sub>
+
+</details>
+
+<details>
+<summary><code>sudo reveal_more</code></summary>
+
+<br>
+
+```text
+[sudo] password for maximiliano: ********
+Access granted.
+
+> This profile is generated by its own scripts (scripts/build.py).
+> Every number above is pulled from the GitHub API — or it isn't shown.
+> Fun fact: the radar sweeps once every 12 seconds. Nobody asked, it just felt right.
+> The next build is already running. Check back soon.
+```
+
+</details>
+
+<a id="connect"></a>
+<img src="../assets/sections/pl/connect.svg" alt="09 Connect" width="100%">
+
+<div align="center">
+
+**Chcesz razem zbudować coś wartościowego?**<br>
+Otwarty na zdalne możliwości, współpracę programistyczną i ciekawe projekty — Grecja / UE.
+
+<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://github.com/MAXIMILIANOGROSS"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://enodeus.ch"><img src="https://img.shields.io/badge/ENODEUS-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=black"></a>
+<a href="https://islandcrew.es"><img src="https://img.shields.io/badge/ISLANDCREW.ES-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00D4FF"></a>
+<a href="https://www.youtube.com/@IslandCrewYT"><img src="https://img.shields.io/badge/YOUTUBE-@IslandCrewYT-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+<a href="https://lebenslaufy.com"><img src="https://img.shields.io/badge/LEBENSLAUFY.COM-D32F2F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+
+<img src="../assets/branding/pl/footer.svg" alt="Think. Build. Ship. Evolve." width="100%">
+
+</div>
+
+

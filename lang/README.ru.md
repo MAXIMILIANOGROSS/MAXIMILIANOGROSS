@@ -1,11 +1,11 @@
 <!-- GENERATED FILE: edit templates/README.tpl.md, scripts/i18n.py and data/*.json, then run `python3 scripts/build.py`. -->
 <div align="center">
 
-<p>🌐 <a href="README.md"><img src="https://img.shields.io/badge/English-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="English"></a> <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Español"></a> <a href="README.de.md"><img src="https://img.shields.io/badge/Deutsch-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Deutsch"></a> <a href="README.it.md"><img src="https://img.shields.io/badge/Italiano-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Italiano"></a> <a href="README.fr.md"><img src="https://img.shields.io/badge/Fran%C3%A7ais-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Français"></a> <a href="README.zh.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="中文"></a> <a href="README.ar.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="العربية"></a> <a href="README.pt.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Português"></a> <a href="README.pl.md"><img src="https://img.shields.io/badge/Polski-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Polski"></a> <a href="README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-00D4FF?style=flat-square&labelColor=0D1117&logoColor=black" alt="Русский"></a> </p>
+<p>🌐 <a href="../README.md"><img src="https://img.shields.io/badge/English-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="English"></a> <a href="README.es.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Español"></a> <a href="README.de.md"><img src="https://img.shields.io/badge/Deutsch-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Deutsch"></a> <a href="README.it.md"><img src="https://img.shields.io/badge/Italiano-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Italiano"></a> <a href="README.fr.md"><img src="https://img.shields.io/badge/Fran%C3%A7ais-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Français"></a> <a href="README.zh.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="中文"></a> <a href="README.ar.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="العربية"></a> <a href="README.pt.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Português"></a> <a href="README.pl.md"><img src="https://img.shields.io/badge/Polski-161B22?style=flat-square&labelColor=0D1117&logoColor=00D4FF" alt="Polski"></a> <a href="README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-00D4FF?style=flat-square&labelColor=0D1117&logoColor=black" alt="Русский"></a> </p>
 
-<img src="assets/branding/ru/hero-2aff8a0f.svg" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
+<img src="../assets/branding/ru/hero-2aff8a0f.svg" alt="Maximiliano Olmos Sánchez — Software Developer · Product Builder" width="100%">
 
-<a href="#about"><img src="assets/generated/ru/nav-about-c9770cae.svg" alt="ОБО МНЕ" height="44"></a>&nbsp;<a href="#products"><img src="assets/generated/ru/nav-products-809ff501.svg" alt="ПРОДУКТЫ" height="44"></a>&nbsp;<a href="#radar"><img src="assets/generated/ru/nav-radar-befa4b8a.svg" alt="РАДАР" height="44"></a>&nbsp;<a href="#building"><img src="assets/generated/ru/nav-building-4faad666.svg" alt="В РАБОТЕ" height="44"></a>&nbsp;<a href="#career"><img src="assets/generated/ru/nav-career-06e1a10f.svg" alt="КАРЬЕРА" height="44"></a>&nbsp;<a href="#metrics"><img src="assets/generated/ru/nav-metrics-a38f6cef.svg" alt="МЕТРИКИ" height="44"></a>&nbsp;<a href="#connect"><img src="assets/generated/ru/nav-connect-0186c11f.svg" alt="КОНТАКТЫ" height="44"></a>
+<a href="#about"><img src="../assets/generated/ru/nav-about-c9770cae.svg" alt="ОБО МНЕ" height="44"></a>&nbsp;<a href="#products"><img src="../assets/generated/ru/nav-products-809ff501.svg" alt="ПРОДУКТЫ" height="44"></a>&nbsp;<a href="#radar"><img src="../assets/generated/ru/nav-radar-befa4b8a.svg" alt="РАДАР" height="44"></a>&nbsp;<a href="#building"><img src="../assets/generated/ru/nav-building-4faad666.svg" alt="В РАБОТЕ" height="44"></a>&nbsp;<a href="#career"><img src="../assets/generated/ru/nav-career-06e1a10f.svg" alt="КАРЬЕРА" height="44"></a>&nbsp;<a href="#metrics"><img src="../assets/generated/ru/nav-metrics-a38f6cef.svg" alt="МЕТРИКИ" height="44"></a>&nbsp;<a href="#connect"><img src="../assets/generated/ru/nav-connect-0186c11f.svg" alt="КОНТАКТЫ" height="44"></a>
 
 **Я превращаю идеи в программы.**<br>
 Приложения · настольное ПО · веб-платформы · ИИ и автоматизация — от идеи до запуска.
@@ -13,19 +13,19 @@
 <sub><i>Я проверял сварные швы, авиадвигатели и ракеты. Теперь я проверяю код.</i></sub>
 
 <br><br>
-<img src="assets/generated/ru/ticker.svg" alt="Live status ticker" width="100%">
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/ru/ticker.svg" alt="Live status ticker" width="100%">
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
 
 </div>
 
 
 
 <a id="about"></a>
-<img src="assets/sections/ru/about.svg" alt="01 About" width="100%">
+<img src="../assets/sections/ru/about.svg" alt="01 About" width="100%">
 
 <div align="center">
 
-<img src="assets/branding/photo-about.jpg" alt="Maximiliano Olmos Sánchez" width="200">
+<img src="../assets/branding/photo-about.jpg" alt="Maximiliano Olmos Sánchez" width="200">
 
 </div>
 
@@ -65,7 +65,7 @@
 
 <div align="center">
 
-<img src="assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
+<img src="../assets/screenshots/ecosystem.jpg" alt="Island Crew ecosystem" width="100%">
 
 <sub>Единая экосистема для людей, бизнеса и инноваций на Канарах — Maxi OS координирует ИИ-офис из 60 агентов в 16 отделах.</sub>
 
@@ -73,40 +73,40 @@
 
 </details>
 
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
 
 <a id="products"></a>
-<img src="assets/sections/ru/products.svg" alt="02 Product lab" width="100%">
+<img src="../assets/sections/ru/products.svg" alt="02 Product lab" width="100%">
 
 <div align="center">
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/projects/ru/enodeus.svg" alt="ENODEUS — PUBLISHED" width="100%"><br><a href="https://enodeus.ch"><b>Открыть Enodeus →</b></a></td>
-<td width="50%" valign="top"><img src="assets/projects/ru/island-crew.svg" alt="ISLAND CREW — PUBLISHED" width="100%"><br><a href="https://islandcrew.es"><b>Открыть Island Crew →</b></a></td>
+<td width="50%" valign="top"><img src="../assets/projects/ru/enodeus.svg" alt="ENODEUS — PUBLISHED" width="100%"><br><a href="https://enodeus.ch"><b>Открыть Enodeus →</b></a></td>
+<td width="50%" valign="top"><img src="../assets/projects/ru/island-crew.svg" alt="ISLAND CREW — PUBLISHED" width="100%"><br><a href="https://islandcrew.es"><b>Открыть Island Crew →</b></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/projects/ru/lebenslaufy.svg" alt="LEBENSLAUFY — PUBLISHED" width="100%"><br><a href="https://lebenslaufy.com"><b>Открыть Lebenslaufy →</b></a></td>
-<td width="50%" valign="top"><img src="assets/projects/ru/tomagua.svg" alt="TOMAGUA — PUBLISHED" width="100%"><br><sub>закрытый код</sub></td>
+<td width="50%" valign="top"><img src="../assets/projects/ru/lebenslaufy.svg" alt="LEBENSLAUFY — PUBLISHED" width="100%"><br><a href="https://lebenslaufy.com"><b>Открыть Lebenslaufy →</b></a></td>
+<td width="50%" valign="top"><img src="../assets/projects/ru/tomagua.svg" alt="TOMAGUA — PUBLISHED" width="100%"><br><sub>закрытый код</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/projects/ru/carbonuxis.svg" alt="CARBONUXIS — PUBLISHED" width="100%"><br><sub>закрытый код</sub></td>
-<td width="50%" valign="top"><img src="assets/projects/ru/carta-viva.svg" alt="CARTA VIVA — FINISHED" width="100%"><br><sub>закрытый код</sub></td>
+<td width="50%" valign="top"><img src="../assets/projects/ru/carbonuxis.svg" alt="CARBONUXIS — PUBLISHED" width="100%"><br><sub>закрытый код</sub></td>
+<td width="50%" valign="top"><img src="../assets/projects/ru/carta-viva.svg" alt="CARTA VIVA — FINISHED" width="100%"><br><sub>закрытый код</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/projects/ru/ai-office.svg" alt="ISLAND CREW IA · CALL CENTER — BUILDING" width="100%"><br><sub>закрытый код</sub></td>
+<td width="50%" valign="top"><img src="../assets/projects/ru/ai-office.svg" alt="ISLAND CREW IA · CALL CENTER — BUILDING" width="100%"><br><sub>закрытый код</sub></td>
 </tr>
 </table>
 
 <p align="center"><sub><b>МИРЫ ПРОДУКТОВ · РЕАЛЬНЫЕ СКРИНШОТЫ ЖИВЫХ САЙТОВ</b></sub></p>
-<table><tr><td width="50%"><a href="https://enodeus.ch"><img src="assets/products/world-enodeus-c86d3a4f.svg" alt="ENODEUS" width="100%"></a></td><td width="50%"><a href="https://islandcrew.es"><img src="assets/products/world-islandcrew-b9e3cdad.svg" alt="ISLAND CREW" width="100%"></a></td></tr><tr><td><a href="https://enodeus.ch"><img src="assets/products/world-carbonuxis-2dbc994f.svg" alt="CARBONUXIS" width="100%"></a></td><td><a href="https://lebenslaufy.com"><img src="assets/products/world-lebenslaufy-4c142fe9.svg" alt="LEBENSLAUFY" width="100%"></a></td></tr></table>
+<table><tr><td width="50%"><a href="https://enodeus.ch"><img src="../assets/products/world-enodeus-c86d3a4f.svg" alt="ENODEUS" width="100%"></a></td><td width="50%"><a href="https://islandcrew.es"><img src="../assets/products/world-islandcrew-b9e3cdad.svg" alt="ISLAND CREW" width="100%"></a></td></tr><tr><td><a href="https://enodeus.ch"><img src="../assets/products/world-carbonuxis-2dbc994f.svg" alt="CARBONUXIS" width="100%"></a></td><td><a href="https://lebenslaufy.com"><img src="../assets/products/world-lebenslaufy-4c142fe9.svg" alt="LEBENSLAUFY" width="100%"></a></td></tr></table>
 
 <details open>
 <summary><b>📱 В App Store — мои опубликованные приложения для iPhone и iPad</b></summary>
 
 <br>
 
-<img src="assets/screenshots/appstore.png" alt="App Store developer page: Island Crew, TOMAGUA, CARBONUXIS, Lebenslaufy, ENODEUS" width="720">
+<img src="../assets/screenshots/appstore.png" alt="App Store developer page: Island Crew, TOMAGUA, CARBONUXIS, Lebenslaufy, ENODEUS" width="720">
 
 </details>
 
@@ -115,22 +115,22 @@
 </div>
 
 <a id="radar"></a>
-<img src="assets/sections/ru/radar.svg" alt="03 Project radar" width="100%">
+<img src="../assets/sections/ru/radar.svg" alt="03 Project radar" width="100%">
 
 <div align="center">
 
-<img src="assets/generated/ru/radar-9e06a729.svg" alt="Project radar" width="100%">
+<img src="../assets/generated/ru/radar-9e06a729.svg" alt="Project radar" width="100%">
 
 </div>
 
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
 
 <a id="building"></a>
-<img src="assets/sections/ru/building.svg" alt="04 Currently building" width="100%">
+<img src="../assets/sections/ru/building.svg" alt="04 Currently building" width="100%">
 
 <div align="center">
 
-<img src="assets/generated/ru/terminal.svg" alt="System status terminal (visual only)" width="100%">
+<img src="../assets/generated/ru/terminal.svg" alt="System status terminal (visual only)" width="100%">
 
 </div>
 
@@ -143,16 +143,16 @@
 
 <div align="center">
 
-<img src="assets/screenshots/centralita-ui.jpg" alt="Island Crew AI Office: switchboard interface" width="100%">
-<img src="assets/screenshots/centralita-ui-alt.jpg" alt="Island Crew AI Office: alternative layout" width="100%">
+<img src="../assets/screenshots/centralita-ui.jpg" alt="Island Crew AI Office: switchboard interface" width="100%">
+<img src="../assets/screenshots/centralita-ui-alt.jpg" alt="Island Crew AI Office: alternative layout" width="100%">
 
 <table>
 <tr>
-<td width="50%"><img src="assets/screenshots/call-center-hardware.jpg" alt="Island Crew AI Call Center hardware concept" width="100%"></td>
-<td width="50%"><img src="assets/screenshots/centralita-promo-en.jpg" alt="Island Crew Centralita promo (English)" width="100%"></td>
+<td width="50%"><img src="../assets/screenshots/call-center-hardware.jpg" alt="Island Crew AI Call Center hardware concept" width="100%"></td>
+<td width="50%"><img src="../assets/screenshots/centralita-promo-en.jpg" alt="Island Crew Centralita promo (English)" width="100%"></td>
 </tr>
 <tr>
-<td colspan="2"><img src="assets/screenshots/centralita-promo-es.jpg" alt="Island Crew Centralita promo (Spanish)" width="100%"></td>
+<td colspan="2"><img src="../assets/screenshots/centralita-promo-es.jpg" alt="Island Crew Centralita promo (Spanish)" width="100%"></td>
 </tr>
 </table>
 
@@ -178,11 +178,11 @@
 </details>
 
 <a id="pipeline"></a>
-<img src="assets/sections/ru/pipeline.svg" alt="05 Engineering pipeline" width="100%">
+<img src="../assets/sections/ru/pipeline.svg" alt="05 Engineering pipeline" width="100%">
 
 <div align="center">
 
-<img src="assets/generated/ru/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
+<img src="../assets/generated/ru/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
 </div>
 
@@ -210,11 +210,11 @@ flowchart LR
 </details>
 
 <a id="stack"></a>
-<img src="assets/sections/ru/stack.svg" alt="06 Tech stack" width="100%">
+<img src="../assets/sections/ru/stack.svg" alt="06 Tech stack" width="100%">
 
 <div align="center">
 
-<img src="assets/generated/ru/orbit-d8575b2b.svg" alt="Technology orbit" width="100%">
+<img src="../assets/generated/ru/orbit-d8575b2b.svg" alt="Technology orbit" width="100%">
 
 </div>
 
@@ -240,7 +240,7 @@ flowchart LR
 </div>
 
 <a id="career"></a>
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🧬 От инспектора НК к создателю ПО — мой путь</b></summary>
@@ -249,11 +249,11 @@ flowchart LR
 
 <div align="center">
 
-<img src="assets/generated/ru/journey-7ea3901d.svg" alt="Career journey from NDT inspector to software builder" width="100%">
+<img src="../assets/generated/ru/journey-7ea3901d.svg" alt="Career journey from NDT inspector to software builder" width="100%">
 
 <br>
 
-<img src="assets/generated/ru/cstats-37e5c6b1.svg" alt="Career numbers: 19+ years in NDT, 300+ aircraft inspections, Miura 1, iOS app live" width="100%">
+<img src="../assets/generated/ru/cstats-37e5c6b1.svg" alt="Career numbers: 19+ years in NDT, 300+ aircraft inspections, Miura 1, iOS app live" width="100%">
 
 </div>
 
@@ -265,11 +265,11 @@ flowchart LR
 
 <div align="center">
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/ru/standards-n-ef46dc0f.svg"><img src="assets/generated/ru/standards-3311fd39.svg" alt="Стандарты и квалификация" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/standards-n-ef46dc0f.svg"><img src="../assets/generated/ru/standards-3311fd39.svg" alt="Стандарты и квалификация" width="100%"></picture>
 
 <br><br>
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/ru/mapping-n-1bef3d35.svg"><img src="assets/generated/ru/mapping-fdfda22e.svg" alt="What NDT methods taught me about code" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/mapping-n-1bef3d35.svg"><img src="../assets/generated/ru/mapping-fdfda22e.svg" alt="What NDT methods taught me about code" width="100%"></picture>
 
 </div>
 
@@ -279,9 +279,9 @@ flowchart LR
 
 <table>
 <tr>
-<td width="33%"><img src="assets/screenshots/sr-1.jpg" alt="Fluorescent penetrant inspection of an engine component at SR Technics" width="100%"></td>
-<td width="33%"><img src="assets/screenshots/sr-2.jpg" alt="At SR Technics Zürich with a jet engine" width="100%"></td>
-<td width="33%"><img src="assets/screenshots/sr-3.jpg" alt="SR Technics FPI inspection line" width="100%"></td>
+<td width="33%"><img src="../assets/screenshots/sr-1.jpg" alt="Fluorescent penetrant inspection of an engine component at SR Technics" width="100%"></td>
+<td width="33%"><img src="../assets/screenshots/sr-2.jpg" alt="At SR Technics Zürich with a jet engine" width="100%"></td>
+<td width="33%"><img src="../assets/screenshots/sr-3.jpg" alt="SR Technics FPI inspection line" width="100%"></td>
 </tr>
 </table>
 
@@ -289,10 +289,10 @@ flowchart LR
 
 <table>
 <tr>
-<td width="25%"><img src="assets/screenshots/pld-1.jpg" alt="Inspecting a rocket tank section at PLD Space" width="100%"></td>
-<td width="25%"><img src="assets/screenshots/pld-2.jpg" alt="At the PLD Space workshop" width="100%"></td>
-<td width="25%"><img src="assets/screenshots/pld-3.jpg" alt="Rocket launch" width="100%"></td>
-<td width="25%"><img src="assets/screenshots/pld-4.jpg" alt="Rocket lifting off the launch rail" width="100%"></td>
+<td width="25%"><img src="../assets/screenshots/pld-1.jpg" alt="Inspecting a rocket tank section at PLD Space" width="100%"></td>
+<td width="25%"><img src="../assets/screenshots/pld-2.jpg" alt="At the PLD Space workshop" width="100%"></td>
+<td width="25%"><img src="../assets/screenshots/pld-3.jpg" alt="Rocket launch" width="100%"></td>
+<td width="25%"><img src="../assets/screenshots/pld-4.jpg" alt="Rocket lifting off the launch rail" width="100%"></td>
 </tr>
 </table>
 
@@ -303,7 +303,7 @@ flowchart LR
 </details>
 
 <a id="recommendations"></a>
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
 
 <details open>
 <summary><b>⭐ Рекомендации · что говорят бывшие коллеги</b></summary>
@@ -312,7 +312,7 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="assets/generated/recommendations.svg" alt="LinkedIn recommendations carousel" width="100%"></a>
+<a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez"><img src="../assets/generated/recommendations.svg" alt="LinkedIn recommendations carousel" width="100%"></a>
 
 </div>
 
@@ -324,20 +324,20 @@ flowchart LR
 <br>
 
 <table>
-<tr><td><img src="assets/recommendations/rec-01.jpg" alt="LinkedIn recommendation 1" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-02.jpg" alt="LinkedIn recommendation 2" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-03.jpg" alt="LinkedIn recommendation 3" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-04.jpg" alt="LinkedIn recommendation 4" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-05.jpg" alt="LinkedIn recommendation 5" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-06.jpg" alt="LinkedIn recommendation 6" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-07.jpg" alt="LinkedIn recommendation 7" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-08.jpg" alt="LinkedIn recommendation 8" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-09.jpg" alt="LinkedIn recommendation 9" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-10.jpg" alt="LinkedIn recommendation 10" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-11.jpg" alt="LinkedIn recommendation 11" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
-<tr><td><img src="assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-01.jpg" alt="LinkedIn recommendation 1" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-02.jpg" alt="LinkedIn recommendation 2" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-03.jpg" alt="LinkedIn recommendation 3" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-04.jpg" alt="LinkedIn recommendation 4" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-05.jpg" alt="LinkedIn recommendation 5" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-06.jpg" alt="LinkedIn recommendation 6" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-07.jpg" alt="LinkedIn recommendation 7" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-08.jpg" alt="LinkedIn recommendation 8" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-09.jpg" alt="LinkedIn recommendation 9" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-10.jpg" alt="LinkedIn recommendation 10" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-11.jpg" alt="LinkedIn recommendation 11" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-12.jpg" alt="LinkedIn recommendation 12" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-13.jpg" alt="LinkedIn recommendation 13" width="100%"></td></tr>
+<tr><td><img src="../assets/recommendations/rec-14.jpg" alt="LinkedIn recommendation 14" width="100%"></td></tr>
 </table>
 
 </details>
@@ -345,7 +345,7 @@ flowchart LR
 </details>
 
 <a id="podcast"></a>
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎙️ Подкаст · Calidad sin Fronteras</b></summary>
@@ -354,7 +354,7 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"><img src="assets/generated/podcast.svg" alt="Calidad sin Fronteras" width="100%"></a>
+<a href="https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"><img src="../assets/generated/podcast.svg" alt="Calidad sin Fronteras" width="100%"></a>
 
 Мой подкаст на YouTube (на испанском) о реальной промышленности, инспекции, контроле качества и техническом рынке труда в Европе: как техник становится востребованным кандидатом.
 
@@ -386,7 +386,7 @@ flowchart LR
 </details>
 
 <a id="art"></a>
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎸 Творческая сторона · музыка</b></summary>
@@ -395,20 +395,20 @@ flowchart LR
 
 <div align="center">
 
-<img src="assets/generated/vinyl.svg" alt="Maximiliano Olmos — music" width="100%">
+<img src="../assets/generated/vinyl.svg" alt="Maximiliano Olmos — music" width="100%">
 
 До кода и рядом с ним — музыка: мои песни, альбомы и клипы с 2006 года до сегодняшнего дня.
 
 <p align="center"><b>Видео</b></p>
 
-<table><tr><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=I5BnKNEUgRc"><img src="assets/arte/video-hermetismo.jpg" alt="Hermetismo (Instrumental)" width="100%"></a><br><b>▶ Hermetismo (Instrumental)</b></td><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=8AjqDcd3RjM"><img src="assets/arte/video-recopilacion.jpg" alt="Recopilación · Official Music Video (full album)" width="100%"></a><br><b>▶ Recopilación · Official Music Video (full album)</b></td></tr></table>
+<table><tr><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=I5BnKNEUgRc"><img src="../assets/arte/video-hermetismo.jpg" alt="Hermetismo (Instrumental)" width="100%"></a><br><b>▶ Hermetismo (Instrumental)</b></td><td width="50%" align="center"><a href="https://www.youtube.com/watch?v=8AjqDcd3RjM"><img src="../assets/arte/video-recopilacion.jpg" alt="Recopilación · Official Music Video (full album)" width="100%"></a><br><b>▶ Recopilación · Official Music Video (full album)</b></td></tr></table>
 
 <sub>▶ Нажми на видео, чтобы посмотреть его на YouTube.</sub>
 
 <p align="center"><b>Альбомы</b></p>
 
-<table><tr><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/migrante-2024"><img src="assets/arte/disco-migrante.jpg" alt="MIGRANTE (2024)" width="100%"></a><br><sub><b>MIGRANTE (2024)</b></sub></td><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/alambrando-2025"><img src="assets/arte/disco-alambrando.jpg" alt="ALAMBRANDO (2025)" width="100%"></a><br><sub><b>ALAMBRANDO (2025)</b></sub></td></tr></table>
-<table><tr><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/malabares-2026"><img src="assets/arte/disco-malabares.jpg" alt="MALABARES (2026)" width="100%"></a><br><sub><b>MALABARES (2026)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/les-therians"><img src="assets/arte/disco-les-therians.jpg" alt="LES THERIANS" width="100%"></a><br><sub><b>LES THERIANS</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/berlin-buskers-2023"><img src="assets/arte/disco-berlin-buskers.jpg" alt="BERLIN BUSKERS (2023)" width="100%"></a><br><sub><b>BERLIN BUSKERS (2023)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/unos-reggaes-2022"><img src="assets/arte/disco-unos-reggaes.jpg" alt="UNOS REGGAES (2022)" width="100%"></a><br><sub><b>UNOS REGGAES (2022)</b></sub></td></tr></table>
+<table><tr><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/migrante-2024"><img src="../assets/arte/disco-migrante.jpg" alt="MIGRANTE (2024)" width="100%"></a><br><sub><b>MIGRANTE (2024)</b></sub></td><td align="center" width="50%"><a href="https://maximilianoolmos.bandcamp.com/album/alambrando-2025"><img src="../assets/arte/disco-alambrando.jpg" alt="ALAMBRANDO (2025)" width="100%"></a><br><sub><b>ALAMBRANDO (2025)</b></sub></td></tr></table>
+<table><tr><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/malabares-2026"><img src="../assets/arte/disco-malabares.jpg" alt="MALABARES (2026)" width="100%"></a><br><sub><b>MALABARES (2026)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/les-therians"><img src="../assets/arte/disco-les-therians.jpg" alt="LES THERIANS" width="100%"></a><br><sub><b>LES THERIANS</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/berlin-buskers-2023"><img src="../assets/arte/disco-berlin-buskers.jpg" alt="BERLIN BUSKERS (2023)" width="100%"></a><br><sub><b>BERLIN BUSKERS (2023)</b></sub></td><td align="center" width="25%"><a href="https://maximilianoolmos.bandcamp.com/album/unos-reggaes-2022"><img src="../assets/arte/disco-unos-reggaes.jpg" alt="UNOS REGGAES (2022)" width="100%"></a><br><sub><b>UNOS REGGAES (2022)</b></sub></td></tr></table>
 
 <p align="center"><a href="https://www.youtube.com/@maximilianoarte"><img src="https://img.shields.io/badge/YouTube-@maximilianoarte-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube"></a> <a href="https://maximilianoolmos.bandcamp.com"><img src="https://img.shields.io/badge/Bandcamp-все%20альбомы-1DA0C3?style=for-the-badge&logo=bandcamp&logoColor=white&labelColor=0D1117" alt="Bandcamp"></a></p>
 
@@ -417,13 +417,13 @@ flowchart LR
 </details>
 
 <a id="metrics"></a>
-<img src="assets/sections/ru/metrics.svg" alt="07 Verified metrics" width="100%">
+<img src="../assets/sections/ru/metrics.svg" alt="07 Verified metrics" width="100%">
 
 <div align="center">
 
-<img src="assets/generated/ru/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
+<img src="../assets/generated/ru/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg"><img alt="Contribution snake" src="assets/generated/snake.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
 </div>
 
@@ -446,25 +446,25 @@ flowchart LR
 </details>
 
 <a id="studio"></a>
-<img src="assets/sections/ru/studio.svg" alt="08 Repo Studio" width="100%">
+<img src="../assets/sections/ru/studio.svg" alt="08 Repo Studio" width="100%">
 
 <div align="center">
 
 <sub>У каждого репозитория есть анимированный баннер, технологичный README и страницы на 7 языках.</sub>
 
 <table>
-<tr><td width="50%" valign="top"><img src="assets/repos/islandcreativestudio.svg" alt="islandcreativestudio" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio"><b>islandcreativestudio →</b></a></td><td width="50%" valign="top"><img src="assets/repos/island-crew-ai-office.svg" alt="island-crew-ai-office" width="100%"><br><b>island-crew-ai-office</b> · <sub>закрытый код</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/repos/virtual-office.svg" alt="virtual-office" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/virtual-office"><b>virtual-office →</b></a></td><td width="50%" valign="top"><img src="assets/repos/cabrasbeat.svg" alt="cabrasbeat" width="100%"><br><b>cabrasbeat</b> · <sub>закрытый код</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/repos/island-crew-downloads.svg" alt="island-crew-downloads" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads"><b>island-crew-downloads →</b></a></td><td width="50%" valign="top"><img src="assets/repos/mybrain.svg" alt="MyBrain" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/MyBrain"><b>MyBrain →</b></a></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/repos/meeting-booker-repo.svg" alt="meeting-booker-repo" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/meeting-booker-repo"><b>meeting-booker-repo →</b></a></td><td width="50%" valign="top"><img src="assets/repos/island-crew-web.svg" alt="island-crew-web" width="100%"><br><b>island-crew-web</b> · <sub>закрытый код</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/islandcreativestudio.svg" alt="islandcreativestudio" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/islandcreativestudio"><b>islandcreativestudio →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/island-crew-ai-office.svg" alt="island-crew-ai-office" width="100%"><br><b>island-crew-ai-office</b> · <sub>закрытый код</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/virtual-office.svg" alt="virtual-office" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/virtual-office"><b>virtual-office →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/cabrasbeat.svg" alt="cabrasbeat" width="100%"><br><b>cabrasbeat</b> · <sub>закрытый код</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/island-crew-downloads.svg" alt="island-crew-downloads" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads"><b>island-crew-downloads →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/mybrain.svg" alt="MyBrain" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/MyBrain"><b>MyBrain →</b></a></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/repos/meeting-booker-repo.svg" alt="meeting-booker-repo" width="100%"><br><a href="https://github.com/MAXIMILIANOGROSS/meeting-booker-repo"><b>meeting-booker-repo →</b></a></td><td width="50%" valign="top"><img src="../assets/repos/island-crew-web.svg" alt="island-crew-web" width="100%"><br><b>island-crew-web</b> · <sub>закрытый код</sub></td></tr>
 </table>
 
 </div>
 
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/pulse.svg" alt="" width="100%">
 
 <a id="lab"></a>
-<img src="assets/sections/ru/lab.svg" alt="08 Open source and labs" width="100%">
+<img src="../assets/sections/ru/lab.svg" alt="08 Open source and labs" width="100%">
 
 
 - **ENODEUS** `SaaS-ПАКЕТ` — SaaS-пакет для компаний: оцифровывает процессы и контроль качества в 15 отраслях. · [сайт](https://enodeus.ch)
@@ -472,11 +472,11 @@ flowchart LR
 - **Virtual Office** `OPEN SOURCE` — 3D-офис с 43 ИИ-агентами. Пустой шаблон на Next.js + Supabase. · [репо](https://github.com/MAXIMILIANOGROSS/virtual-office)
 - **Island Crew Suite** `РЕЛИЗ` — Самоустанавливающийся маркетинговый пакет для ресторанов на Mac / Windows. Загрузки в releases. · [репо](https://github.com/MAXIMILIANOGROSS/island-crew-downloads)
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/ru/gravity-n-9ab3b7ae.svg"><img src="assets/generated/ru/gravity-355f541e.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/gravity-n-9ab3b7ae.svg"><img src="../assets/generated/ru/gravity-355f541e.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/ru/devlog-n-fd952cfd.svg"><img src="assets/generated/ru/devlog-9b1ff108.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/devlog-n-fd952cfd.svg"><img src="../assets/generated/ru/devlog-9b1ff108.svg" alt="Development log" width="100%"></picture>
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/ru/telemetry-n-88410a4b.svg"><img src="assets/generated/ru/telemetry-265bbdff.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-88410a4b.svg"><img src="../assets/generated/ru/telemetry-265bbdff.svg" alt="Development telemetry" width="100%"></picture>
 
 <details>
 <summary><b>🎧 Не только код</b></summary>
@@ -485,7 +485,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="assets/screenshots/cabra-beats.jpg" alt="Cabra Beats DJ goat in the studio" width="48%"> <img src="assets/screenshots/dj-goat.png" alt="DJ goat" width="22%"> <img src="assets/screenshots/mascot.png" alt="Island Crew call-center goat" width="22%">
+<img src="../assets/screenshots/cabra-beats.jpg" alt="Cabra Beats DJ goat in the studio" width="48%"> <img src="../assets/screenshots/dj-goat.png" alt="DJ goat" width="22%"> <img src="../assets/screenshots/mascot.png" alt="Island Crew call-center goat" width="22%">
 
 </div>
 
@@ -513,7 +513,7 @@ Access granted.
 </details>
 
 <a id="connect"></a>
-<img src="assets/sections/ru/connect.svg" alt="09 Connect" width="100%">
+<img src="../assets/sections/ru/connect.svg" alt="09 Connect" width="100%">
 
 <div align="center">
 
@@ -527,7 +527,7 @@ Access granted.
 <a href="https://www.youtube.com/@IslandCrewYT"><img src="https://img.shields.io/badge/YOUTUBE-@IslandCrewYT-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 <a href="https://lebenslaufy.com"><img src="https://img.shields.io/badge/LEBENSLAUFY.COM-D32F2F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 
-<img src="assets/branding/ru/footer.svg" alt="Think. Build. Ship. Evolve." width="100%">
+<img src="../assets/branding/ru/footer.svg" alt="Think. Build. Ship. Evolve." width="100%">
 
 </div>
 

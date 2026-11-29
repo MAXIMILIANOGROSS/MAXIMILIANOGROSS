@@ -1,7 +1,7 @@
 """Podcast «Calidad sin Fronteras» y faceta artística: SVG animados y datos para el README."""
 import base64, io, pathlib
 from PIL import Image
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 A = ROOT / "assets/arte"
 PLAYLIST = "https://www.youtube.com/playlist?list=PLLTu__I_3vco_D_oMGVZWjCX4VOVNlT5o"
 CHANNEL = "https://www.youtube.com/@maximilianoarte"

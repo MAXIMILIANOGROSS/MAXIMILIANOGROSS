@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-LANGS = [("en", "EN", "README.md"), ("es", "ES", "README.es.md"), ("de", "DE", "README.de.md"), ("it", "IT", "README.it.md"), ("fr", "FR", "README.fr.md"), ("zh", "中文", "README.zh.md"), ("ar", "AR", "README.ar.md")]
+LANGS = [("en", "EN", "README.md"), ("es", "ES", "lang/README.es.md"), ("de", "DE", "lang/README.de.md"), ("it", "IT", "lang/README.it.md"), ("fr", "FR", "lang/README.fr.md"), ("zh", "中文", "lang/README.zh.md"), ("ar", "AR", "lang/README.ar.md")]
 NAMES = {"en": "English", "es": "Español", "de": "Deutsch", "it": "Italiano", "fr": "Français", "zh": "中文", "ar": "العربية"}
 T = {}
 T["en"] = dict(
@@ -251,7 +251,7 @@ for _l,_v in NCAREER.items(): T[_l]['n_career']=_v
 from i18n_extra import E as _E, STUDIO as _STUDIO
 for _lg, _d in _E.items():
     if any(l == _lg for l, _, _ in LANGS): continue
-    LANGS.append((_lg, _lg.upper(), f"README.{_lg}.md")); NAMES[_lg] = _d["NAMES"]
+    LANGS.append((_lg, _lg.upper(), f"lang/README.{_lg}.md")); NAMES[_lg] = _d["NAMES"]
     for _k in ("ABOUT2", "CAREER", "FT", "HEAD", "IND", "J", "M", "NCAREER", "PLD", "S", "VO"):
         globals()[_k][_lg] = _d[_k]
     T[_lg] = dict(T["en"]); T[_lg].update(_d["T"])

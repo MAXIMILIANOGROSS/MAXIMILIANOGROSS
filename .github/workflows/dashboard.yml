@@ -3,7 +3,7 @@ on:
   schedule: [{cron: "47 4 * * *"}]
   workflow_dispatch:
   push:
-    paths: ["data/projects.json", "templates/**", "scripts/build.py", "scripts/i18n.py"]
+    paths: ["generator/**"]
 permissions:
   contents: write
 concurrency: {group: profile-writes, cancel-in-progress: false}
@@ -17,9 +17,9 @@ jobs:
         with: {python-version: "3.12"}
       - name: Fetch real repo data
         env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
-        run: python3 scripts/fetch_data.py
-      - run: python3 scripts/build.py
-      - run: pip install pyyaml && python3 scripts/validate.py
+        run: python3 generator/scripts/fetch_data.py
+      - run: python3 generator/scripts/build.py
+      - run: pip install pyyaml && python3 generator/scripts/validate.py
       - name: Commit if changed
         run: |
           git config user.name "profile-bot"; git config user.email "profile-bot@users.noreply.github.com"
