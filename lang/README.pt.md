@@ -16,7 +16,7 @@ Aplicações · software de desktop · plataformas web · IA e automação — d
 
 <br><br>
 <img src="../assets/generated/pt/ticker.svg" alt="Live status ticker" width="100%">
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-01.svg" alt="" width="100%">
 
 </div>
 
@@ -75,7 +75,7 @@ Independente, documentado, entregue. Aprendo criando produtos reais.
 
 </details>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-02.svg" alt="" width="100%">
 
 <a id="products"></a>
 <img src="../assets/sections/pt/products.svg" alt="02 Product lab" width="100%">
@@ -127,7 +127,7 @@ Independente, documentado, entregue. Aprendo criando produtos reais.
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-03.svg" alt="" width="100%">
 
 <a id="building"></a>
 <img src="../assets/sections/pt/building.svg" alt="04 Currently building" width="100%">
@@ -261,7 +261,7 @@ flowchart LR
 </div>
 
 <a id="career"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-04.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🧬 De inspetor END a criador de software — o meu percurso</b></summary>
@@ -324,7 +324,7 @@ O END é o meu ofício desde 2007: soldaduras, motores de aviões e estruturas d
 </details>
 
 <a id="recommendations"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
 <details open>
 <summary><b>⭐ Recomendações · o que dizem os meus antigos colegas</b></summary>
@@ -368,7 +368,7 @@ Dezasseis recomendações no LinkedIn de supervisores, colegas de equipa, client
 </details>
 
 <a id="podcast"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
@@ -438,7 +438,7 @@ O meu segundo podcast (em espanhol), sem filtros: como funciona realmente o merc
 </details>
 
 <a id="art"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎸 Faceta artística · música</b></summary>
@@ -515,7 +515,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-08.svg" alt="" width="100%">
 
 <a id="lab"></a>
 <img src="../assets/sections/pt/lab.svg" alt="08 Open source and labs" width="100%">

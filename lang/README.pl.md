@@ -16,7 +16,7 @@ Aplikacje · oprogramowanie desktopowe · platformy webowe · AI i automatyzacja
 
 <br><br>
 <img src="../assets/generated/pl/ticker.svg" alt="Live status ticker" width="100%">
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-01.svg" alt="" width="100%">
 
 </div>
 
@@ -75,7 +75,7 @@ Niezależnie, udokumentowane, dostarczone. Uczę się, tworząc prawdziwe produk
 
 </details>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-02.svg" alt="" width="100%">
 
 <a id="products"></a>
 <img src="../assets/sections/pl/products.svg" alt="02 Product lab" width="100%">
@@ -127,7 +127,7 @@ Niezależnie, udokumentowane, dostarczone. Uczę się, tworząc prawdziwe produk
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-03.svg" alt="" width="100%">
 
 <a id="building"></a>
 <img src="../assets/sections/pl/building.svg" alt="04 Currently building" width="100%">
@@ -261,7 +261,7 @@ flowchart LR
 </div>
 
 <a id="career"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-04.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🧬 Od inspektora NDT do twórcy oprogramowania — moja droga</b></summary>
@@ -324,7 +324,7 @@ NDT to mój zawód od 2007 roku: spoiny, silniki lotnicze i konstrukcje rakiet w
 </details>
 
 <a id="recommendations"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
 <details open>
 <summary><b>⭐ Rekomendacje · co mówią moi byli współpracownicy</b></summary>
@@ -368,7 +368,7 @@ Szesnaście rekomendacji na LinkedIn od przełożonych, członków zespołu, kli
 </details>
 
 <a id="podcast"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎙️ Podcasty · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
@@ -438,7 +438,7 @@ Mój drugi podcast (po hiszpańsku), bez upiększeń: jak naprawdę działa nowo
 </details>
 
 <a id="art"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎸 Strona artystyczna · muzyka</b></summary>
@@ -515,7 +515,7 @@ Przed kodem i obok niego jest muzyka: moje piosenki, albumy i teledyski, od 2006
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-08.svg" alt="" width="100%">
 
 <a id="lab"></a>
 <img src="../assets/sections/pl/lab.svg" alt="08 Open source and labs" width="100%">

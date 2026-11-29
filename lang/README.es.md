@@ -16,7 +16,7 @@ Aplicaciones · software de escritorio · plataformas web · IA y automatizació
 
 <br><br>
 <img src="../assets/generated/es/ticker.svg" alt="Live status ticker" width="100%">
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-01.svg" alt="" width="100%">
 
 </div>
 
@@ -75,7 +75,7 @@ Independiente, documentado, entregado. Aprendo creando productos reales.
 
 </details>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-02.svg" alt="" width="100%">
 
 <a id="products"></a>
 <img src="../assets/sections/es/products.svg" alt="02 Product lab" width="100%">
@@ -127,7 +127,7 @@ Independiente, documentado, entregado. Aprendo creando productos reales.
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-03.svg" alt="" width="100%">
 
 <a id="building"></a>
 <img src="../assets/sections/es/building.svg" alt="04 Currently building" width="100%">
@@ -261,7 +261,7 @@ flowchart LR
 </div>
 
 <a id="career"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-04.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🧬 De inspector END a creador de software — mi camino</b></summary>
@@ -324,7 +324,7 @@ El END es mi oficio desde 2007: soldaduras, motores de aeronaves y estructuras d
 </details>
 
 <a id="recommendations"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
 <details open>
 <summary><b>⭐ Recomendaciones · lo que dicen mis antiguos compañeros</b></summary>
@@ -368,7 +368,7 @@ Dieciséis recomendaciones en LinkedIn de supervisores, compañeros de equipo, c
 </details>
 
 <a id="podcast"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
@@ -438,7 +438,7 @@ Mi segundo podcast, sin maquillaje: cómo funciona de verdad el mercado laboral 
 </details>
 
 <a id="art"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎸 Faceta artística · música</b></summary>
@@ -515,7 +515,7 @@ Antes y a la vez que el código está la música: mis canciones, discos y vídeo
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-08.svg" alt="" width="100%">
 
 <a id="lab"></a>
 <img src="../assets/sections/es/lab.svg" alt="08 Open source and labs" width="100%">

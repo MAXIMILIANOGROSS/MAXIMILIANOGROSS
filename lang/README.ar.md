@@ -16,7 +16,7 @@
 
 <br><br>
 <img src="../assets/generated/ar/ticker.svg" alt="Live status ticker" width="100%">
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-01.svg" alt="" width="100%">
 
 </div>
 
@@ -75,7 +75,7 @@
 
 </details>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-02.svg" alt="" width="100%">
 
 <a id="products"></a>
 <img src="../assets/sections/ar/products.svg" alt="02 Product lab" width="100%">
@@ -127,7 +127,7 @@
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-03.svg" alt="" width="100%">
 
 <a id="building"></a>
 <img src="../assets/sections/ar/building.svg" alt="04 Currently building" width="100%">
@@ -261,7 +261,7 @@ flowchart LR
 </div>
 
 <a id="career"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-04.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🧬 من مفتش اختبارات غير إتلافية إلى صانع برمجيات — طريقي</b></summary>
@@ -324,7 +324,7 @@ flowchart LR
 </details>
 
 <a id="recommendations"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
 <details open>
 <summary><b>⭐ التوصيات · ماذا يقول زملائي السابقون</b></summary>
@@ -368,7 +368,7 @@ flowchart LR
 </details>
 
 <a id="podcast"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎙️ بودكاست · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
@@ -438,7 +438,7 @@ flowchart LR
 </details>
 
 <a id="art"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎸 الجانب الفني · الموسيقى</b></summary>
@@ -515,7 +515,7 @@ flowchart LR
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-08.svg" alt="" width="100%">
 
 <a id="lab"></a>
 <img src="../assets/sections/ar/lab.svg" alt="08 Open source and labs" width="100%">

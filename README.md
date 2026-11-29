@@ -16,7 +16,7 @@ Applications · desktop software · web platforms · AI & automation — from co
 
 <br><br>
 <img src="assets/generated/ticker.svg" alt="Live status ticker" width="100%">
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="assets/generated/snake-01.svg" alt="" width="100%">
 
 </div>
 
@@ -75,7 +75,7 @@ Independent, documented, shipped. I learn by creating real products.
 
 </details>
 
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="assets/generated/snake-02.svg" alt="" width="100%">
 
 <a id="products"></a>
 <img src="assets/sections/products.svg" alt="02 Product lab" width="100%">
@@ -127,7 +127,7 @@ Independent, documented, shipped. I learn by creating real products.
 
 </div>
 
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="assets/generated/snake-03.svg" alt="" width="100%">
 
 <a id="building"></a>
 <img src="assets/sections/building.svg" alt="04 Currently building" width="100%">
@@ -261,7 +261,7 @@ flowchart LR
 </div>
 
 <a id="career"></a>
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="assets/generated/snake-04.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🧬 From NDT inspector to software builder — my path</b></summary>
@@ -324,7 +324,7 @@ NDT has been my craft since 2007: welds, aircraft engines and rocket structures,
 </details>
 
 <a id="recommendations"></a>
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="assets/generated/snake-05.svg" alt="" width="100%">
 
 <details open>
 <summary><b>⭐ Recommendations · what former colleagues say</b></summary>
@@ -368,7 +368,7 @@ Sixteen recommendations on LinkedIn from supervisors, teammates, clients and rec
 </details>
 
 <a id="podcast"></a>
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="assets/generated/snake-06.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
@@ -438,7 +438,7 @@ My second podcast (in Spanish), with no filters: how the modern job market reall
 </details>
 
 <a id="art"></a>
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="assets/generated/snake-07.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎸 Artistic side · music</b></summary>
@@ -515,7 +515,7 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 
 </div>
 
-<img src="assets/generated/pulse.svg" alt="" width="100%">
+<img src="assets/generated/snake-08.svg" alt="" width="100%">
 
 <a id="lab"></a>
 <img src="assets/sections/lab.svg" alt="08 Open source and labs" width="100%">

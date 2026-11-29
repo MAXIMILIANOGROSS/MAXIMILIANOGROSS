@@ -16,7 +16,7 @@
 
 <br><br>
 <img src="../assets/generated/zh/ticker.svg" alt="Live status ticker" width="100%">
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-01.svg" alt="" width="100%">
 
 </div>
 
@@ -75,7 +75,7 @@
 
 </details>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-02.svg" alt="" width="100%">
 
 <a id="products"></a>
 <img src="../assets/sections/zh/products.svg" alt="02 Product lab" width="100%">
@@ -127,7 +127,7 @@
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-03.svg" alt="" width="100%">
 
 <a id="building"></a>
 <img src="../assets/sections/zh/building.svg" alt="04 Currently building" width="100%">
@@ -261,7 +261,7 @@ flowchart LR
 </div>
 
 <a id="career"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-04.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🧬 从无损检测员到软件构建者 —— 我的路径</b></summary>
@@ -324,7 +324,7 @@ flowchart LR
 </details>
 
 <a id="recommendations"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
 <details open>
 <summary><b>⭐ 推荐 · 前同事怎么说</b></summary>
@@ -368,7 +368,7 @@ flowchart LR
 </details>
 
 <a id="podcast"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎙️ 播客 · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
@@ -438,7 +438,7 @@ flowchart LR
 </details>
 
 <a id="art"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎸 艺术的一面 · 音乐</b></summary>
@@ -515,7 +515,7 @@ flowchart LR
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-08.svg" alt="" width="100%">
 
 <a id="lab"></a>
 <img src="../assets/sections/zh/lab.svg" alt="08 Open source and labs" width="100%">

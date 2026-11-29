@@ -757,6 +757,10 @@ def main():
             out = re.sub(r'(srcset="[^"]*?), (assets/)', r'\1, ../\2', out)
             out = out.replace('href="README.md"', 'href="../README.md"').replace('href="lang/', 'href="')
             out = re.sub(r'\]\((assets/)', r'](../\1', out)
+        _k = [0]
+        def _snk(m):
+            _k[0] += 1; return f'{m.group(1)}snake-{_k[0]:02d}.svg'
+        out = re.sub(r'((?:\.\./)?assets/generated/)pulse\.svg', _snk, out)
         write(fname, out)
     print("built", len(i18n.LANGS), "languages")
 # ===== Versión 2 de los paneles: luces, color y movimiento (sustituye a telemetry/gravity/devlog de escritorio) =====

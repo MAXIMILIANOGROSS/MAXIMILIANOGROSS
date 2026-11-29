@@ -141,19 +141,18 @@ def arte_md(T):
 
 
 # ---------- Marco con serpiente de neón (arriba y abajo del README) ----------
-def frame(bottom=False):
-    W, H = 1200, 54
-    y = 14 if not bottom else H - 14
-    corner = 22
-    if not bottom:
-        path = f"M2 {H} V{y + corner} Q2 {y} {2 + corner} {y} H{W - 2 - corner} Q{W - 2} {y} {W - 2} {y + corner} V{H}"
-        mpath = f"M2 {H} V{y + corner} Q2 {y} {2 + corner} {y} H{W - 2 - corner} Q{W - 2} {y} {W - 2} {y + corner} V{H}"
-    else:
-        path = f"M{W - 2} 0 V{y - corner} Q{W - 2} {y} {W - 2 - corner} {y} H{2 + corner} Q2 {y} 2 {y - corner} V0"
-        mpath = path
-    D = 9.0; n = 22; cols = ["#34d399", "#22d3ee", "#00d4ff", "#a855f7", "#f472b6"]
-    body = "".join(f'<circle r="{max(2.5, 7 - i * 0.22):.1f}" fill="{cols[(i // 5) % 5]}" opacity="{1 - i * 0.03:.2f}" filter="url(#sg)"><animateMotion dur="{D}s" begin="{-i * 0.07:.2f}s" repeatCount="indefinite" path="{mpath}"/></circle>' for i in range(n, 0, -1))
-    head = (f'<g filter="url(#sg)"><animateMotion dur="{D}s" repeatCount="indefinite" rotate="auto" path="{mpath}"/>'
+def snake_path(W, H, ltr, ys, ye, ym, c=22):
+    """Tramo del recorrido de la serpiente: baja/sube por un lateral, cruza y sale por el otro lateral."""
+    x0, x1 = (2, W - 2) if ltr else (W - 2, 2); d = 1 if ltr else -1
+    s0 = 1 if ym > ys else -1; s1 = 1 if ye > ym else -1
+    return (f"M{x0} {ys} V{ym - s0 * c} Q{x0} {ym} {x0 + d * c} {ym} H{x1 - d * c} Q{x1} {ym} {x1} {ym + s1 * c} V{ye}")
+
+
+def frame(ltr=True, ys=54, ye=54, ym=14, H=54, begin=0.0):
+    W = 1200; path = snake_path(W, H, ltr, ys, ye, ym)
+    D = 9.0; n = 24; cols = ["#34d399", "#22d3ee", "#00d4ff", "#a855f7", "#f472b6"]
+    body = "".join(f'<circle r="{max(2.5, 7 - i * 0.2):.1f}" fill="{cols[(i // 5) % 5]}" opacity="{1 - i * 0.028:.2f}" filter="url(#sg)"><animateMotion dur="{D}s" begin="{-(begin + 3) + i * 0.07:.2f}s" repeatCount="indefinite" path="{path}"/></circle>' for i in range(n, 0, -1))
+    head = (f'<g filter="url(#sg)"><animateMotion dur="{D}s" begin="{-(begin + 3):.2f}s" repeatCount="indefinite" rotate="auto" path="{path}"/>'
             f'<ellipse rx="11" ry="8" fill="#34d399"/><circle cx="4" cy="-3.5" r="2" fill="#050816"/><circle cx="4" cy="3.5" r="2" fill="#050816"/>'
             f'<path d="M10 0 L17 -2 M10 0 L17 2" stroke="#f472b6" stroke-width="1.6"><animate attributeName="opacity" values="1;0;1" dur=".6s" repeatCount="indefinite"/></path></g>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">'
@@ -165,6 +164,12 @@ def frame(bottom=False):
             f'{body}{head}</svg>')
 
 
-def frames():
-    (ROOT / "assets/generated/frame-top.svg").write_text(frame(False), encoding="utf-8")
-    (ROOT / "assets/generated/frame-bottom.svg").write_text(frame(True), encoding="utf-8")
+def frames(ndiv=8):
+    """Recorrido completo en zigzag: arriba (izq→der) → cada separador de sección alterna dirección → abajo cierra el marco."""
+    g = ROOT / "assets/generated"
+    (g / "frame-top.svg").write_text(frame(True, 54, 54, 14), encoding="utf-8")
+    for i in range(ndiv):
+        ltr = i % 2 == 1  # el primero viene de la derecha
+        (g / f"snake-{i+1:02d}.svg").write_text(frame(ltr, 0, 70, 35, H=70, begin=(i + 1) * 1.2), encoding="utf-8")
+    last_ltr = (ndiv % 2 == 1)  # dirección en la que llega al pie
+    (g / "frame-bottom.svg").write_text(frame(last_ltr, 0, 0, 40, begin=(ndiv + 1) * 1.2), encoding="utf-8")

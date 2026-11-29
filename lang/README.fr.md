@@ -16,7 +16,7 @@ Applications · logiciels de bureau · plateformes web · IA & automatisation �
 
 <br><br>
 <img src="../assets/generated/fr/ticker.svg" alt="Live status ticker" width="100%">
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-01.svg" alt="" width="100%">
 
 </div>
 
@@ -75,7 +75,7 @@ Indépendant, documenté, livré. J'apprends en créant de vrais produits.
 
 </details>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-02.svg" alt="" width="100%">
 
 <a id="products"></a>
 <img src="../assets/sections/fr/products.svg" alt="02 Product lab" width="100%">
@@ -127,7 +127,7 @@ Indépendant, documenté, livré. J'apprends en créant de vrais produits.
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-03.svg" alt="" width="100%">
 
 <a id="building"></a>
 <img src="../assets/sections/fr/building.svg" alt="04 Currently building" width="100%">
@@ -261,7 +261,7 @@ flowchart LR
 </div>
 
 <a id="career"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-04.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🧬 D'inspecteur CND à créateur de logiciels — mon parcours</b></summary>
@@ -324,7 +324,7 @@ Le CND est mon métier depuis 2007 : soudures, moteurs d'avions et structures de
 </details>
 
 <a id="recommendations"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
 <details open>
 <summary><b>⭐ Recommandations · ce que disent mes anciens collègues</b></summary>
@@ -368,7 +368,7 @@ Seize recommandations LinkedIn de superviseurs, coéquipiers, clients et recrute
 </details>
 
 <a id="podcast"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎙️ Podcasts · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
@@ -438,7 +438,7 @@ Mon deuxième podcast (en espagnol), sans filtre : comment fonctionne vraiment l
 </details>
 
 <a id="art"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎸 Côté artistique · musique</b></summary>
@@ -515,7 +515,7 @@ Avant et à côté du code, il y a la musique : mes chansons, albums et clips, d
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-08.svg" alt="" width="100%">
 
 <a id="lab"></a>
 <img src="../assets/sections/fr/lab.svg" alt="08 Open source and labs" width="100%">

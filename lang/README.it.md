@@ -16,7 +16,7 @@ App · software desktop · piattaforme web · IA e automazione — dal concept a
 
 <br><br>
 <img src="../assets/generated/it/ticker.svg" alt="Live status ticker" width="100%">
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-01.svg" alt="" width="100%">
 
 </div>
 
@@ -75,7 +75,7 @@ Indipendente, documentato, consegnato. Imparo creando prodotti reali.
 
 </details>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-02.svg" alt="" width="100%">
 
 <a id="products"></a>
 <img src="../assets/sections/it/products.svg" alt="02 Product lab" width="100%">
@@ -127,7 +127,7 @@ Indipendente, documentato, consegnato. Imparo creando prodotti reali.
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-03.svg" alt="" width="100%">
 
 <a id="building"></a>
 <img src="../assets/sections/it/building.svg" alt="04 Currently building" width="100%">
@@ -261,7 +261,7 @@ flowchart LR
 </div>
 
 <a id="career"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-04.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🧬 Da ispettore CND a costruttore di software — il mio percorso</b></summary>
@@ -324,7 +324,7 @@ I CND sono il mio mestiere dal 2007: saldature, motori di aeromobili e strutture
 </details>
 
 <a id="recommendations"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-05.svg" alt="" width="100%">
 
 <details open>
 <summary><b>⭐ Raccomandazioni · cosa dicono i miei ex colleghi</b></summary>
@@ -368,7 +368,7 @@ Sedici raccomandazioni su LinkedIn da supervisori, colleghi, clienti e recruiter
 </details>
 
 <a id="podcast"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-06.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎙️ Podcast · Calidad sin Fronteras · LinkedIn sin Filtros</b></summary>
@@ -438,7 +438,7 @@ Il mio secondo podcast (in spagnolo), senza filtri: come funziona davvero il mer
 </details>
 
 <a id="art"></a>
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-07.svg" alt="" width="100%">
 
 <details open>
 <summary><b>🎸 Lato artistico · musica</b></summary>
@@ -515,7 +515,7 @@ Prima e accanto al codice c'è la musica: le mie canzoni, i miei album e i miei 
 
 </div>
 
-<img src="../assets/generated/pulse.svg" alt="" width="100%">
+<img src="../assets/generated/snake-08.svg" alt="" width="100%">
 
 <a id="lab"></a>
 <img src="../assets/sections/it/lab.svg" alt="08 Open source and labs" width="100%">
