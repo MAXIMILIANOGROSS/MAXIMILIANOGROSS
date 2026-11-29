@@ -24,8 +24,15 @@ METRICS = _json.loads((ROOT / "generator/data/metrics.json").read_text(encoding=
 
 def svg(w, h, body, label):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{esc(label)}">{DEFS}{body}</svg>'
+import fx as FXL
+FX_FULL = ("radar", "terminal", "pipeline", "orbit", "journey", "cstats", "mapping", "stats", "standards", "telemetry-n", "gravity-n", "devlog-n", "mapping-n", "standards-n")
+FX_LITE = ("assets/sections/", "ticker")
 def write(rel, content):
     if "/ar/" in rel and rel.endswith(".svg"): content = re.sub(r' letter-spacing="[^"]*"', '', content)
+    base = rel.rsplit("/", 1)[-1]
+    if rel.endswith(".svg") and "products/" not in rel:
+        if any(base.startswith(k) for k in FX_FULL): content = FXL.glam(content, rel)
+        elif any(k in rel for k in FX_LITE): content = FXL.glam(content, rel, full=False, css=False)
     p = ROOT / rel; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(content, encoding="utf-8")
 def hexpts(cx, cy, r): return " ".join(f"{cx + r*math.cos(math.radians(60*k-30)):.1f},{cy + r*math.sin(math.radians(60*k-30)):.1f}" for k in range(6))
 def pill(x, y, t, c, h=30):

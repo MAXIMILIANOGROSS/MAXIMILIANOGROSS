@@ -68,8 +68,9 @@ def vinyl_svg():
 
 
 def build():
-    (ROOT / "assets/generated/podcast.svg").write_text(podcast_svg(), encoding="utf-8")
-    (ROOT / "assets/generated/vinyl.svg").write_text(vinyl_svg(), encoding="utf-8")
+    import fx
+    (ROOT / "assets/generated/podcast.svg").write_text(fx.glam(podcast_svg(), "podcast"), encoding="utf-8")
+    (ROOT / "assets/generated/vinyl.svg").write_text(fx.glam(vinyl_svg(), "vinyl"), encoding="utf-8")
 
 
 def podcast_md(T):
