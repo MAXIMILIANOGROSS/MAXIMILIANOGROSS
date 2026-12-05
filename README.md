@@ -137,7 +137,7 @@ Independent, documented, shipped. I learn by creating real products.
 
 <img src="assets/generated/radar-69a21ee6.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/gravity-n-00c3c14d.svg"><img src="assets/generated/gravity-a670f682.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="assets/generated/gravity-n-761b6de0.svg"><img src="assets/generated/gravity-d6991772.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@ Independent, documented, shipped. I learn by creating real products.
 
 <img src="assets/generated/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/devlog-n-e8e3b6af.svg"><img src="assets/generated/devlog-635b4b13.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="assets/generated/devlog-n-63b88263.svg"><img src="assets/generated/devlog-91fcbbb2.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 
 <img src="assets/generated/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/telemetry-n-0676f4ee.svg"><img src="assets/generated/telemetry-ff357357.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="assets/generated/telemetry-n-82fb30d6.svg"><img src="assets/generated/telemetry-be84abf3.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg"><img alt="Contribution snake" src="assets/generated/snake.svg" width="100%"></picture>
 
@@ -500,6 +500,7 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 
 <br>
 
+- [`OIKUS`](https://github.com/maximiliano-olmos-developer/OIKUS) <sub>— · 2026-12-05</sub>
 - [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — 🧰 Island Crew Marketing desktop suite: music, posts and calendar, Carta Viva menus and a monitor panel — each program in its own window on Mac and Windows. <sub>Python · 2026-11-29</sub>
 - [`cabrasbeat`](https://github.com/maximiliano-olmos-developer/cabrasbeat) — 🐐 Cabra Beats: the software to create your inner artist — AI songs, lyrics, cover art and music videos, uploaded to YouTube on its own. Runs on your Mac. Listen: youtube.com/@IslandCrewYT <sub>Python · 2026-11-29</sub>
 - [`virtual-office`](https://github.com/maximiliano-olmos-developer/virtual-office) — 🏢 Blank 3D virtual office with 43 AI agents, a marketing and video studio and a 24/7 cycle, ready for any project. Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
@@ -513,7 +514,7 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 - [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) — ⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer. <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Last refreshed by GitHub Actions: 2026-12-04 05:36 UTC</sub>
+<sub>Last refreshed by GitHub Actions: 2026-12-05 13:47 UTC</sub>
 
 </details>
 

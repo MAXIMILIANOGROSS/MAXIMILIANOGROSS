@@ -137,7 +137,7 @@
 
 <img src="../assets/generated/ru/radar-9e06a729.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/gravity-n-b8808632.svg"><img src="../assets/generated/ru/gravity-3306408e.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/gravity-n-12b7205f.svg"><img src="../assets/generated/ru/gravity-2ce82deb.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@
 
 <img src="../assets/generated/ru/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/devlog-n-953ccbdb.svg"><img src="../assets/generated/ru/devlog-767677a6.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/devlog-n-d34e3404.svg"><img src="../assets/generated/ru/devlog-5e873563.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ flowchart LR
 
 <img src="../assets/generated/ru/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-f1d2eb09.svg"><img src="../assets/generated/ru/telemetry-3bd36be7.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-a40aabd1.svg"><img src="../assets/generated/ru/telemetry-8cfe767d.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -500,6 +500,7 @@ flowchart LR
 
 <br>
 
+- [`OIKUS`](https://github.com/maximiliano-olmos-developer/OIKUS) <sub>— · 2026-12-05</sub>
 - [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — 🧰 Island Crew Marketing desktop suite: music, posts and calendar, Carta Viva menus and a monitor panel — each program in its own window on Mac and Windows. <sub>Python · 2026-11-29</sub>
 - [`cabrasbeat`](https://github.com/maximiliano-olmos-developer/cabrasbeat) — 🐐 Cabra Beats: the software to create your inner artist — AI songs, lyrics, cover art and music videos, uploaded to YouTube on its own. Runs on your Mac. Listen: youtube.com/@IslandCrewYT <sub>Python · 2026-11-29</sub>
 - [`virtual-office`](https://github.com/maximiliano-olmos-developer/virtual-office) — 🏢 Blank 3D virtual office with 43 AI agents, a marketing and video studio and a 24/7 cycle, ready for any project. Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
@@ -513,7 +514,7 @@ flowchart LR
 - [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) — ⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer. <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Последнее обновление через GitHub Actions: 2026-12-04 05:36 UTC</sub>
+<sub>Последнее обновление через GitHub Actions: 2026-12-05 13:47 UTC</sub>
 
 </details>
 

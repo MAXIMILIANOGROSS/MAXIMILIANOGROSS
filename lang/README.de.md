@@ -137,7 +137,7 @@ Unabhängig, dokumentiert, ausgeliefert. Ich lerne, indem ich echte Produkte bau
 
 <img src="../assets/generated/de/radar-9338eff5.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/gravity-n-6b279dd9.svg"><img src="../assets/generated/de/gravity-bb80aa5f.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/gravity-n-0c837e57.svg"><img src="../assets/generated/de/gravity-6a2f1c3f.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@ Unabhängig, dokumentiert, ausgeliefert. Ich lerne, indem ich echte Produkte bau
 
 <img src="../assets/generated/de/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/devlog-n-2112e444.svg"><img src="../assets/generated/de/devlog-dea20e43.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/devlog-n-84fc67f9.svg"><img src="../assets/generated/de/devlog-96be8852.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Vor und neben dem Code gibt es Musik: meine Songs, Alben und Videos, von 2006 bi
 
 <img src="../assets/generated/de/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/telemetry-n-08ffa50e.svg"><img src="../assets/generated/de/telemetry-c4be447f.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/telemetry-n-f745a2b7.svg"><img src="../assets/generated/de/telemetry-fea6e8e7.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -500,6 +500,7 @@ Vor und neben dem Code gibt es Musik: meine Songs, Alben und Videos, von 2006 bi
 
 <br>
 
+- [`OIKUS`](https://github.com/maximiliano-olmos-developer/OIKUS) <sub>— · 2026-12-05</sub>
 - [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — 🧰 Island Crew Marketing desktop suite: music, posts and calendar, Carta Viva menus and a monitor panel — each program in its own window on Mac and Windows. <sub>Python · 2026-11-29</sub>
 - [`cabrasbeat`](https://github.com/maximiliano-olmos-developer/cabrasbeat) — 🐐 Cabra Beats: the software to create your inner artist — AI songs, lyrics, cover art and music videos, uploaded to YouTube on its own. Runs on your Mac. Listen: youtube.com/@IslandCrewYT <sub>Python · 2026-11-29</sub>
 - [`virtual-office`](https://github.com/maximiliano-olmos-developer/virtual-office) — 🏢 Blank 3D virtual office with 43 AI agents, a marketing and video studio and a 24/7 cycle, ready for any project. Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
@@ -513,7 +514,7 @@ Vor und neben dem Code gibt es Musik: meine Songs, Alben und Videos, von 2006 bi
 - [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) — ⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer. <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Zuletzt aktualisiert durch GitHub Actions: 2026-12-04 05:36 UTC</sub>
+<sub>Zuletzt aktualisiert durch GitHub Actions: 2026-12-05 13:47 UTC</sub>
 
 </details>
 
